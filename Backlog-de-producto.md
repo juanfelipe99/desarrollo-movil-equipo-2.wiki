@@ -34,9 +34,9 @@
 
 ## Puntos acumulados por integrante
 
-| Integrante            | Sprint 1 | Sprint 2 | Sprint 3 |
-|-----------------------|:--------:|:--------:|:--------:|
-| Jesus Sebastian Gomez |          |          |          |
-| Juan Felipe Quiñonez  |          |          |          |
-| Juan Pablo Vargas     |          |          |          |
-| Juan David Zea        |          |          |          |
+| Integrante            | Sprint 1  | Sprint 2  | Sprint 3  |
+|-----------------------|:---------:|:---------:|:---------:|
+| Jesus Sebastian Gomez |     5     |           |           |
+| Juan Felipe Quiñonez  |     3     |           |           |
+| Juan Pablo Vargas     |     8     |           |           |
+| Juan David Zea        |     3     |           |           |
