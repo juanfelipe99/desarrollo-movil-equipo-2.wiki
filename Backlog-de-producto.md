@@ -10,7 +10,7 @@
 | [[HU06\|HU06-·-Consultar-la-información-detallada-de-coleccionista]] | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |  |
 | [[HU07\|HU07-·-Crear-un-álbum]] | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | 5 |
 | [[HU08\|HU08-·-Asociar-tracks-con-un-álbum]] | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | 2 |
-| [[HU12\|HU12-·-Agregar-músicos-a-una-banda]] | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | 5 |
+| [[HU12\|HU12-·-Agregar-músicos-a-una-banda]] | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | 3 |
 | [[HU13\|HU13-·-Crear-premios]] | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas |  |
 | [[HU14\|HU14-·-Agregar-un-premio-a-un-artista]] | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información |  |
 | [[HU15\|HU15-·-Agregar-un-álbum-a-un-artista]] | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |  |
