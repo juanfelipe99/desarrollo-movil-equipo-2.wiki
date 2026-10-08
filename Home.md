@@ -11,7 +11,7 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 
 ---
 
-# Inception 
+## Inception 
 - [Repositorio](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Backlog/Planeación](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Backlog-de-producto#historias-por-sprint)
 - [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Dise%C3%B1o-UX-UI)
