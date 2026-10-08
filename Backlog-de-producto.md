@@ -22,21 +22,22 @@
 | Sprint 1 | HU07, HU01, HU03, HU02 |   16   |
 | Sprint 2 | HU04, HU05, HU08, HU12 |   14   |
 | Sprint 3 | HU06, HU14, HU13, HU15 |   11   |
+| Total    |                        |   41   |
 
 ## Distribución de historias por integrante
 
 | Integrante            | Sprint 1 | Sprint 2 | Sprint 3 |
 |-----------------------|----------|----------|----------|
-| Jesus Sebastian Gomez |   HU02   |          |          |
-| Juan Felipe Quiñonez  |   HU03   |          |          |
-| Juan Pablo Vargas     |   HU07   |          |          |
-| Juan David Zea        |   HU01   |          |          |
+| Jesus Sebastian Gomez |   HU02   |   HU05 o HU08 |          |
+| Juan Felipe Quiñonez  |   HU03   |   HU04 o HU12 |          |
+| Juan Pablo Vargas     |   HU07   |   HU05 o HU08 |          |
+| Juan David Zea        |   HU01   |   HU04 o HU12 |          |
 
 ## Puntos acumulados por integrante
 
-| Integrante            | Sprint 1  | Sprint 2  | Sprint 3  |
-|-----------------------|:---------:|:---------:|:---------:|
-| Jesus Sebastian Gomez |     5     |           |           |
-| Juan Felipe Quiñonez  |     3     |           |           |
-| Juan Pablo Vargas     |     5     |           |           |
-| Juan David Zea        |     3     |           |           |
+| Integrante            | Sprint 1  | Sprint 2  | Sprint 3   |
+|-----------------------|:---------:|:---------:|:----------:|
+| Jesus Sebastian Gomez |     5     |     7     |     10     |
+| Juan Felipe Quiñonez  |     3     |     8     |     10 o 11      |
+| Juan Pablo Vargas     |     5     |     7     |     10     |
+| Juan David Zea        |     3     |     8     |     10 0 11      |
