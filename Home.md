@@ -14,26 +14,26 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [Repositorio](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Backlog/Planeación](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Backlog-de-producto#historias-por-sprint)
 - [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Dise%C3%B1o-UX-UI)
-- [Retrospectiva Inception](url)
 - [Contrato/acuerdos de equipo](url)
 - [Evidencia de la reunión de equipo de la semana 1 y 2](url)
+- [Retrospectiva Inception](url)
 
 ## Iteración 1
 - [APK listo para instalar Iteración 1](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Repositorio](url)
 - [4 Historias de usuario implementadas](url)
-- [Retrospectiva Iteración 1](url)
 - [Evidencia de la reunión de equipo de la semana 3 y 4](url)
+- [Retrospectiva Iteración 1](url)
 
 ## Iteración 2
 - [APK listo para instalar Iteración 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [5 historias de usuario implementadas](url)
-- [Retrospectiva Iteración 2](url)
 - [Evidencia de la reunión de equipo de la semana 5 y 6](url)
+- [Retrospectiva Iteración 2](url)
 
 ## Iteración 3
 - [APK listo para instalar Iteración 3](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [8 historias de usuario implementadas](url)
-- [Retrospectiva Iteración 3](url)
 - [Evidencia de la reunión de equipo de la semana 7 y 8](url)
+- [Retrospectiva Iteración 3](url)
 
