@@ -15,12 +15,12 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Crear el proyecto con la capa de red, la estructura MVVM y la configuración de pruebas | Juan Pablo Vargas | |
-| Construir la base visual (tema claro y oscuro) y la navegación de la app | Juan Pablo Vargas | |
-| Crear los componentes de carga, error, vacío y avisos | Juan Pablo Vargas | |
-| Construir la selección de rol y el menú de rol | Juan Pablo Vargas | |
-| Agregar el botón + en Álbumes (solo coleccionista) | Juan Pablo Vargas | |
-| Construir el formulario de creación con sus validaciones | Juan Pablo Vargas | |
-| Implementar la creación del álbum | Juan Pablo Vargas | |
-| Realizar las pruebas de la historia | Juan Pablo Vargas | |
+| Crear el proyecto con la capa de red, la estructura MVVM y la configuración de pruebas | Juan Pablo Vargas | [HU07 · T1 · #2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/2) |
+| Construir la base visual (tema claro y oscuro) y la navegación de la app | Juan Pablo Vargas | [HU07 · T2 · #3](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/3) |
+| Crear los componentes de carga, error, vacío y avisos | Juan Pablo Vargas | [HU07 · T3 · #4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/4) |
+| Construir la selección de rol y el menú de rol | Juan Pablo Vargas | [HU07 · T4 · #5](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/5) |
+| Agregar el botón + en Álbumes (solo coleccionista) | Juan Pablo Vargas | [HU07 · T5 · #6](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/6) |
+| Construir el formulario de creación con sus validaciones | Juan Pablo Vargas | [HU07 · T6 · #7](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/7) |
+| Implementar la creación del álbum | Juan Pablo Vargas | [HU07 · T7 · #8](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/8) |
+| Realizar las pruebas de la historia | Juan Pablo Vargas | [HU07 · T8 · #9](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/9) |
 
