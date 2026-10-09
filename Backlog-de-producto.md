@@ -28,9 +28,9 @@
 
 | Integrante            | Sprint 1 | Sprint 2 | Sprint 3 |
 |-----------------------|:--------:|:--------:|:--------:|
-| Jesus Sebastian Gomez |   HU02   |   HU05 o HU08 |          |
+| Jesus Sebastian Gomez |   HU02   |   HU05   |          |
 | Juan Felipe Quiñonez  |   HU03   |   HU04 o HU12 |          |
-| Juan Pablo Vargas     |   HU07   |   HU05 o HU08 |          |
+| Juan Pablo Vargas     |   HU07   |   HU08   |   HU14   |
 | Juan David Zea        |   HU01   |   HU04 o HU12 |          |
 
 ## Puntos acumulados por integrante
