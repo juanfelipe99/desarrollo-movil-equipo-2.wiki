@@ -14,8 +14,8 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Agregar el botón Agregar premio en el detalle de artista | Juan Pablo Vargas | |
-| Construir la pantalla para elegir el premio y la fecha con sus validaciones | Juan Pablo Vargas | |
-| Implementar la asociación del premio al artista | Juan Pablo Vargas | |
-| Mostrar el premio nuevo en el detalle del artista | Juan Pablo Vargas | |
-| Realizar las pruebas de la historia | Juan Pablo Vargas | |
+| Agregar el botón Agregar premio en el detalle de artista | Juan Pablo Vargas | [HU14 · T1 · #16](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/16) |
+| Construir la pantalla para elegir el premio y la fecha con sus validaciones | Juan Pablo Vargas | [HU14 · T2 · #17](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/17) |
+| Implementar la asociación del premio al artista | Juan Pablo Vargas | [HU14 · T3 · #18](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/18) |
+| Mostrar el premio nuevo en el detalle del artista | Juan Pablo Vargas | [HU14 · T4 · #19](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/19) |
+| Realizar las pruebas de la historia | Juan Pablo Vargas | [HU14 · T5 · #20](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/20) |
