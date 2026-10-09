@@ -3,7 +3,7 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 
 ## 👥 Equipo
 
-- **Jesus Gomez**
+- **Jesus Sebastian Gomez**
 - **Juan Felipe Quiñonez**
 - **Juan Pablo Vargas**
 - **Juan David Zea**
