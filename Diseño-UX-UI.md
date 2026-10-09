@@ -1,1 +1,10 @@
-## Diseño UX/UI
+**Mockups:** https://vinilos-pantallas-orden-por-sprints.vercel.app?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1
+
+**Prototipo navegable:** https://vinilos-prototipo-navegable-versi-n.vercel.app?_vercel_share=1tji0A4sWH3YxNMTlM9zElhFWY79P4nO
+
+## Mapa de navegación
+
+<img width="880" height="630" alt="image" src="https://github.com/user-attachments/assets/01426707-f7ce-4df4-80bc-d9869470f7dc" />
+
+
+
