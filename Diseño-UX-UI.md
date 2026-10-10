@@ -4,7 +4,5 @@
 
 ## Mapa de navegación
 
-<img width="880" height="630" alt="image" src="https://github.com/user-attachments/assets/01426707-f7ce-4df4-80bc-d9869470f7dc" />
-
-
+<img width="880" height="630" alt="Mapa de navegación" src="https://github.com/user-attachments/assets/11f0a75e-2a45-4d7c-b0e7-42eff5705c38" />
 
