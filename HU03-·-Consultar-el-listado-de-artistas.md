@@ -4,7 +4,7 @@ Nombre | Consultar el listado de artistas
 Descripción | Como usuario visitante quiero ver el artistas para saber todos los artistas existentes
 Criterios de aceptación | 
 
-Mockups | <to-do>
+Mockups | TO-DO
 Autor | Juan Felipe Quiñonez
 
 
