@@ -43,6 +43,8 @@
 | Juan David Zea        |     3     |     8     |     10 0 11      |
 
 ## Mapa de historias de usuario
-Link a Miro : https://miro.com/app/board/uXjVEdcaqOo=/
+
 <img width="350" height="495" alt="image" src="https://github.com/user-attachments/assets/b20caa6c-cf97-48cc-997f-338625fe19ad" />
+
+Link a Miro: https://miro.com/app/board/uXjVHk9DiXo=/?share_link_id=205731189471
 
