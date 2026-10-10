@@ -2,7 +2,7 @@
 
 | Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
-| 1 | 07/10/2026 | Slack | [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0C7LKW5DNE) · [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAIveffwRTbS5fiSmA28yYWAeIfRL5sCY-buPyboEHfIWE?e=NabTeE) |
+| 1 | 07/10/2026 | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAIveffwRTbS5fiSmA28yYWAeIfRL5sCY-buPyboEHfIWE?e=NabTeE) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0C7LKW5DNE) |
 | 2 | | Slack | |
 
 ## Sprint 1
