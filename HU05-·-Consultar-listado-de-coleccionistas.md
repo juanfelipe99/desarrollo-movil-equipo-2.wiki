@@ -1,23 +1,23 @@
-## HU05 · Consultar listado de coleccionistas</span></h2>
-Identificador | HU05
--- | --
-Nombre | Consultar listado de coleccionistas
-Descripción | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese
-Criterios de aceptación | * Al ingresar a la sección Coleccionistas, se muestra el listado de coleccionistas registrados y la cantidad total
-  | * Cada elemento del listado muestra el nombre del coleccionista, la cantidad de álbumes en su colección, su correo electrónico y un indicador para acceder al detalle
-  | * Mientras se consulta el listado, se muestra un indicador de carga con elementos visuales de espera
-  | * Si no existen coleccionistas registrados, se muestra el mensaje «No hay coleccionistas registrados»
-  | * Si ocurre un error de conexión al cargar el listado, se muestra un mensaje informativo y la opción «Reintentar»
-  | * Al seleccionar «Reintentar», se vuelve a intentar cargar el listado de coleccionistas
-  | * El usuario puede navegar entre las secciones Álbumes, Artistas y Coleccionistas mediante la navegación inferior
-Mockups | <img width="982" height="612" alt="image" src="https://github.com/user-attachments/assets/a9e9c70b-ddd3-4937-afb4-5b4bc97dc377" />
-Autor | Jesus Sebastian Gomez
+| **Identificador** | HU05 |
+|---|---|
+| **Nombre** | Consultar listado de coleccionistas |
+| **Descripción** | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
+| **Criterios de aceptación** | * Al ingresar a la sección Coleccionistas, se muestra el listado de coleccionistas registrados y la cantidad total |
+| | * Cada elemento del listado muestra el nombre del coleccionista, la cantidad de álbumes en su colección, su correo electrónico y un indicador para acceder al detalle |
+| | * Mientras se consulta el listado, se muestra un indicador de carga con elementos visuales de espera |
+| | * Si no existen coleccionistas registrados, se muestra el mensaje No hay coleccionistas registrados |
+| | * Si ocurre un error de conexión al cargar el listado, se muestra un mensaje informativo y la opción Reintentar |
+| | * Al seleccionar Reintentar, se vuelve a intentar cargar el listado de coleccionistas |
+| | * El usuario puede navegar entre las secciones Álbumes, Artistas y Coleccionistas mediante la navegación inferior |
+| **Mockups** | <img width="982" height="612" alt="image" src="https://github.com/user-attachments/assets/a9e9c70b-ddd3-4937-afb4-5b4bc97dc377" /> |
+| **Autor** | Jesus Sebastian Gomez |
 
 ## Tareas
-Descripción | Responsable | Issue
--- | -- | --
-Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/40)
-Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/41)
-Implementar los estados de carga, lista vacía, error de conexión y la acción «Reintentar» | Jesus Sebastian Gomez | [HU05 · T3 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/42)
-Implementar la navegación desde la sección Coleccionistas hacia el detalle y la navegación inferior entre secciones | Jesus Sebastian Gomez | [HU05 · T4 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/43)
-Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/44)
+
+| **Descripción** | **Responsable** | **Issue** |
+|---|---|---|
+| Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 · #40](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/40) |
+| Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 · #41](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/41) |
+| Implementar los estados de carga, lista vacía, error de conexión y la acción Reintentar | Jesus Sebastian Gomez | [HU05 · T3 · #42](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/42) |
+| Implementar la navegación desde la sección Coleccionistas hacia el detalle y la navegación inferior entre secciones | Jesus Sebastian Gomez | [HU05 · T4 · #43](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/43) |
+| Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 · #44](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/44) |
