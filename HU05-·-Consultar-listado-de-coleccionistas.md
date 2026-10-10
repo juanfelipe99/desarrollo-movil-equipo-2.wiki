@@ -16,8 +16,8 @@ Autor | Jesus Sebastian Gomez
 ## Tareas
 Descripción | Responsable | Issue
 -- | -- | --
-Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 ·](espacio para link)
-Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 ·](espacio para link)
-Implementar los estados de carga, lista vacía, error de conexión y la acción «Reintentar» | Jesus Sebastian Gomez | [HU05 · T3 ·](espacio para link)
-Implementar la navegación desde la sección Coleccionistas hacia el detalle y la navegación inferior entre secciones | Jesus Sebastian Gomez | [HU05 · T4 ·](espacio para link)
-Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 ·](espacio para link)
+Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/40)
+Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/41)
+Implementar los estados de carga, lista vacía, error de conexión y la acción «Reintentar» | Jesus Sebastian Gomez | [HU05 · T3 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/42)
+Implementar la navegación desde la sección Coleccionistas hacia el detalle y la navegación inferior entre secciones | Jesus Sebastian Gomez | [HU05 · T4 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/43)
+Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 ·](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/44)
