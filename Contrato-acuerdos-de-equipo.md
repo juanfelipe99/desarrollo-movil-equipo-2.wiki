@@ -1,9 +1,3 @@
-# Acuerdos y metodología de trabajo del equipo
- 
-**Ingeniería de software para aplicaciones móviles**
- 
----
- 
 ## 1. Integrantes del equipo
  
 | Nombre | Correo electrónico |
