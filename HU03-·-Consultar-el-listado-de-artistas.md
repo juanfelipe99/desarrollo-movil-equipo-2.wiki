@@ -2,7 +2,7 @@ Identificador | HU03
 -- | --
 Nombre | Consultar el listado de artistas
 Descripción | Como usuario visitante quiero ver el artistas para saber todos los artistas existentes
-| **Criterios de aceptación** | * Al ingresar a la sección Artistas desde la navegación inferior, se muestra el listado de todos los artistas registrados, incluyendo músicos y bandas |
+| Criterios de aceptación | * Al ingresar a la sección Artistas desde la navegación inferior, se muestra el listado de todos los artistas registrados, incluyendo músicos y bandas |
 | | * Cada artista muestra su imagen (o sus iniciales si no tiene imagen disponible), su nombre y una etiqueta que indica si es Músico o Banda |
 | | * Para los músicos se muestra el año de nacimiento («Nació en …») y para las bandas el año de creación («Creada en …») |
 | | * Se muestran los filtros «Todos», «Músicos» y «Bandas»; por defecto está seleccionado «Todos» y al seleccionar otro filtro el listado muestra solo los artistas de ese tipo |
