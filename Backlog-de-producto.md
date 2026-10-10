@@ -1,3 +1,6 @@
+## Story Mapping 
+<img width="1276" height="897" alt="image" src="https://github.com/user-attachments/assets/4599a3e5-0813-48ab-b475-aa361a0d6992" />
+
 ## Historias de usuario
 
 | ID | Nombre | Historia | Puntos |
