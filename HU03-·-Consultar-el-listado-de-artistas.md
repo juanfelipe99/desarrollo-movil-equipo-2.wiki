@@ -2,7 +2,7 @@ Identificador | HU03
 -- | --
 Nombre | Consultar el listado de artistas
 Descripción | Como usuario visitante quiero ver el artistas para saber todos los artistas existentes
-Criterios de aceptación | * Al ingresar a la sección Artistas desde la navegación inferior, se muestra el listado de todos los artistas registrados, incluyendo músicos y bandas
+Criterios de aceptación | * Al ingresar a la sección Artistas desde la navegación inferior, se muestra el listado de todos los artistas registrados
   | * Cada artista del listado muestra su imagen y su nombre
   | * Si la imagen de un artista no está disponible o no carga, se muestra una imagen por defecto sin afectar el resto del listado
   | * El listado se presenta ordenado alfabéticamente por nombre
