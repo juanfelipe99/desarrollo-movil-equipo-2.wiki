@@ -1,26 +1,28 @@
-
 Identificador | HU02
 -- | --
 Nombre | Consultar la información detallada de un álbum
 Descripción | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él
-Criterios de aceptación | * Al seleccionar un álbum del catálogo se muestra su información detallada
-  | * Se presenta la información disponible del álbum, incluyendo nombre, portada, fecha de lanzamiento y género musical
-  | * Se muestran los artistas y las canciones asociadas al álbum cuando exista esta información
-  | * El usuario puede regresar al catálogo de álbumes desde la vista de detalle
-  | * Si no se encuentra la información del álbum, se muestra un mensaje informativo
-  | * Si ocurre un error al cargar el detalle, se informa al usuario y se permite volver a intentarlo
-Mockups | <img width="977" height="847" alt="image" src="https://github.com/user-attachments/assets/b49f991c-c4ba-4dc0-839d-e1d875f98dfc" />
+Criterios de aceptación | * Al seleccionar un álbum del catálogo, se muestra su detalle con la portada, nombre, artista, fecha de lanzamiento, género musical, sello discográfico y descripción
+  | * La sección de descripción permite consultar el contenido disponible y acceder a la opción «Ver más» cuando corresponda
+  | * Se muestra el listado de tracks asociados al álbum, incluyendo el nombre y la duración de cada canción
+  | * Si el álbum no tiene tracks, se muestra un mensaje informativo indicando que las canciones aparecerán cuando se registren
+  | * Se muestra la sección de comentarios con las opiniones registradas, incluyendo la información visible de cada comentario
+  | * Si el álbum no tiene comentarios, se muestra un mensaje informativo indicando que ningún coleccionista ha comentado el álbum todavía
+  | * Mientras se carga el detalle, se muestra un indicador de progreso y una representación visual de carga
+  | * Si ocurre un error de conexión al cargar el álbum, se muestra un mensaje informativo y la opción «Reintentar»
+  | * Al seleccionar «Reintentar», se vuelve a intentar cargar la información del álbum
+  | * El usuario puede regresar al catálogo mediante la flecha de navegación y acceder a las secciones Álbumes, Artistas y Coleccionistas desde la navegación inferior
+Mockups |<img width="977" height="847" alt="image" src="https://github.com/user-attachments/assets/af0ae8d5-1c68-4030-a03e-1e7172ed0e3b" />
 Autor | Jesus Sebastian Gomez
+
 
 ## Tareas
 
-| **Descripción** | **Responsable** | **Issue** |
-|---|---|---|
-| Crear el proyecto con la capa de red, la estructura MVVM y la configuración de pruebas | Juan Pablo Vargas | [HU07 · T1 · #2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/2) |
-| Construir la base visual (tema claro y oscuro) y la navegación de la app | Juan Pablo Vargas | [HU07 · T2 · #3](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/3) |
-| Crear los componentes de carga, error, vacío y avisos | Juan Pablo Vargas | [HU07 · T3 · #4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/4) |
-| Construir la selección de rol y el menú de rol | Juan Pablo Vargas | [HU07 · T4 · #5](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/5) |
-| Agregar el botón + en Álbumes (solo coleccionista) | Juan Pablo Vargas | [HU07 · T5 · #6](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/6) |
-| Construir el formulario de creación con sus validaciones | Juan Pablo Vargas | [HU07 · T6 · #7](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/7) |
-| Implementar la creación del álbum | Juan Pablo Vargas | [HU07 · T7 · #8](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/8) |
-| Realizar las pruebas de la historia | Juan Pablo Vargas | [HU07 · T8 · #9](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/9) |
+Descripción | Responsable | Issue
+-- | -- | --
+Construir la interfaz del detalle del álbum según el mockup, incluyendo información general, descripción, tracks y comentarios | Jesus Sebastian Gomez | HU02 · T1
+Implementar la consulta del detalle del álbum mediante la capa de red y MVVM, incluyendo la navegación desde el catálogo | Jesus Sebastian Gomez | HU02 · T2
+Implementar los estados de carga, error de conexión y acción de reintento | Jesus Sebastian Gomez | HU02 · T3
+Implementar los estados vacíos y la visualización de tracks, comentarios y opción «Ver más» en la descripción | Jesus Sebastian Gomez | HU02 · T4
+Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos y los errores de conexión | Jesus Sebastian Gomez | HU02 · T5
+
