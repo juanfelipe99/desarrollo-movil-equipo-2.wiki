@@ -29,18 +29,18 @@
 | Integrante            | Sprint 1 | Sprint 2 | Sprint 3 |
 |-----------------------|:--------:|:--------:|:--------:|
 | Jesus Sebastian Gomez |   HU02   |   HU05   |   HU13       |
-| Juan Felipe Quiñonez  |   HU03   |   HU04 o HU12 |          |
+| Juan Felipe Quiñonez  |   HU03   |   HU04|   H10       |
 | Juan Pablo Vargas     |   HU07   |   HU08   |   HU14   |
-| Juan David Zea        |   HU01   |   HU04 o HU12 |          |
+| Juan David Zea        |   HU01   |   HU12 |    H11      |
 
 ## Puntos acumulados por integrante
 
 | Integrante            | Sprint 1  | Sprint 2  | Sprint 3   |
 |-----------------------|:---------:|:---------:|:----------:|
 | Jesus Sebastian Gomez |     5     |     7     |     10     |
-| Juan Felipe Quiñonez  |     3     |     8     |     10 o 11      |
+| Juan Felipe Quiñonez  |     3     |     8     |     10     |
 | Juan Pablo Vargas     |     5     |     7     |     10     |
-| Juan David Zea        |     3     |     8     |     10 0 11      |
+| Juan David Zea        |     3     |     8     |     11      |
 
 ## Mapa de historias de usuario
 
