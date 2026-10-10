@@ -1,6 +1,3 @@
-## Story Mapping 
-<img width="1276" height="897" alt="image" src="https://github.com/user-attachments/assets/4599a3e5-0813-48ab-b475-aa361a0d6992" />
-
 ## Historias de usuario
 
 | ID | Nombre | Historia | Puntos |
@@ -44,3 +41,8 @@
 | Juan Felipe Quiñonez  |     3     |     8     |     10 o 11      |
 | Juan Pablo Vargas     |     5     |     7     |     10     |
 | Juan David Zea        |     3     |     8     |     10 0 11      |
+
+## Mapa de historias de usuario
+
+<img width="350" height="495" alt="image" src="https://github.com/user-attachments/assets/b20caa6c-cf97-48cc-997f-338625fe19ad" />
+
