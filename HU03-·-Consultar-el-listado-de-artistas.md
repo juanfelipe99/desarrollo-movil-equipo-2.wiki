@@ -11,4 +11,8 @@ Autor | Juan Felipe Quiñonez
 
 Descripción | Responsable | Issue
 -- | -- | --
+Construir la interfaz del listado de artistas según el mockup, mostrando la imagen y el nombre de cada artista | Juan Felipe Quiñonez | [HU03 · T1](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/28)
+Implementar la consulta del listado de artistas (músicos y bandas) mediante la capa de red y MVVM, incluyendo los estados de carga, vacío y error de conexión con reintento | Juan Felipe Quiñonez | [HU03 · T2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/29)
+Realizar las pruebas de la historia, verificando la carga exitosa del listado, el estado vacío y los errores de conexión | Juan Felipe Quiñonez | [HU03 · T3](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/30)
+
 
