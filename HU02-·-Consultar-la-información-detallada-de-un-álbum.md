@@ -20,9 +20,9 @@ Autor | Jesus Sebastian Gomez
 
 Descripción | Responsable | Issue
 -- | -- | --
-Construir la interfaz del detalle del álbum según el mockup, incluyendo información general, descripción, tracks y comentarios | Jesus Sebastian Gomez | HU02 · T1
-Implementar la consulta del detalle del álbum mediante la capa de red y MVVM, incluyendo la navegación desde el catálogo | Jesus Sebastian Gomez | HU02 · T2
-Implementar los estados de carga, error de conexión y acción de reintento | Jesus Sebastian Gomez | HU02 · T3
-Implementar los estados vacíos y la visualización de tracks, comentarios y opción «Ver más» en la descripción | Jesus Sebastian Gomez | HU02 · T4
-Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos y los errores de conexión | Jesus Sebastian Gomez | HU02 · T5
+Construir la interfaz del detalle del álbum según el mockup, incluyendo información general, descripción, tracks y comentarios | Jesus Sebastian Gomez | [HU02 · T1](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/22)
+Implementar la consulta del detalle del álbum mediante la capa de red y MVVM, incluyendo la navegación desde el catálogo | Jesus Sebastian Gomez | [HU02 · T2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/23)
+Implementar los estados de carga, error de conexión y acción de reintento | Jesus Sebastian Gomez | [HU02 · T3](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/24)
+Implementar los estados vacíos y la visualización de tracks, comentarios y opción «Ver más» en la descripción | Jesus Sebastian Gomez | [HU02 · T4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/25)
+Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos y los errores de conexión | Jesus Sebastian Gomez | [HU02 · T5](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/26)
 
