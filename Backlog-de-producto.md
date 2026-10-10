@@ -37,10 +37,10 @@
 
 | Integrante            | Sprint 1  | Sprint 2  | Sprint 3   |
 |-----------------------|:---------:|:---------:|:----------:|
-| Jesus Sebastian Gomez |     5     |     7     |     10     |
+| Jesus Sebastian Gomez |     5     |     7     |     9      |
 | Juan Felipe Quiñonez  |     3     |     8     |     10     |
 | Juan Pablo Vargas     |     5     |     7     |     10     |
-| Juan David Zea        |     3     |     8     |     11      |
+| Juan David Zea        |     3     |     8     |     11     |
 
 ## Mapa de historias de usuario
 
