@@ -12,7 +12,7 @@
 | | * Si ocurre un error de conexión al cargar el listado, se muestra el mensaje No pudimos cargar los artistas y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar el listado de artistas |
 | | * Al seleccionar un artista, se navega a su detalle |
-| **Mockups** | <img width="1000" height="700" alt="Sprint 1 · HU03 · Lista de artistas" src="https://github.com/user-attachments/assets/30174895-7d5a-49e0-8a79-41c9c7437da4" /> |
+| **Mockups** | <img width="984" height="601.5" alt="Sprint 1 · HU03 · Lista de artistas" src="https://github.com/user-attachments/assets/ddd8c021-f91c-41a4-a438-9516ff68de8f" /> |
 | **Autor** | Juan Felipe Quiñonez |
 
 ## Tareas
