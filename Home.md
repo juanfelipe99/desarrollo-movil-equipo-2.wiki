@@ -19,17 +19,17 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [Retrospectiva Inception](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Retrospectiva-Inception)
 
 ## Sprint 1
-- [APK listo para instalar Iteración 1](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
+- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 3 y 4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-1)
-- [Retrospectiva Iteración 1](url)
+- [Retrospectiva Sprint 1](url)
 
 ## Sprint 2
-- [APK listo para instalar Iteración 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
+- [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 5 y 6](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-2)
-- [Retrospectiva Iteración 2](url)
+- [Retrospectiva Sprint 2](url)
 
 ## Sprint 3
-- [APK listo para instalar Iteración 3](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
+- [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 7 y 8](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-3)
-- [Retrospectiva Iteración 3](url)
+- [Retrospectiva Sprint 3](url)
 
