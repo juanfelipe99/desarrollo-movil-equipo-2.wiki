@@ -22,6 +22,6 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz del detalle del artista según el mockup, con sus variantes de músico (fecha de nacimiento y banda) y banda (fecha de creación e integrantes), incluyendo descripción, álbumes y premios | Juan Felipe Quiñonez | [HU04 · T1 · #32](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/32) |
-| Implementar la consulta del detalle del artista mediante la capa de red y MVVM, incluyendo la navegación desde el listado de artistas y los estados de carga, vacíos y error de conexión con reintento | Juan Felipe Quiñonez | [HU04 · T2 · #33](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/33) |
-| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos de álbumes y premios y los errores de conexión | Juan Felipe Quiñonez | [HU04 · T3 · #34](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/34) |
+| Construir la interfaz del detalle del artista según el mockup, con sus variantes de músico (fecha de nacimiento y banda) y banda (fecha de creación e integrantes), incluyendo descripción, álbumes y premios | Juan Felipe Quiñonez | [HU04 · T1 · #32](../issues/32) |
+| Implementar la consulta del detalle del artista mediante la capa de red y MVVM, incluyendo la navegación desde el listado de artistas y los estados de carga, vacíos y error de conexión con reintento | Juan Felipe Quiñonez | [HU04 · T2 · #33](../issues/33) |
+| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos de álbumes y premios y los errores de conexión | Juan Felipe Quiñonez | [HU04 · T3 · #34](../issues/34) |
