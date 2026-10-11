@@ -12,7 +12,7 @@
 | | * Si ocurre un error de conexión al cargar el coleccionista, se muestra el mensaje No pudimos cargar el coleccionista y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar la información del coleccionista |
 | | * El usuario puede regresar mediante la flecha de navegación y acceder a las secciones Álbumes, Artistas y Coleccionistas desde la navegación inferior |
-| **Mockups** | <img width="1000" height="700" alt="Sprint 3 · HU06 · Detalle de coleccionista" src="https://github.com/user-attachments/assets/e3709af2-12d4-4366-a2e6-b9c17bc194b3" /> |
+| **Mockups** | <img width="984" height="704" alt="Sprint 3 · HU06 · Detalle de coleccionista" src="https://github.com/user-attachments/assets/fc20ee01-9219-4f49-8a95-66febb1a8dc0" /> |
 | **Autor** | Juan Felipe Quiñonez |
 
 ## Tareas
