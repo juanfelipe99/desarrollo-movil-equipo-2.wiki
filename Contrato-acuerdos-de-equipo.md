@@ -25,7 +25,7 @@ Los tiempos pueden estar sujetos a cambios según disponibilidad y bajo previo a
 
 ### 2.2 Reunión de los lunes
 
-Adicionalmente, el equipo se reunirá los **lunes de 8:00 p. m. a 9:00 p. m.** mediante videollamada en Slack. Esta reunión aplica las mismas condiciones de los demás espacios de trabajo conjunto: puntualidad y aviso previo de por lo menos una hora de anticipación en caso de no poder asistir.
+Adicionalmente, el equipo se reunirá los **lunes de 8:00 p. m. a 9:00 p. m.** mediante videollamada en Slack. Esta reunión es obligatoria para todos los integrantes y aplica las mismas condiciones de los demás espacios de trabajo conjunto: puntualidad y aviso previo de por lo menos una hora de anticipación en caso de no poder asistir.
 
 ### 2.3 Canales de comunicación
 
@@ -41,7 +41,7 @@ Nos comprometemos a asistir de manera puntual a por lo menos una de las sesiones
 
 ### 2.6 Espíritu colaborativo y respeto
 
-Nos comprometemos a disponer siempre un espíritu colaborativo y respetuoso a lo largo de la realización del proyecto y a comunicar de forma oportuna cualquier desagravio que suponga o afecte la sana convivencia.
+Nos comprometemos a disponer siempre un espíritu colaborativo y respetuoso a lo largo de la realización del proyecto y a comunicar de forma oportuna cualquier desacuerdo o situación que afecte la sana convivencia.
 
 ### 2.7 Comunicación de problemas técnicos
 
