@@ -2,9 +2,8 @@
 |---|---|
 | **Nombre** | Crear premios |
 | **Descripción** | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas |
-| **Criterios de aceptación** | * Desde la opción Agregar premio, el coleccionista puede consultar los premios existentes y acceder a la opción Crear premio nuevo |
+| **Criterios de aceptación** | * Desde la pantalla Agregar premio, el coleccionista puede acceder a la opción Crear premio nuevo. |
 | | * Al seleccionar Crear premio nuevo, se muestra un formulario con los campos nombre del premio, organización y descripción |
-| | * El formulario permite ingresar la fecha de premiación y consultar los premios existentes para seleccionar uno cuando corresponda |
 | | * Los campos obligatorios se identifican visualmente y, si se intenta guardar con campos vacíos o inválidos, se muestran mensajes de validación debajo de los campos correspondientes |
 | | * Al guardar un premio válido, se muestra el progreso de la operación y, al finalizar correctamente, se regresa a Agregar premio con el nuevo premio disponible para seleccionarlo |
 | | * Si ocurre un error al guardar el premio, se muestra un aviso de error y se conservan los datos ingresados para permitir un nuevo intento |
