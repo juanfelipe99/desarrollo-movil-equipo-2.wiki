@@ -10,7 +10,7 @@
 | | * Si ocurre un error de conexión al consultar el catálogo, se muestra un mensaje informativo y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar la información del catálogo de álbumes |
 | | * El usuario puede acceder y alternar entre las secciones Álbumes, Artistas y Coleccionistas desde la navegación inferior |
-| **Mockups** | <img width="880" height="630" alt="Sprint 1 · HU01 · Lista de álbumes" src="https://github.com/user-attachments/assets/c9d7596b-c106-4c7e-8b84-587e331ac237" /> |
+| **Mockups** | <img width="984" height="601.5" alt="Sprint 1 · HU01 · Lista de álbumes" src="https://github.com/user-attachments/assets/e2ed5e7b-6d89-46e9-b0e0-db9489a9b75c" /> |
 | **Autor** | Juan David Zea González |
 
 ## Tareas
