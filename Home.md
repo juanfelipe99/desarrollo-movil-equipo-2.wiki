@@ -16,20 +16,20 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Diseño UX/UI|Diseño-UX-UI]]
 - [[Contrato/acuerdos de equipo|Contrato-acuerdos-de-equipo]]
 - [[Reuniones de equipo semana 1 y 2|Reuniones#inception]]
-- [[Retrospectiva Inception|Retrospectiva-Inception]]
+- [[Retrospectiva Inception|Retrospectivas#inception]]
 
 ## Sprint 1
 - [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
 - [[Reuniones de equipo semana 3 y 4|Reuniones#sprint-1]]
-- [Retrospectiva Sprint 1](url)
+- [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
 
 ## Sprint 2
 - [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
 - [[Reuniones de equipo semana 5 y 6|Reuniones#sprint-2]]
-- [Retrospectiva Sprint 2](url)
+- [[Retrospectiva Sprint 2|Retrospectivas#sprint-2]]
 
 ## Sprint 3
 - [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
 - [[Reuniones de equipo semana 7 y 8|Reuniones#sprint-3]]
-- [Retrospectiva Sprint 3](url)
+- [[Retrospectiva Sprint 3|Retrospectivas#sprint-3]]
 
