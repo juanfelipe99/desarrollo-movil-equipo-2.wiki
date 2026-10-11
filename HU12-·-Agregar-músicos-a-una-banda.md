@@ -12,7 +12,7 @@
 | | * Si no hay músicos disponibles para asociar, se muestra un mensaje informativo indicando ese estado |
 | | * Si ocurre un error de conexión, se muestra un mensaje informativo con la opción Reintentar y se conserva la selección del usuario |
 | | * Si la banda o el músico ya no existen, se muestra un mensaje indicándolo y se actualiza el listado |
-| **Mockups** | <img width="1087" height="432" alt="Sprint 2 · HU12 · Agregar integrante a una banda" src="https://github.com/user-attachments/assets/0b7a24c3-d712-4a0d-95ba-23909cb33908" /> |
+| **Mockups** | <img width="966.2" height="384" alt="Sprint 2 · HU12 · Agregar integrante a una banda" src="https://github.com/user-attachments/assets/0b7a24c3-d712-4a0d-95ba-23909cb33908" /> |
 | **Autor** | Juan David Zea González |
 
 ## Tareas
