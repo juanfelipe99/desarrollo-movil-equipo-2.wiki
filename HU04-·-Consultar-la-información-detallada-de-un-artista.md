@@ -15,7 +15,7 @@
 | | * Si ocurre un error de conexión al cargar el artista, se muestra el mensaje No pudimos cargar el artista y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar la información del artista |
 | | * El usuario puede regresar mediante la flecha de navegación y acceder a las secciones Álbumes, Artistas y Coleccionistas desde la navegación inferior |
-| **Mockups** | <img width="1000" height="700" alt="Sprint 2 · HU04 · Detalle de artista" src="https://github.com/user-attachments/assets/d31e97c9-9ad7-4f05-bc98-6ed5b7ba0903" /> |
+| **Mockups** | <img width="977.6" height="691.2" alt="Sprint 2 · HU04 · Detalle de artista" src="https://github.com/user-attachments/assets/2d06faa5-11fb-49cd-a6d7-67a55a6d200a" /> |
 | **Autor** | Juan Felipe Quiñonez |
 
 ## Tareas
