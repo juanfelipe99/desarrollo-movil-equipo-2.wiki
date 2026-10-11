@@ -19,6 +19,6 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz del detalle del coleccionista según el mockup, incluyendo datos de contacto, artistas favoritos, álbumes y comentarios | Juan Felipe Quiñonez | [HU06 · T1 · #36](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/36) |
-| Implementar la consulta del detalle del coleccionista mediante la capa de red y MVVM, incluyendo la navegación desde el listado de coleccionistas y los estados de carga, vacíos y error de conexión con reintento | Juan Felipe Quiñonez | [HU06 · T2 · #37](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/37) |
-| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos de favoritos, álbumes y comentarios y los errores de conexión | Juan Felipe Quiñonez | [HU06 · T3 · #38](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/38) |
+| Construir la interfaz del detalle del coleccionista según el mockup, incluyendo datos de contacto, artistas favoritos, álbumes y comentarios | Juan Felipe Quiñonez | [HU06 · T1 · #36](../issues/36) |
+| Implementar la consulta del detalle del coleccionista mediante la capa de red y MVVM, incluyendo la navegación desde el listado de coleccionistas y los estados de carga, vacíos y error de conexión con reintento | Juan Felipe Quiñonez | [HU06 · T2 · #37](../issues/37) |
+| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos de favoritos, álbumes y comentarios y los errores de conexión | Juan Felipe Quiñonez | [HU06 · T3 · #38](../issues/38) |
