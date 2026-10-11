@@ -19,10 +19,10 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Obtener del servidor los músicos y las bandas, y calcular el estado de cada músico: sin banda, integrante de otra banda o ya integrante | Juan David Zea González | [HU12 · T1 · #59](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/59) |
-| ViewModel con estados de carga, selección, envío en curso, éxito y error, evitando envíos duplicados | Juan David Zea González | [HU12 · T2 · #60](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/60) |
-| Pantalla de selección: buscador, lista de selección única con el estado de cada músico, integrantes actuales deshabilitados y validación Elige un músico | Juan David Zea González | [HU12 · T3 · #61](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/61) |
-| Diálogo de confirmación al agregar un músico que pertenece a otra banda | Juan David Zea González | [HU12 · T4 · #71](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/71) |
-| Integración con el detalle de la banda: botón Agregar integrante solo para el coleccionista, aviso de éxito y refresco de la lista de integrantes con el nuevo marcado | Juan David Zea González | [HU12 · T5 · #62](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/62) |
-| Manejo de errores: sin conexión con Reintentar conservando la selección, y banda o músico inexistente (404) | Juan David Zea González | [HU12 · T6 · #63](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/63) |
-| Pruebas de la historia: validación de todos los criterios, ejecución, errores y reintentos | Juan David Zea González | [HU12 · T7 · #64](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/64) |
+| Obtener del servidor los músicos y las bandas, y calcular el estado de cada músico: sin banda, integrante de otra banda o ya integrante | Juan David Zea González | [HU12 · T1 · #59](../issues/59) |
+| ViewModel con estados de carga, selección, envío en curso, éxito y error, evitando envíos duplicados | Juan David Zea González | [HU12 · T2 · #60](../issues/60) |
+| Pantalla de selección: buscador, lista de selección única con el estado de cada músico, integrantes actuales deshabilitados y validación Elige un músico | Juan David Zea González | [HU12 · T3 · #61](../issues/61) |
+| Diálogo de confirmación al agregar un músico que pertenece a otra banda | Juan David Zea González | [HU12 · T4 · #71](../issues/71) |
+| Integración con el detalle de la banda: botón Agregar integrante solo para el coleccionista, aviso de éxito y refresco de la lista de integrantes con el nuevo marcado | Juan David Zea González | [HU12 · T5 · #62](../issues/62) |
+| Manejo de errores: sin conexión con Reintentar conservando la selección, y banda o músico inexistente (404) | Juan David Zea González | [HU12 · T6 · #63](../issues/63) |
+| Pruebas de la historia: validación de todos los criterios, ejecución, errores y reintentos | Juan David Zea González | [HU12 · T7 · #64](../issues/64) |
