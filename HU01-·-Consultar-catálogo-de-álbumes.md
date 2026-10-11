@@ -17,8 +17,8 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Capa de datos: modelo Album y repositorio que traduce los errores de red y de servidor | Juan David Zea González | [HU01 · T1 · #53](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/53) |
-| Estados de carga, éxito, vacío y error, y la acción de reintento | Juan David Zea González | [HU01 · T2 · #54](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/54) |
-| Vista del catálogo: ítem, adaptador, marca Nuevo del álbum recién creado y vistas de carga, vacío y error con Reintentar | Juan David Zea González | [HU01 · T3 · #55](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/55) |
-| Navegación al detalle del álbum con su albumId | Juan David Zea González | [HU01 · T4 · #56](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/56) |
-| Realizar las pruebas de la historia | Juan David Zea González | [HU01 · T5 · #57](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/57) |
+| Capa de datos: modelo Album y repositorio que traduce los errores de red y de servidor | Juan David Zea González | [HU01 · T1 · #53](../issues/53) |
+| Estados de carga, éxito, vacío y error, y la acción de reintento | Juan David Zea González | [HU01 · T2 · #54](../issues/54) |
+| Vista del catálogo: ítem, adaptador, marca Nuevo del álbum recién creado y vistas de carga, vacío y error con Reintentar | Juan David Zea González | [HU01 · T3 · #55](../issues/55) |
+| Navegación al detalle del álbum con su albumId | Juan David Zea González | [HU01 · T4 · #56](../issues/56) |
+| Realizar las pruebas de la historia | Juan David Zea González | [HU01 · T5 · #57](../issues/57) |
