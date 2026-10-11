@@ -8,7 +8,7 @@
 | | * Al guardar un premio válido, se muestra el progreso de la operación y, al finalizar correctamente, se regresa a Agregar premio con el nuevo premio disponible para seleccionarlo |
 | | * Si ocurre un error al guardar el premio, se muestra un aviso de error y se conservan los datos ingresados para permitir un nuevo intento |
 | | * El botón Cancelar permite abandonar el formulario sin guardar el premio |
-| **Mockups** | <img width="1452" height="596" alt="image" src="https://github.com/user-attachments/assets/528c3031-0c39-48af-9621-ae02b4b57d15" /> |
+| **Mockups** | <img width="973.3" height="401" alt="Sprint 3 · HU13 · Crear premio (desde Agregar premio)" src="https://github.com/user-attachments/assets/cd909133-a0c8-4ff9-bff9-50aabf6f5d03" /> |
 | **Autor** | Jesus Sebastian Gomez |
 
 ## Tareas
