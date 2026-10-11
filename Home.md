@@ -18,17 +18,17 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [Reuniones de equipo semana 1 y 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#inception)
 - [Retrospectiva Inception](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Retrospectiva-Inception)
 
-## Iteración 1
+## Sprint 1
 - [APK listo para instalar Iteración 1](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 3 y 4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-1)
 - [Retrospectiva Iteración 1](url)
 
-## Iteración 2
+## Sprint 2
 - [APK listo para instalar Iteración 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 5 y 6](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-2)
 - [Retrospectiva Iteración 2](url)
 
-## Iteración 3
+## Sprint 3
 - [APK listo para instalar Iteración 3](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
 - [Reuniones de equipo semana 7 y 8](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-3)
 - [Retrospectiva Iteración 3](url)
