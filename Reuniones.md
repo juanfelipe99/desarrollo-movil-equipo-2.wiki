@@ -7,21 +7,21 @@
 
 ## Sprint 1
 
-| Semana | Fecha | Medio | Evidencia |
+| Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
 | 3 | | Slack | |
 | 4 | | Slack | |
 
 ## Sprint 2
 
-| Semana | Fecha | Medio | Evidencia |
+| Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
 | 5 | | Slack | |
 | 6 | | Slack | |
 
 ## Sprint 3
 
-| Semana | Fecha | Medio | Evidencia |
+| Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
 | 7 | | Slack | |
 | 8 | | Slack | |
