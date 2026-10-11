@@ -15,7 +15,7 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Crear el proyecto con la capa de red, la estructura MVVM y la configuración de pruebas | Juan Pablo Vargas | [HU07 · T1 · #2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/2) |
+| Crear el proyecto con la capa de red, la estructura MVVM y la configuración de pruebas | Juan Pablo Vargas | [HU07 · T1 · #2](../issues/2) |
 | Construir la base visual (tema claro y oscuro) y la navegación de la app | Juan Pablo Vargas | [HU07 · T2 · #3](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/3) |
 | Crear los componentes de carga, error, vacío y avisos | Juan Pablo Vargas | [HU07 · T3 · #4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/4) |
 | Construir la selección de rol y el menú de rol | Juan Pablo Vargas | [HU07 · T4 · #5](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/5) |
