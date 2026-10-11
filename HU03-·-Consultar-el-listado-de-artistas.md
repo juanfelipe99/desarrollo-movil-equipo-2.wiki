@@ -19,6 +19,6 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz del listado de artistas según el mockup, incluyendo los filtros Todos, Músicos y Bandas, el contador y el tipo y año de cada artista | Juan Felipe Quiñonez | [HU03 · T1 · #28](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/28) |
-| Implementar la consulta del listado de artistas (músicos y bandas) mediante la capa de red y MVVM, incluyendo los estados de carga, vacío y error de conexión con reintento | Juan Felipe Quiñonez | [HU03 · T2 · #29](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/29) |
-| Realizar las pruebas de la historia, verificando la carga exitosa del listado, el estado vacío y los errores de conexión | Juan Felipe Quiñonez | [HU03 · T3 · #30](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/30) |
+| Construir la interfaz del listado de artistas según el mockup, incluyendo los filtros Todos, Músicos y Bandas, el contador y el tipo y año de cada artista | Juan Felipe Quiñonez | [HU03 · T1 · #28](../issues/28) |
+| Implementar la consulta del listado de artistas (músicos y bandas) mediante la capa de red y MVVM, incluyendo los estados de carga, vacío y error de conexión con reintento | Juan Felipe Quiñonez | [HU03 · T2 · #29](../issues/29) |
+| Realizar las pruebas de la historia, verificando la carga exitosa del listado, el estado vacío y los errores de conexión | Juan Felipe Quiñonez | [HU03 · T3 · #30](../issues/30) |
