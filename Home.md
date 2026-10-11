@@ -15,7 +15,7 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [Backlog/Planeación](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Backlog-de-producto#historias-por-sprint)
 - [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Dise%C3%B1o-UX-UI)
 - [Contrato/acuerdos de equipo](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Contrato-acuerdos-de-equipo)
-- [Reuniones de equipo semana 1 y 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#inception)
+- [Reuniones de equipo semana 1 y 2](Reuniones#inception)
 - [Retrospectiva Inception](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Retrospectiva-Inception)
 
 ## Sprint 1
