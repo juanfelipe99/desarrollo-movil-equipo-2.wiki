@@ -16,8 +16,8 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 · #40](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/40) |
-| Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 · #41](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/41) |
-| Implementar los estados de carga, lista vacía, error de conexión y la acción Reintentar | Jesus Sebastian Gomez | [HU05 · T3 · #42](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/42) |
-| Dejar habilitada la selección de cada coleccionista para abrir su detalle, que se conectará cuando esté lista HU06 (sprint 3) | Jesus Sebastian Gomez | [HU05 · T4 · #43](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/43) |
-| Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 · #44](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/44) |
+| Construir la interfaz del listado de coleccionistas según el mockup, incluyendo nombre, correo, cantidad de álbumes e indicador de navegación | Jesus Sebastian Gomez | [HU05 · T1 · #40](../issues/40) |
+| Implementar la consulta del listado de coleccionistas mediante la capa de red y MVVM, incluyendo el conteo de registros | Jesus Sebastian Gomez | [HU05 · T2 · #41](../issues/41) |
+| Implementar los estados de carga, lista vacía, error de conexión y la acción Reintentar | Jesus Sebastian Gomez | [HU05 · T3 · #42](../issues/42) |
+| Dejar habilitada la selección de cada coleccionista para abrir su detalle, que se conectará cuando esté lista HU06 (sprint 3) | Jesus Sebastian Gomez | [HU05 · T4 · #43](../issues/43) |
+| Realizar las pruebas de la historia, verificando el listado, la carga, el estado vacío y los errores de conexión | Jesus Sebastian Gomez | [HU05 · T5 · #44](../issues/44) |
