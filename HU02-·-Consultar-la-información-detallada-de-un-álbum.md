@@ -19,8 +19,8 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz del detalle del álbum según el mockup, incluyendo información general, descripción, tracks y comentarios | Jesus Sebastian Gomez | [HU02 · T1 · #22](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/22) |
-| Implementar la consulta del detalle del álbum mediante la capa de red y MVVM, incluyendo la navegación desde el catálogo | Jesus Sebastian Gomez | [HU02 · T2 · #23](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/23) |
-| Implementar los estados de carga, error de conexión y acción de reintento | Jesus Sebastian Gomez | [HU02 · T3 · #24](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/24) |
-| Implementar los estados vacíos y la visualización de tracks, comentarios y opción Ver más en la descripción | Jesus Sebastian Gomez | [HU02 · T4 · #25](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/25) |
-| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos y los errores de conexión | Jesus Sebastian Gomez | [HU02 · T5 · #26](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/26) |
+| Construir la interfaz del detalle del álbum según el mockup, incluyendo información general, descripción, tracks y comentarios | Jesus Sebastian Gomez | [HU02 · T1 · #22](../issues/22) |
+| Implementar la consulta del detalle del álbum mediante la capa de red y MVVM, incluyendo la navegación desde el catálogo | Jesus Sebastian Gomez | [HU02 · T2 · #23](../issues/23) |
+| Implementar los estados de carga, error de conexión y acción de reintento | Jesus Sebastian Gomez | [HU02 · T3 · #24](../issues/24) |
+| Implementar los estados vacíos y la visualización de tracks, comentarios y opción Ver más en la descripción | Jesus Sebastian Gomez | [HU02 · T4 · #25](../issues/25) |
+| Realizar las pruebas de la historia, verificando la carga exitosa, los estados vacíos y los errores de conexión | Jesus Sebastian Gomez | [HU02 · T5 · #26](../issues/26) |
