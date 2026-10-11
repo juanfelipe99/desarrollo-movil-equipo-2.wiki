@@ -9,7 +9,7 @@
 | | * Si ocurre un error de conexión al cargar el listado, se muestra un mensaje informativo y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar el listado de coleccionistas |
 | | * El usuario puede navegar entre las secciones Álbumes, Artistas y Coleccionistas mediante la navegación inferior |
-| **Mockups** | <img width="982" height="612" alt="image" src="https://github.com/user-attachments/assets/a9e9c70b-ddd3-4937-afb4-5b4bc97dc377" /> |
+| **Mockups** | <img width="984" height="601.5" alt="Sprint 2 · HU05 · Lista de coleccionistas" src="https://github.com/user-attachments/assets/0d0c18eb-e8a6-4caa-bc64-12c032a028b3" /> |
 | **Autor** | Jesus Sebastian Gomez |
 
 ## Tareas
