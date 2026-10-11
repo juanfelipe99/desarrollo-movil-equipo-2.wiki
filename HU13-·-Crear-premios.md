@@ -15,9 +15,9 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Construir la interfaz de creación de premios según el mockup, incluyendo los campos nombre, organización y descripción | Jesus Sebastian Gomez | [HU13 · T1 · #46](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/46) |
-| Implementar el formulario de creación de premios con validaciones de campos obligatorios y mensajes de error | Jesus Sebastian Gomez | [HU13 · T2 · #47](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/47) |
-| Implementar la creación del premio mediante la capa de red y MVVM, incluyendo el envío de los datos al backend | Jesus Sebastian Gomez | [HU13 · T3 · #48](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/48) |
-| Implementar los estados de guardado, confirmación de creación y error, conservando los datos cuando falle la operación | Jesus Sebastian Gomez | [HU13 · T4 · #49](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/49) |
-| Integrar la navegación entre Agregar premio y Crear premio, incluyendo las acciones de cancelar y regresar al listado con el premio creado disponible | Jesus Sebastian Gomez | [HU13 · T5 · #50](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/50) |
-| Realizar las pruebas de la historia, verificando la creación exitosa, las validaciones, la cancelación y el manejo de errores | Jesus Sebastian Gomez | [HU13 · T6 · #51](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/51) |
+| Construir la interfaz de creación de premios según el mockup, incluyendo los campos nombre, organización y descripción | Jesus Sebastian Gomez | [HU13 · T1 · #46](../issues/46) |
+| Implementar el formulario de creación de premios con validaciones de campos obligatorios y mensajes de error | Jesus Sebastian Gomez | [HU13 · T2 · #47](../issues/47) |
+| Implementar la creación del premio mediante la capa de red y MVVM, incluyendo el envío de los datos al backend | Jesus Sebastian Gomez | [HU13 · T3 · #48](../issues/48) |
+| Implementar los estados de guardado, confirmación de creación y error, conservando los datos cuando falle la operación | Jesus Sebastian Gomez | [HU13 · T4 · #49](../issues/49) |
+| Integrar la navegación entre Agregar premio y Crear premio, incluyendo las acciones de cancelar y regresar al listado con el premio creado disponible | Jesus Sebastian Gomez | [HU13 · T5 · #50](../issues/50) |
+| Realizar las pruebas de la historia, verificando la creación exitosa, las validaciones, la cancelación y el manejo de errores | Jesus Sebastian Gomez | [HU13 · T6 · #51](../issues/51) |
