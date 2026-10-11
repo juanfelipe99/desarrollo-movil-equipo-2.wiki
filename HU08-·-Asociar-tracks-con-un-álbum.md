@@ -13,8 +13,8 @@
 
 | **Descripción** | **Responsable** | **Issue** |
 |---|---|---|
-| Agregar el botón Agregar track en el detalle de álbum | Juan Pablo Vargas | [HU08 · T1 · #11](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/11) |
-| Construir el formulario del track con sus validaciones | Juan Pablo Vargas | [HU08 · T2 · #12](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/12) |
-| Implementar el registro del track y actualizar la lista | Juan Pablo Vargas | [HU08 · T3 · #13](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/13) |
-| Realizar las pruebas de la historia | Juan Pablo Vargas | [HU08 · T4 · #14](https://github.com/juanfelipe99/desarrollo-movil-dream-team/issues/14) |
+| Agregar el botón Agregar track en el detalle de álbum | Juan Pablo Vargas | [HU08 · T1 · #11](../issues/11) |
+| Construir el formulario del track con sus validaciones | Juan Pablo Vargas | [HU08 · T2 · #12](../issues/12) |
+| Implementar el registro del track y actualizar la lista | Juan Pablo Vargas | [HU08 · T3 · #13](../issues/13) |
+| Realizar las pruebas de la historia | Juan Pablo Vargas | [HU08 · T4 · #14](../issues/14) |
 
