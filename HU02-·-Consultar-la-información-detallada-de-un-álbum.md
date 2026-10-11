@@ -12,7 +12,7 @@
 | | * Si ocurre un error de conexión al cargar el álbum, se muestra un mensaje informativo y la opción Reintentar |
 | | * Al seleccionar Reintentar, se vuelve a intentar cargar la información del álbum |
 | | * El usuario puede regresar al catálogo mediante la flecha de navegación y acceder a las secciones Álbumes, Artistas y Coleccionistas desde la navegación inferior |
-| **Mockups** | <img width="977" height="847" alt="image" src="https://github.com/user-attachments/assets/af0ae8d5-1c68-4030-a03e-1e7172ed0e3b" /> |
+| **Mockups** | <img width="984" height="601.5" alt="Sprint 1 · HU02 · Detalle de álbum" src="https://github.com/user-attachments/assets/08dffa53-008a-46ed-8f16-6fa8617fa3a7" /> |
 | **Autor** | Jesus Sebastian Gomez |
 
 ## Tareas
