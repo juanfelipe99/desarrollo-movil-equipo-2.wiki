@@ -11,25 +11,25 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 ---
 
 ## Inception 
-- [Repositorio](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
-- [Backlog/Planeación](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Backlog-de-producto#historias-por-sprint)
-- [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Dise%C3%B1o-UX-UI)
-- [Contrato/acuerdos de equipo](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Contrato-acuerdos-de-equipo)
+- [Repositorio](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [[Backlog/Planeación|Backlog-de-producto#historias-por-sprint]]
+- [[Diseño UX/UI|Diseño-UX-UI]]
+- [[Contrato/acuerdos de equipo|Contrato-acuerdos-de-equipo]]
 - [[Reuniones de equipo semana 1 y 2|Reuniones#inception]]
-- [Retrospectiva Inception](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Retrospectiva-Inception)
+- [[Retrospectiva Inception|Retrospectiva-Inception]]
 
 ## Sprint 1
-- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
-- [Reuniones de equipo semana 3 y 4](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-1)
+- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [[Reuniones de equipo semana 3 y 4|Reuniones#sprint-1]]
 - [Retrospectiva Sprint 1](url)
 
 ## Sprint 2
-- [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
-- [Reuniones de equipo semana 5 y 6](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-2)
+- [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [[Reuniones de equipo semana 5 y 6|Reuniones#sprint-2]]
 - [Retrospectiva Sprint 2](url)
 
 ## Sprint 3
-- [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-dream-team)
-- [Reuniones de equipo semana 7 y 8](https://github.com/juanfelipe99/desarrollo-movil-dream-team/wiki/Reuniones#sprint-3)
+- [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [[Reuniones de equipo semana 7 y 8|Reuniones#sprint-3]]
 - [Retrospectiva Sprint 3](url)
 
