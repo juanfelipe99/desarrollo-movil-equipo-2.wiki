@@ -4,7 +4,7 @@
 
 [Link a Miro](https://miro.com/app/board/uXjVEb5O7gs=/?share_link_id=681438351329)
 
-[[Reunión del 12/10/2026 (semana 2)|Retrospectivas#inception]]
+[[Reunión del 12/10/2026 (semana 2)|Reuniones#inception]]
 
 ### Estrella de mar
 
