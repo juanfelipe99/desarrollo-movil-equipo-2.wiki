@@ -4,6 +4,8 @@
 
 [Link a Miro](https://miro.com/app/board/uXjVEb5O7gs=/?share_link_id=681438351329)
 
+Reunión del 12/10/2026 (semana 2)
+
 ### Estrella de mar
 
 <img width="485" height="357.6" alt="image" src="https://github.com/user-attachments/assets/5a2fd274-af48-4109-a3f3-508d1eff1a43" />
