@@ -10,11 +10,11 @@
 
 ### Compromisos
 
-<img width="512" height="762.5" alt="image" src="https://github.com/user-attachments/assets/2a761535-a54c-42ee-b39b-b16d0b834c10" />
+<img width="341.3" height="508.3" alt="image" src="https://github.com/user-attachments/assets/2a761535-a54c-42ee-b39b-b16d0b834c10" />
 
 ### Acciones de mejora
 
-<img width="769" height="507.5" alt="image" src="https://github.com/user-attachments/assets/591557c5-7ac7-4bf1-949a-c5b60310854a" />
+<img width="512.6" height="338.3" alt="image" src="https://github.com/user-attachments/assets/591557c5-7ac7-4bf1-949a-c5b60310854a" />
 
 ## Sprint 1
 
