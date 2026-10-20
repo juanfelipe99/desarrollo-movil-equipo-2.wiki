@@ -9,7 +9,7 @@
 
 | Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
-| 3 | | Slack | |
+| 3 | | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQD61IqFSUwmSYMyg2uRmGuMAYouRZvvz7niAOJCzUBvzJI?e=hvNOk2) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0CABPAM22X) |
 | 4 | | Slack | |
 
 ## Sprint 2
