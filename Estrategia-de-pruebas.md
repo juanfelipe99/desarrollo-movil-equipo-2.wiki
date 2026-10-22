@@ -1,5 +1,3 @@
-# Desarrollo de aplicaciones móviles
-
 # Estrategia de pruebas – Sprint 1
 
 ## 1. Aplicación bajo pruebas
