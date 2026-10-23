@@ -19,11 +19,13 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Retrospectiva Inception|Retrospectivas#inception]]
 
 ## Sprint 1
-- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
-- [[Reuniones de equipo semana 3 y 4|Reuniones#sprint-1]]
-- [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
+
+- [[Retrospectiva Inception|Retrospectivas#inception]]
 - [Estrategia de pruebas Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas)
 - [[Diseño arquitectónico Sprint 1|Diseño-arquitectónico-·-Sprint-1]]
+- [[Reuniones de equipo semana 3 y 4|Reuniones#sprint-1]]
+- [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
+- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
 
 ## Sprint 2
 - [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
