@@ -11,7 +11,7 @@ La app sigue el patrón MVVM con Repository y Service Adapter, en una sola activ
 
 ## Diagrama de paquetes
 
-<img width="640" height="430" alt="Diagrama de paquetes · Sprint 1@1x" src="https://github.com/user-attachments/assets/9095f243-bf9d-4226-9002-46c47bcbfa85" />
+<img width="947" height="636" alt="Diagrama de paquetes · Sprint 1@1x" src="https://github.com/user-attachments/assets/9095f243-bf9d-4226-9002-46c47bcbfa85" />
 
 - En la raíz de com.equipo2.vinilos están VinilosApplication, MainActivity y AppContainer.
 - El paquete ui agrupa las pantallas por funcionalidad (role, thememode, albums, artists y collectors). Los estados de carga, error y vacío están en state y los avisos y utilidades en common.
@@ -20,7 +20,7 @@ La app sigue el patrón MVVM con Repository y Service Adapter, en una sola activ
 
 ## Diagrama de componentes
 
-<img width="600" height="415" alt="Diagrama de componentes · Sprint 1@1x" src="https://github.com/user-attachments/assets/c6fac408-1608-4127-97dd-5caf7a2f3a55" />
+<img width="947" height="655" alt="Diagrama de componentes · Sprint 1@1x" src="https://github.com/user-attachments/assets/c6fac408-1608-4127-97dd-5caf7a2f3a55" />
 
 - La interfaz observa a los ViewModels, estos usan los repositorios y el contenedor de dependencias los crea y los provee.
 - Los Service Adapters se comunican con BackVynils, una API REST en NestJS desplegada en Render, por HTTPS y JSON.
