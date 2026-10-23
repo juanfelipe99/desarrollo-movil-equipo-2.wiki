@@ -1,7 +1,5 @@
 Diseño arquitectónico de la aplicación Vinilos al cierre del Sprint 1. La app sigue el patrón **MVVM** con **Repository** y **Service Adapter**, en una sola actividad con navegación por fragments, y cubre las historias HU01, HU02, HU03 y HU07.
 
-> Para ver cualquier diagrama en tamaño completo basta con hacer clic sobre la imagen.
-
 ## Diagrama de clases
 
 <a href="imagenes/Sprint1-diagrama-de-clases.png"><img width="1000" alt="Diagrama de clases · Sprint 1" src="imagenes/Sprint1-diagrama-de-clases.png" /></a>
