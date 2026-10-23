@@ -1,4 +1,4 @@
-Diseño arquitectónico de la aplicación Vinilos al cierre del Sprint 1. La app sigue el patrón MVVM con Repository y Service Adapter, en una sola actividad con navegación por fragments, y cubre las historias HU01, HU02, HU03 y HU07.
+La app sigue el patrón MVVM con Repository y Service Adapter, en una sola actividad con navegación por fragments, y cubre las historias HU01, HU02, HU03 y HU07.
 
 ## Diagrama de clases
 
