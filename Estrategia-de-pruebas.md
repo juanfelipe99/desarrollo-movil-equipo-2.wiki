@@ -1,5 +1,3 @@
-# Estrategia de pruebas – Sprint 1
-
 ## 1. Aplicación bajo pruebas
 
 ### 1.1. Nombre de la aplicación
