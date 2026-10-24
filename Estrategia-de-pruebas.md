@@ -45,12 +45,22 @@ La aplicación propone una arquitectura basada en el patrón **MVVM (Model–Vie
 [PLACEHOLDER: Insertar diagrama de arquitectura MVVM de Vinilos móvil]
 
 ### 1.6. Diagrama de contexto
+En el diagrama de contexto se puede visualizar la aplicación como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos diferentes de usuarios: Visitantes y Coleccionistas).  
+ 
+Los coleccionistas pueden recibir la misma información que los visitantes, con la particularidad que además pueden realizar agregaciones entre álbumes, artistas y premios. 
 
-[PLACEHOLDER: Insertar diagrama de contexto de Vinilos móvil]
+<img width="800" height="720" alt="diagrama contexto moviles drawio" src="https://github.com/user-attachments/assets/93ff762f-b45a-45e5-a3e5-c69f7faf2df1" />
+
 
 ### 1.7. Modelo de datos
+El modelo de Vinilos gira en torno a los artistas (performer), que pueden ser solistas (Musician) o bandas (Band). Ambos se guardan en una sola tabla y una columna type dice cuál es cada uno. Un músico puede pertenecer a una banda a través de bandId. Los artistas y los álbumes tienen una relación de muchos a muchos. Cada álbum tiene sus canciones (track), su género y su sello discográfico. Los artistas también reciben premios: prize es el catálogo de premios y performer_prize guarda cada entrega con su fecha. 
 
-[PLACEHOLDER: Insertar modelo de datos de Vinilos móvil]
+ 
+
+Del otro lado están los coleccionistas (collector). Pueden tener álbumes en su colección con precio y estado (collector_album), dejar comentarios con calificación sobre los álbumes (comment) y marcar artistas como favoritos. Así el modelo une el catálogo musical con la actividad de los coleccionistas que lo usan. 
+
+<img width="720" height="720" alt="diagrama-modelo-datos" src="https://github.com/user-attachments/assets/97321d49-e95a-4742-93e0-d744e8f136b9" />
+
 
 ### 1.8. Modelo de GUI
 
