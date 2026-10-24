@@ -42,7 +42,8 @@ La aplicación propone una arquitectura basada en el patrón **MVVM (Model–Vie
 - **API Service:** gestiona las solicitudes HTTP al backend REST.
 - **Backend y base de datos:** procesan las solicitudes, aplican las reglas de negocio y almacenan la información.
 
-[PLACEHOLDER: Insertar diagrama de arquitectura MVVM de Vinilos móvil]
+<img width="720" height="900" alt="image" src="https://github.com/user-attachments/assets/d399f66a-953c-497a-af05-0cabfe5ef417" />
+
 
 ### 1.6. Diagrama de contexto
 En el diagrama de contexto se puede visualizar la aplicación como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos diferentes de usuarios: Visitantes y Coleccionistas).  
