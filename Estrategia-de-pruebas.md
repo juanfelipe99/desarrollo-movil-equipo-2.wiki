@@ -64,7 +64,7 @@ Del otro lado están los coleccionistas (collector). Pueden tener álbumes en su
 
 ### 1.8. Modelo de GUI
 
-[PLACEHOLDER: Insertar modelo de navegación GUI de Vinilos móvil]
+El modelo de navegación GUI de Vinilos móvil se puede encontrar en el siguiente enlace: [Modelo de GUI](https://vinilos-pantallas-orden-por-sprints.vercel.app/?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1)
 
 ## 2. Contexto de la estrategia de pruebas
 
