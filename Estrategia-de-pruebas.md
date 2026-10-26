@@ -68,7 +68,7 @@ El mapa de navegación muestra las pantallas de Vinilos móvil y cómo se pasa d
 
 <img width="880" height="630" alt="Mapa de navegación" src="https://github.com/user-attachments/assets/e74061e9-5ba8-4332-8fa5-6760b6c5c0e5" />
 
-Las pantallas de cada historia están en los [mockups](https://vinilos-pantallas-orden-por-sprints.vercel.app?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1) y se pueden recorrer en el [prototipo navegable](https://vinilos-prototipo-navegable-versi-n.vercel.app?_vercel_share=1tji0A4sWH3YxNMTlM9zElhFWY79P4nO). Ambos están también en la página [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Diseño-UX-UI).
+Las pantallas de cada historia están en los [mockups](https://vinilos-pantallas-orden-por-sprints.vercel.app?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1) y se pueden recorrer en el [prototipo navegable](https://vinilos-prototipo-navegable-versi-n.vercel.app?_vercel_share=1tji0A4sWH3YxNMTlM9zElhFWY79P4nO).
 
 ## 2. Contexto de la estrategia de pruebas
 
