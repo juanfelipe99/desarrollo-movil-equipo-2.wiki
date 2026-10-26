@@ -11,7 +11,7 @@ Ejecución completa
 ✅ HU01CatalogEdgeCasesTest > albumNuevo_conservaElDistintivo_alVolverDelDetalle_yAlGirar
 ✅ HU01CatalogEdgeCasesTest > portadaQueNoCarga_muestraElMarcador_yLaTarjetaSigueFuncionando
 ✅ HU01CatalogFlowTest > visitante_veElCatalogoDeLaApi_yAbreElDetalleDeUnAlbum
-❌ HU01CatalogFlowTest > coleccionista_creaUnAlbum_yAparecePrimeroComoNuevo_yAbreSuDetalle
+✅ HU01CatalogFlowTest > coleccionista_creaUnAlbum_yAparecePrimeroComoNuevo_yAbreSuDetalle
 ✅ HU01CatalogStatesTest > siFallaLaCarga_muestraElError_yReintentarMuestraElCatalogo
 ✅ HU01CatalogStatesTest > mientrasCarga_muestraElMensajeDeCarga
 ✅ HU01CatalogStatesTest > conAlbumes_muestraCadaUnoConSuAnioYGenero_sinElDistintivoNuevo
@@ -41,7 +41,7 @@ Ejecución completa
 ✅ HU07CreateAlbumTest > alAbrir_noHayErrores
 ✅ HU07CreateAlbumTest > selectorDeFecha_muestraLaFechaElegida_yQuitaSuError
 ✅ HU07CreateAlbumTest > siFallaElGuardado_conservaLosDatos_yAvisaQueNoSePudoCrear
-❌ HU07CreateAlbumTest > crearAlbumValido_vuelveAAlbumesConElAviso_yQuedaEnLaApi
+✅ HU07CreateAlbumTest > crearAlbumValido_vuelveAAlbumesConElAviso_yQuedaEnLaApi
 ✅ HU07CreateAlbumTest > despuesDeGuardar_cadaErrorDesapareceAlCorregirSuCampo
 ✅ HU07CreateAlbumTest > urlSinHttp_muestraElErrorDeFormato_yUnaValidaMuestraLaVistaPrevia
 ✅ HU07CreateAlbumTest > guardarVacio_muestraElErrorDeCadaCampo
@@ -58,20 +58,4 @@ Ejecución completa
 ✅ HU07RolesTest > botonCrear_abreCrearAlbum_sinChipNiBarraInferior
 ✅ HU07RolesTest > menuDeRol_cambiarAColeccionista_avisaYMuestraElBoton
 
-Total 54 · pasaron 52 · fallaron 2
-
-Las dos pruebas que fallaron crean un álbum en la API. Al guardar, la API no respondió como se esperaba, la app mostró el aviso de error y no volvió a Álbumes. Se repitieron sus dos clases completas en el mismo emulador y pasaron.
-
-Repetición de HU01CatalogFlowTest y HU07CreateAlbumTest
-
-✅ HU01CatalogFlowTest > visitante_veElCatalogoDeLaApi_yAbreElDetalleDeUnAlbum
-✅ HU01CatalogFlowTest > coleccionista_creaUnAlbum_yAparecePrimeroComoNuevo_yAbreSuDetalle
-✅ HU07CreateAlbumTest > alAbrir_noHayErrores
-✅ HU07CreateAlbumTest > selectorDeFecha_muestraLaFechaElegida_yQuitaSuError
-✅ HU07CreateAlbumTest > siFallaElGuardado_conservaLosDatos_yAvisaQueNoSePudoCrear
-✅ HU07CreateAlbumTest > crearAlbumValido_vuelveAAlbumesConElAviso_yQuedaEnLaApi
-✅ HU07CreateAlbumTest > despuesDeGuardar_cadaErrorDesapareceAlCorregirSuCampo
-✅ HU07CreateAlbumTest > urlSinHttp_muestraElErrorDeFormato_yUnaValidaMuestraLaVistaPrevia
-✅ HU07CreateAlbumTest > guardarVacio_muestraElErrorDeCadaCampo
-
-Total 9 · pasaron 9 · fallaron 0
+Total 54 · pasaron 54 · fallaron 0
