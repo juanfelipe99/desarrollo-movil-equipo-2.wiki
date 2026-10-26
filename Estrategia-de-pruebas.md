@@ -362,4 +362,4 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 
 - [Release v1.0.0 con el APK](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) y su [workflow](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40254485628).
 - [PR #88](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/88) con los ajustes al prototipo y [PR #89](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/89) de develop a main.
-- [Ejecuciones de los workflows](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions) de CI y E2E.
+- [Ejecuciones de los workflows](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions?query=workflow%3ACI+workflow%3AE2E) de CI y E2E.
