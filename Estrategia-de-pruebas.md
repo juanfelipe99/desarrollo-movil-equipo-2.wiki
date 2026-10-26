@@ -363,8 +363,6 @@ Resumen de la ejecución en la consola de Test Lab.
 
 </details>
 
-Contra la API publicada se comprobaron las rutas que usa la app. Los GET de álbumes, de un álbum, de músicos, de bandas y de coleccionistas responden 200, un álbum que no existe responde 404, y crear y borrar un álbum de prueba funciona como se espera.
-
 ### 3.5. Defectos registrados
 
 | Issue | Historia | Defecto | Estado |
