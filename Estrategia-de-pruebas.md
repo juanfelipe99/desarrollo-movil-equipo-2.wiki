@@ -245,11 +245,11 @@ En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la ca
 
 ## 3. Resultados de las pruebas · Sprint 1
 
-Resultados de la versión 1.0.0 del 25 de octubre de 2026, con la API de BackVynils publicada en Replit.
+Resultados de la [versión 1.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) del 25 de octubre de 2026, con la API de BackVynils publicada en Replit.
 
 ### 3.1. Pruebas E2E automatizadas con Espresso
 
-Están en app/src/androidTest del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
+Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/main/app/src/androidTest/java/com/equipo2/vinilos) del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
 
 | Historia | Qué cubren | Pruebas |
 |---|---|---:|
@@ -261,27 +261,78 @@ Están en app/src/androidTest del repositorio, con una carpeta por historia de u
 
 ### 3.2. Ejecución por versión de Android
 
-Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que crean y borran álbumes no se crucen.
+Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que crean y borran álbumes no se crucen. Cada registro lista las pruebas con ✅ o ❌ y el total.
 
-| Entorno | Android | Pantalla | Resultado |
-|---|---|---|---|
-| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 54 de 54 |
-| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 54 de 54 |
-| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 54 de 54 |
-| Emulador | 9 (API 28) | 1080 × 2340 | 54 de 54 |
-| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 54 de 54 |
-| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 54 de 54 |
-| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 54 de 54 |
-| GitHub Actions | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno, en los PR #88 y #89 |
-| Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores |
+| Entorno | Android | Pantalla | Resultado | Evidencia |
+|---|---|---|---|---|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api21.txt) |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api24.txt) |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api26.txt) |
+| Emulador | 9 (API 28) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api28.txt) |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api30.txt) |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 52 de 54, y 9 de 9 al repetir las dos clases que fallaron | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api33.txt) |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 52 de 54, y 9 de 9 al repetir las dos clases que fallaron | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api37.txt) |
+| GitHub Actions, PR #89 a main | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087868) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087450) |
+| Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores | Sección 3.4 |
+
+En Android 13 y 17 fallaron, en la ejecución completa, las dos pruebas que crean un álbum en la API. Al guardar, la API no respondió como se esperaba, la app mostró el aviso de error y no volvió a Álbumes, que es el comportamiento correcto ante un fallo del servidor. Al repetir en el mismo emulador las dos clases completas, HU01CatalogFlowTest y HU07CreateAlbumTest, pasaron las 9 pruebas, y en las demás versiones esas pruebas pasaron en la primera ejecución. Los dos registros incluyen las dos ejecuciones.
 
 ### 3.3. Pruebas unitarias
 
-Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales.
+Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales, como en el [log del PR #89](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707187/job/121344831365).
 
 ### 3.4. Pruebas manuales e integración con la API
 
-Se recorrieron a mano todas las pantallas en Android 5.0, en Android 11 con la fuente al 130 % y en Android 15 en una tableta horizontal, en tema claro y oscuro. Se revisó la selección de rol, el catálogo, el detalle de álbum, Crear álbum con sus errores, el listado de artistas con sus filtros, el menú de rol y el cambio de tema, y las pantallas se compararon con el prototipo.
+En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En el Samsung Galaxy S24 Ultra se probaron todas las funcionalidades sin errores.
+
+<details>
+<summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
+
+<img width="947" height="741" alt="Pruebas manuales en Android 5.0 (API 21) · Nexus 6 · 1440 × 2560" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api21.png" />
+
+</details>
+<details>
+<summary>Android 7.0 (API 24) · Nexus 5 · 1080 × 1920</summary>
+
+<img width="947" height="741" alt="Pruebas manuales en Android 7.0 (API 24) · Nexus 5 · 1080 × 1920" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api24.png" />
+
+</details>
+<details>
+<summary>Android 8.0 (API 26) · Nexus 4 · 768 × 1280</summary>
+
+<img width="947" height="701" alt="Pruebas manuales en Android 8.0 (API 26) · Nexus 4 · 768 × 1280" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api26.png" />
+
+</details>
+<details>
+<summary>Android 9 (API 28) · 1080 × 2340</summary>
+
+<img width="947" height="881" alt="Pruebas manuales en Android 9 (API 28) · 1080 × 2340" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api28.png" />
+
+</details>
+<details>
+<summary>Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %</summary>
+
+<img width="947" height="841" alt="Pruebas manuales en Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api30.png" />
+
+</details>
+<details>
+<summary>Android 13 (API 33) · Galaxy A · 720 × 1600</summary>
+
+<img width="947" height="901" alt="Pruebas manuales en Android 13 (API 33) · Galaxy A · 720 × 1600" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api33.png" />
+
+</details>
+<details>
+<summary>Android 17 (API 37) · Medium Phone · 1080 × 2400</summary>
+
+<img width="947" height="901" alt="Pruebas manuales en Android 17 (API 37) · Medium Phone · 1080 × 2400" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api37.png" />
+
+</details>
+<details>
+<summary>Android 15 (API 35) · tableta horizontal · 2560 × 1600</summary>
+
+<img width="947" height="704" alt="Pruebas manuales en Android 15 (API 35) · tableta horizontal · 2560 × 1600" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api35-tableta.png" />
+
+</details>
 
 Contra la API publicada se comprobaron las rutas que usa la app. Los GET de álbumes, de un álbum, de músicos, de bandas y de coleccionistas responden 200, un álbum que no existe responde 404, y crear y borrar un álbum de prueba funciona como se espera.
 
@@ -302,7 +353,13 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 | Objetivo | Resultado |
 |---|---|
 | OBJ01 | Se verificaron los escenarios de las cuatro historias del Sprint 1, de forma automatizada y manual. |
-| OBJ02 | El 100 % de los casos de catálogo, detalle, artistas y creación de álbum dan el resultado esperado, por encima de la meta del 95 %. |
+| OBJ02 | En la ejecución completa pasó al menos el 96 % de los casos en cada versión, por encima de la meta del 95 %, y el 100 % después de repetir las dos pruebas que dependían de una respuesta pasajera de la API. |
 | OBJ03 | Los casos de integración con la API, incluido el manejo de errores de conexión y del servidor, dan el resultado esperado. |
-| OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección y en los logs de GitHub Actions. |
+| OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección, en los registros de cada versión y en los logs de GitHub Actions. |
 | OBJ05 | Los defectos de la tabla 3.5 se registraron como issues con su descripción, pasos y evidencia. |
+
+### 3.7. Enlaces
+
+- [Release v1.0.0 con el APK](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) y su [workflow](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40254485628).
+- [PR #88](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/88) con los ajustes al prototipo y [PR #89](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/89) de develop a main.
+- [Ejecuciones de los workflows](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions) de CI y E2E.
