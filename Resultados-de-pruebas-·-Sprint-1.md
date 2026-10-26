@@ -1,4 +1,4 @@
-## 1. Pruebas E2E automatizadas con Espresso
+## Pruebas E2E automatizadas con Espresso
 
 Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/main/app/src/androidTest/java/com/equipo2/vinilos) del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
 
@@ -10,7 +10,7 @@ Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil
 | HU07 · Crear un álbum | Selección y menú de rol, control de tema, formulario con sus validaciones, selector de fecha, vista previa de la portada, creación en la API y error al guardar | 19 |
 | Total | | 54 |
 
-## 2. Ejecución por versión de Android
+## Ejecución por versión de Android
 
 Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que crean y borran álbumes no se crucen. Cada registro lista las pruebas con ✅ o ❌ y el total.
 
@@ -29,11 +29,11 @@ Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que 
 
 Además, en cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint. El historial de todas sus ejecuciones está en [CI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/ci.yml) y en [E2E](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/e2e.yml).
 
-## 3. Pruebas unitarias
+## Pruebas unitarias
 
 Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales, como en el [log del PR #89](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707187/job/121344831365).
 
-## 4. Pruebas manuales e integración con la API
+## Pruebas manuales e integración con la API
 
 En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 54 pruebas E2E.
 
@@ -112,7 +112,7 @@ Resumen de la ejecución en la consola de Test Lab.
 
 </details>
 
-## 5. Defectos registrados
+## Defectos registrados
 
 | Issue | Historia | Defecto | Estado |
 |---|---|---|---|
