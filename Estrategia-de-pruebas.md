@@ -46,14 +46,12 @@ La aplicación sigue el patrón **MVVM (Model-View-ViewModel)** con Repository y
 
 <img width="720" height="900" alt="image" src="https://github.com/user-attachments/assets/d399f66a-953c-497a-af05-0cabfe5ef417" />
 
-
 ### 1.6. Diagrama de contexto
 En el diagrama de contexto se puede visualizar la aplicación como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos diferentes de usuarios, Visitantes y Coleccionistas.  
  
 Los coleccionistas pueden recibir la misma información que los visitantes, con la particularidad que además pueden realizar agregaciones entre álbumes, artistas y premios. 
 
 <img width="800" height="720" alt="diagrama contexto moviles drawio" src="https://github.com/user-attachments/assets/93ff762f-b45a-45e5-a3e5-c69f7faf2df1" />
-
 
 ### 1.7. Modelo de datos
 El modelo de Vinilos gira en torno a los artistas (performer), que pueden ser solistas (Musician) o bandas (Band). Ambos se guardan en una sola tabla y una columna type dice cuál es cada uno. Un músico puede pertenecer a una banda a través de bandId. Los artistas y los álbumes tienen una relación de muchos a muchos. Cada álbum tiene sus canciones (track), su género y su sello discográfico. Los artistas también reciben premios: prize es el catálogo de premios y performer_prize guarda cada entrega con su fecha. 
@@ -64,10 +62,13 @@ Del otro lado están los coleccionistas (collector). Pueden tener álbumes en su
 
 <img width="720" height="720" alt="diagrama-modelo-datos" src="https://github.com/user-attachments/assets/97321d49-e95a-4742-93e0-d744e8f136b9" />
 
-
 ### 1.8. Modelo de GUI
 
-El modelo de navegación GUI de Vinilos móvil se puede encontrar en el siguiente enlace: [Modelo de GUI](https://vinilos-pantallas-orden-por-sprints.vercel.app/?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1)
+El mapa de navegación muestra las pantallas de Vinilos móvil y cómo se pasa de una a otra.
+
+<img width="880" height="630" alt="Mapa de navegación" src="https://github.com/user-attachments/assets/e74061e9-5ba8-4332-8fa5-6760b6c5c0e5" />
+
+Las pantallas de cada historia están en los [mockups](https://vinilos-pantallas-orden-por-sprints.vercel.app?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1) y se pueden recorrer en el [prototipo navegable](https://vinilos-prototipo-navegable-versi-n.vercel.app?_vercel_share=1tji0A4sWH3YxNMTlM9zElhFWY79P4nO). Ambos están también en la página [Diseño UX/UI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Diseño-UX-UI).
 
 ## 2. Contexto de la estrategia de pruebas
 
@@ -155,7 +156,7 @@ Esta estimación incluye recursos tecnológicos necesarios para ejecutar las pru
 
 | Recurso | Unidad | Costo por unidad (USD) | Uso estimado | Costo total (USD) |
 |---|---|---:|---|---:|
-| Infraestructura cloud (servidor de pruebas) | Mes | $50,00 | 1 mes | $50,00 |
+| Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 96 horas | $192,00 |
 | Firebase Test Lab, dispositivos físicos Samsung (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos por regresión | $0,00 |
 | **Total** |  |  |  | **$242,00** |
@@ -182,7 +183,6 @@ Los valores en COP usan la tasa representativa del mercado (TRM) del 15/04/2026,
 
 <img width="820" height="442" alt="image" src="https://github.com/user-attachments/assets/1221a5a7-e2f8-41a0-9c3b-f47489df776a" />
 
-
 ### 2.4. TNT (técnicas, niveles y tipos de pruebas)
 
 A continuación, se definen los niveles, tipos y técnicas que se utilizarán durante la estrategia. La selección busca mantener coherencia con los objetivos y validar el comportamiento funcional de la aplicación.
@@ -195,14 +195,17 @@ A continuación, se definen los niveles, tipos y técnicas que se utilizarán du
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales en un emulador con API 21 y en emuladores con versiones recientes de Android, en teléfono y en tableta. Se verifican navegación, renderizado, rotación de pantalla y manejo de errores, como backend no disponible o ausencia de red. Los defectos se registran como issues. | OBJ01, OBJ02, OBJ03, OBJ05 |
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E automatizadas con Espresso para los flujos seleccionados, incluyendo listas, navegación al detalle y aserciones sobre la interfaz, integradas con la API REST. Los fallos se registran como issues. | OBJ02, OBJ03, OBJ04, OBJ05 |
 | Ejecución de pruebas | Sistema | Compatibilidad | Ejecución de la suite Espresso en dispositivos Samsung físicos con Firebase Test Lab, un Galaxy A10 de gama baja con Android 10 y un Galaxy S24 de gama alta con Android 14, ambos con la capa One UI de Samsung. Test Lab entrega el resultado de cada prueba, el video y el registro de cada dispositivo. | OBJ02, OBJ04 |
+| Ejecución de pruebas | Unidad | Funcional | Pruebas unitarias de los ViewModel, el formulario de Crear álbum, la conversión de la API, la traducción de errores y los repositorios contra un servidor local, sin emulador ni conexión a la API. | OBJ02, OBJ03 |
+| Regresión y cierre | Sistema y unidad | Regresión | Integración continua en GitHub Actions. En cada pull request se compilan la app y las pruebas, se corren las pruebas unitarias y Lint ([CI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/ci.yml)) y la suite Espresso en emuladores con Android 5.0 (API 21) y 14 (API 34) ([E2E](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/e2e.yml)). El log muestra cada prueba y los totales. | OBJ02, OBJ04 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso (`connectedAndroidTest`) en los emuladores definidos después de las correcciones y antes de integrar o liberar la versión. Se comprueba la corrección de los defectos y se actualizan los issues. | OBJ02, OBJ04 |
 
 La estrategia combina pruebas manuales y automatizadas. La exploración manual guiada y el diseño de escenarios E2E, basados en los casos de uso de Visitante y Coleccionista, aseguran la trazabilidad con los criterios de aceptación. La partición de equivalencia y los valores límite se aplican a los datos que presentan las vistas, como listas vacías, de un elemento o de muchos elementos y textos largos, y a los fallos de conectividad. La ejecución manual cubre aspectos que un script no siempre detecta, como el renderizado, la rotación de pantalla y los mensajes de error.
 
-Para mitigar problemas de compatibilidad entre versiones de Android, se propone una matriz de tres entornos:
+Para mitigar problemas de compatibilidad entre versiones de Android, la matriz de entornos incluye:
 
 - Un emulador con Android 5.0 Lollipop (API 21), la versión mínima indicada para la aplicación.
-- Emuladores con versiones recientes de Android, Android 14 (API 34) en GitHub Actions y Android 17 (API 37) en local.
+- Emuladores con las versiones intermedias y recientes, Android 7.0, 8.0, 9, 11, 13 y 17 en local, en pantallas de distintos tamaños y uno con la fuente al 130 %, más Android 14 (API 34) en GitHub Actions.
+- Un emulador de tableta con Android 15 en horizontal, para las pruebas manuales.
 - Dispositivos físicos Samsung en Firebase Test Lab, un Galaxy A10 de gama baja con Android 10 (API 29) y un Galaxy S24 de gama alta con Android 14 (API 34), para validar el comportamiento en hardware real con One UI, la capa de Samsung que los emuladores no tienen.
 
 La automatización se realiza con Espresso. Las pruebas registran un IdlingResource que observa las llamadas en curso a la API, así esperan a que terminen antes de comprobar la pantalla, sin esperas fijas como Thread.sleep y sin fallos por diferencias en la velocidad de la red o del dispositivo.
@@ -241,7 +244,5 @@ Distribución estimada por modalidad:
 |---|---:|
 | Automatizadas | 60 % |
 | Manuales | 40 % |
-
-En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la calidad funcional mediante la combinación de pruebas E2E manuales y automatizadas con Espresso. Al concentrarse durante dos semanas en las historias seleccionadas para el Sprint 1, que son la consulta del catálogo, el detalle de álbum, la consulta de artistas y la creación de álbum, la estrategia permite detectar inconsistencias visuales mediante validación manual y aporta repetibilidad para las pruebas de regresión. Los resultados y defectos deberán quedar documentados en el repositorio para facilitar el seguimiento de la calidad de la entrega.
 
 Los resultados de la ejecución del Sprint 1, con sus evidencias, están en [Resultados de pruebas · Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1).
