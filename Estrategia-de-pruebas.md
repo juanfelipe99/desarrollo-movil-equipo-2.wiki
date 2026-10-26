@@ -358,7 +358,4 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 | OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección, en los registros de cada versión y en los logs de GitHub Actions. |
 | OBJ05 | Los defectos de la tabla 3.5 se registraron como issues con su descripción, pasos y evidencia. |
 
-### 3.7. Enlaces
-
-- [Release v1.0.0 con el APK](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) y su [workflow](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40254485628).
 - [Ejecuciones de los workflows](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions?query=workflow%3ACI+workflow%3AE2E) de CI y E2E.
