@@ -87,14 +87,14 @@ En cada versión se instaló el APK y se recorrieron a mano las pantallas princi
 </details>
 
 <details>
-<summary>Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab</summary>
+<summary>Samsung Galaxy A10 · Android 10 (API 29) · 720 × 1520 · Firebase Test Lab</summary>
 
 <img width="947" height="861" alt="Pruebas E2E en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-a10.png" />
 
 </details>
 
 <details>
-<summary>Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab</summary>
+<summary>Samsung Galaxy S24 · Android 14 (API 34) · 1080 × 2340 · Firebase Test Lab</summary>
 
 <img width="947" height="881" alt="Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-s24.png" />
 
