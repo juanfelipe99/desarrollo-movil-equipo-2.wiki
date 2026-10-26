@@ -1,5 +1,3 @@
-Plan de pruebas de Vinilos móvil para el Sprint 1. Los resultados de su ejecución están en [Resultados de pruebas · Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1).
-
 ## 1. Aplicación bajo pruebas
 
 ### 1.1. Nombre de la aplicación
