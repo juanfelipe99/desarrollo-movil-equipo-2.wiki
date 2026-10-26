@@ -25,7 +25,7 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Diseño arquitectónico Sprint 1|Diseño-arquitectónico-·-Sprint-1]]
 - [[Reuniones de equipo semana 3 y 4|Reuniones#sprint-1]]
 - [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
-- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [APK listo para instalar Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0)
 
 ## Sprint 2
 - [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
