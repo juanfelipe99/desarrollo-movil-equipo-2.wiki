@@ -275,8 +275,6 @@ Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que 
 | GitHub Actions | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno, en los PR #88 y #89 |
 | Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores |
 
-La tableta con Android 15 (API 35) no se incluye porque el emulador se reiniciaba durante la ejecución. En el dispositivo físico se instaló el APK y se probaron a mano todas las funcionalidades.
-
 ### 3.3. Pruebas unitarias
 
 Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales.
