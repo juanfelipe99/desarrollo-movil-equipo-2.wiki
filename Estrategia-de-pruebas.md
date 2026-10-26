@@ -160,6 +160,7 @@ Esta estimación incluye recursos tecnológicos necesarios para ejecutar las pru
 |---|---|---:|---|---:|
 | Infraestructura cloud (servidor de pruebas) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 96 horas | $192,00 |
+| Firebase Test Lab, dispositivos físicos Samsung (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos por regresión | $0,00 |
 | **Total** |  |  |  | **$242,00** |
 
 #### 2.3.3. Recursos económicos para la contratación de servicios o personal
@@ -194,8 +195,9 @@ A continuación, se definen los niveles, tipos y técnicas que se utilizarán du
 | Descubrimiento y planificación | Sistema | Funcional | Exploración manual guiada de la interfaz Android para identificar los flujos críticos: catálogo de álbumes, detalle de álbum, consulta de artistas y creación de álbum. | OBJ01 |
 | Diseño de pruebas | Sistema | Funcional | Partición de equivalencia y valores límite para listas vacías, uno o varios elementos, campos vacíos, textos largos, respuestas exitosas, errores de la API y ausencia de conexión. | OBJ01, OBJ03 |
 | Diseño de pruebas | Sistema | Funcional | Diseño de escenarios E2E a partir de los casos de uso de Visitante y Coleccionista. Cada escenario se relaciona con su historia de usuario y criterio de aceptación. | OBJ01, OBJ04 |
-| Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales en un emulador con API 21, un emulador con una versión reciente de Android y un dispositivo físico. Se verifican navegación, renderizado, rotación de pantalla y manejo de errores, como backend no disponible o ausencia de red. Los defectos se registran como issues. | OBJ01, OBJ02, OBJ03, OBJ05 |
+| Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales en un emulador con API 21 y en emuladores con versiones recientes de Android, en teléfono y en tableta. Se verifican navegación, renderizado, rotación de pantalla y manejo de errores, como backend no disponible o ausencia de red. Los defectos se registran como issues. | OBJ01, OBJ02, OBJ03, OBJ05 |
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E automatizadas con Espresso para los flujos seleccionados, incluyendo listas, navegación al detalle y aserciones sobre la interfaz, integradas con la API REST. Los fallos se registran como issues. | OBJ02, OBJ03, OBJ04, OBJ05 |
+| Ejecución de pruebas | Sistema | Compatibilidad | Ejecución de la suite Espresso en dispositivos Samsung físicos con Firebase Test Lab, un Galaxy A10 de gama baja con Android 10 y un Galaxy S24 de gama alta con Android 14, ambos con la capa One UI de Samsung. Test Lab entrega el resultado de cada prueba, el video y el registro de cada dispositivo. | OBJ02, OBJ04 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso (`connectedAndroidTest`) en los emuladores definidos después de las correcciones y antes de integrar o liberar la versión. Se comprueba la corrección de los defectos y se actualizan los issues. | OBJ02, OBJ04 |
 
 La estrategia combina pruebas manuales y automatizadas. La exploración manual guiada y el diseño de escenarios E2E, basados en los casos de uso de Visitante y Coleccionista, aseguran la trazabilidad con los criterios de aceptación. La partición de equivalencia y los valores límite se aplican a los datos que presentan las vistas —listas vacías, un elemento, muchos elementos y textos largos— y a los fallos de conectividad. La ejecución manual cubre aspectos que un script no siempre detecta, como el renderizado, la rotación de pantalla y los mensajes de error.
@@ -204,9 +206,11 @@ Para mitigar problemas de compatibilidad entre versiones de Android, se propone 
 
 - Un emulador con Android 5.0 Lollipop (API 21), la versión mínima indicada para la aplicación.
 - Emuladores con versiones recientes de Android, Android 14 (API 34) en GitHub Actions y Android 17 (API 37) en local.
-- Un dispositivo físico Samsung, para validar el comportamiento en hardware real.
+- Dispositivos físicos Samsung en Firebase Test Lab, un Galaxy A10 de gama baja con Android 10 (API 29) y un Galaxy S24 de gama alta con Android 14 (API 34), para validar el comportamiento en hardware real con One UI, la capa de Samsung que los emuladores no tienen.
 
 La automatización se realiza con Espresso. Las pruebas registran un IdlingResource que observa las llamadas en curso a la API, así esperan a que terminen antes de comprobar la pantalla, sin esperas fijas como Thread.sleep y sin fallos por diferencias en la velocidad de la red o del dispositivo.
+
+Para los dispositivos Samsung se crea en Firebase Test Lab una prueba de tipo Instrumentation, se suben el APK de la app y el APK de pruebas que genera Gradle, y se eligen los dos teléfonos. Test Lab instala la app en los dispositivos reales, ejecuta las mismas pruebas de Espresso y devuelve el resultado JUnit de cada prueba, el video de la ejecución y el registro del dispositivo. Se ejecuta antes de cada entrega, como parte de la regresión, y el plan gratuito alcanza para esos dos dispositivos.
 
 ### 2.5. Distribución del esfuerzo
 
@@ -275,7 +279,6 @@ Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que 
 | GitHub Actions, PR #89 a main | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087868) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087450) |
 | Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-a10.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-a10.png) |
 | Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-s24.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png) |
-| Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores | Sección 3.4 |
 
 ### 3.3. Pruebas unitarias
 
@@ -283,7 +286,7 @@ Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, 
 
 ### 3.4. Pruebas manuales e integración con la API
 
-En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En el Samsung Galaxy S24 Ultra se probaron todas las funcionalidades sin errores, y en un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 54 pruebas E2E.
+En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 54 pruebas E2E.
 
 <details>
 <summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
