@@ -1,7 +1,3 @@
-Resultados de la ejecución de la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) en el Sprint 1.
-
-Resultados de la [versión 1.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) del 25 de octubre de 2026.
-
 ## 1. Pruebas E2E automatizadas con Espresso
 
 Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/main/app/src/androidTest/java/com/equipo2/vinilos) del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
