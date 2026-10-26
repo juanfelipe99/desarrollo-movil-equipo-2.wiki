@@ -249,7 +249,7 @@ En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la ca
 
 ## 3. Resultados de las pruebas · Sprint 1
 
-Resultados de la [versión 1.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) del 25 de octubre de 2026, con la API de BackVynils publicada en Replit.
+Resultados de la [versión 1.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) del 25 de octubre de 2026.
 
 ### 3.1. Pruebas E2E automatizadas con Espresso
 
