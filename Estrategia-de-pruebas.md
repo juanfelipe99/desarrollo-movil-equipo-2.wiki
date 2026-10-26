@@ -1,10 +1,5 @@
 Plan de pruebas de Vinilos móvil para el Sprint 1. Los resultados de su ejecución están en [Resultados de pruebas · Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1).
 
-## Contenido
-
-1. [Aplicación bajo pruebas](#1-aplicación-bajo-pruebas): nombre, versión, funcionalidades, arquitectura, contexto, modelo de datos y modelo de GUI.
-2. [Contexto de la estrategia de pruebas](#2-contexto-de-la-estrategia-de-pruebas): objetivos, duración, presupuesto, técnicas, niveles y tipos de pruebas, y distribución del esfuerzo.
-
 ## 1. Aplicación bajo pruebas
 
 ### 1.1. Nombre de la aplicación
