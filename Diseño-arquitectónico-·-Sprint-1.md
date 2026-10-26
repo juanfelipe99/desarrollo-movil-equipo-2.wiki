@@ -26,3 +26,12 @@ La app sigue el patrón MVVM con Repository y Service Adapter, en una sola activ
 - Los Service Adapters se comunican con BackVynils, una API REST en NestJS desplegada en Replit, por HTTPS y JSON.
 - Las preferencias del usuario (rol y tema) se guardan en el dispositivo con DataStore.
 - Las portadas y fotos de intérpretes se cargan con Coil desde las URL que entrega la API, con un cliente propio que se identifica ante Wikipedia y agrega la raíz de Let's Encrypt en Android 7.0 o anterior.
+
+## Otros diagramas
+
+La [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) incluye otros diagramas de la aplicación.
+
+- [Diagrama de arquitectura](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#15-diagrama-de-arquitectura)
+- [Diagrama de contexto](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#16-diagrama-de-contexto)
+- [Modelo de datos](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#17-modelo-de-datos)
+- [Modelo de GUI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#18-modelo-de-gui)
