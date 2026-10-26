@@ -1,3 +1,10 @@
+Plan de pruebas de Vinilos móvil para el Sprint 1. Los resultados de su ejecución están en [Resultados de pruebas · Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1).
+
+## Contenido
+
+1. [Aplicación bajo pruebas](#1-aplicación-bajo-pruebas): nombre, versión, funcionalidades, arquitectura, contexto, modelo de datos y modelo de GUI.
+2. [Contexto de la estrategia de pruebas](#2-contexto-de-la-estrategia-de-pruebas): objetivos, duración, presupuesto, técnicas, niveles y tipos de pruebas, y distribución del esfuerzo.
+
 ## 1. Aplicación bajo pruebas
 
 ### 1.1. Nombre de la aplicación
@@ -33,14 +40,16 @@ A continuación, se presenta el resumen de las funcionalidades principales de la
 
 ### 1.5. Diagrama de arquitectura
 
-La aplicación sigue el patrón **MVVM (Model–View–ViewModel)** con Repository y Service Adapter, que separa la interfaz de usuario, la lógica de presentación y la representación de los datos. Esta separación facilita el mantenimiento de la aplicación Android y permite organizar las pruebas de interfaz y de integración.
+La aplicación sigue el patrón **MVVM (Model-View-ViewModel)** con Repository y Service Adapter, que separa la interfaz de usuario, la lógica de presentación y la representación de los datos. Esta separación facilita el mantenimiento de la aplicación Android y permite organizar las pruebas de interfaz y de integración.
 
-- **View:** presenta las pantallas y captura las acciones del usuario.
-- **ViewModel:** coordina las acciones de la interfaz y administra el estado que se presenta, como carga, resultados y errores.
-- **Model:** representa los datos que utiliza la aplicación, como álbumes, artistas y coleccionistas.
-- **Repository:** centraliza el acceso a los datos y desacopla el ViewModel de la fuente de información.
-- **Service Adapter:** encapsula las solicitudes HTTP al backend REST y convierte las respuestas en modelos de la app.
-- **Backend y base de datos:** procesan las solicitudes, aplican las reglas de negocio y almacenan la información.
+| Capa | Responsabilidad |
+|---|---|
+| View | Presenta las pantallas y captura las acciones del usuario. |
+| ViewModel | Coordina las acciones de la interfaz y administra el estado que se presenta, como carga, resultados y errores. |
+| Model | Representa los datos que utiliza la aplicación, como álbumes, artistas y coleccionistas. |
+| Repository | Centraliza el acceso a los datos y desacopla el ViewModel de la fuente de información. |
+| Service Adapter | Encapsula las solicitudes HTTP al backend REST y convierte las respuestas en modelos de la app. |
+| Backend y base de datos | Procesan las solicitudes, aplican las reglas de negocio y almacenan la información. |
 
 <img width="720" height="900" alt="image" src="https://github.com/user-attachments/assets/d399f66a-953c-497a-af05-0cabfe5ef417" />
 
@@ -91,46 +100,41 @@ La estrategia se organiza en etapas que se desarrollan a lo largo de dos semanas
 
 Durante esta etapa se revisan las historias de usuario seleccionadas, sus criterios de aceptación y los principales riesgos funcionales. Se identifican los flujos que requieren validación manual y automatizada.
 
-**Duración:** días 1–2.  
-**Esfuerzo estimado:** 14 horas/hombre.
+Se realiza entre los días 1 y 2, con un esfuerzo estimado de 14 horas/hombre.
 
 #### 2.2.2. Diseño del plan de pruebas
 
 Se definen los escenarios y casos de prueba para las historias seleccionadas. Los casos se relacionan con sus respectivas historias de usuario y criterios de aceptación, e incluyen condiciones exitosas, datos límite y respuestas de error.
 
-**Duración:** días 3–5.  
-**Esfuerzo estimado:** 24 horas/hombre.
+Se realiza entre los días 3 y 5, con un esfuerzo estimado de 24 horas/hombre.
 
 #### 2.2.3. Preparación de datos
 
 Se preparan los datos necesarios para ejecutar los escenarios, incluyendo información que permita validar resultados exitosos, listas vacías, valores límite y respuestas de error. También se verifica la disponibilidad del entorno y la configuración necesaria para ejecutar las pruebas.
 
-**Duración:** días 4–5.  
-**Esfuerzo estimado:** 10 horas/hombre.
+Se realiza entre los días 4 y 5, con un esfuerzo estimado de 10 horas/hombre.
 
 #### 2.2.4. Ejecución de pruebas
 
 Se ejecutan los escenarios manuales E2E y las pruebas automatizadas con Espresso. Se verifica la navegación, la presentación de datos, la integración con la API REST y el comportamiento ante errores de conectividad. Los defectos encontrados se registran como issues con evidencia suficiente para reproducirlos.
 
-**Duración:** días 6–12.  
-**Esfuerzo estimado:** 38 horas/hombre.
+Se realiza entre los días 6 y 12, con un esfuerzo estimado de 38 horas/hombre.
 
 #### 2.2.5. Regresión y cierre
 
 Se vuelven a ejecutar las pruebas relevantes después de corregir defectos, se comprueba que las correcciones no hayan afectado los flujos existentes y se documentan los resultados finales de la iteración.
 
-**Duración:** días 13–14.  
-**Esfuerzo estimado:** 10 horas/hombre.
+Se realiza entre los días 13 y 14, con un esfuerzo estimado de 10 horas/hombre.
 
 #### 2.2.6. Resumen de la estrategia y esfuerzo
 
 | Etapa | Duración | Esfuerzo (horas/hombre) |
 |---|---:|---:|
-| Descubrimiento y planeación | Días 1–2 | 14 |
-| Diseño del plan y casos de prueba | Días 3–5 | 24 |
-| Preparación de datos | Días 4–5 | 10 |
-| Ejecución de pruebas (manuales y Espresso) | Días 6–12 | 38 |
-| Regresión y cierre | Días 13–14 | 10 |
+| Descubrimiento y planeación | Días 1 a 2 | 14 |
+| Diseño del plan y casos de prueba | Días 3 a 5 | 24 |
+| Preparación de datos | Días 4 a 5 | 10 |
+| Ejecución de pruebas (manuales y Espresso) | Días 6 a 12 | 38 |
+| Regresión y cierre | Días 13 a 14 | 10 |
 | **Total** | **2 semanas (14 días)** | **96** |
 
 ### 2.3. Presupuesto de pruebas
@@ -200,7 +204,7 @@ A continuación, se definen los niveles, tipos y técnicas que se utilizarán du
 | Ejecución de pruebas | Sistema | Compatibilidad | Ejecución de la suite Espresso en dispositivos Samsung físicos con Firebase Test Lab, un Galaxy A10 de gama baja con Android 10 y un Galaxy S24 de gama alta con Android 14, ambos con la capa One UI de Samsung. Test Lab entrega el resultado de cada prueba, el video y el registro de cada dispositivo. | OBJ02, OBJ04 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso (`connectedAndroidTest`) en los emuladores definidos después de las correcciones y antes de integrar o liberar la versión. Se comprueba la corrección de los defectos y se actualizan los issues. | OBJ02, OBJ04 |
 
-La estrategia combina pruebas manuales y automatizadas. La exploración manual guiada y el diseño de escenarios E2E, basados en los casos de uso de Visitante y Coleccionista, aseguran la trazabilidad con los criterios de aceptación. La partición de equivalencia y los valores límite se aplican a los datos que presentan las vistas —listas vacías, un elemento, muchos elementos y textos largos— y a los fallos de conectividad. La ejecución manual cubre aspectos que un script no siempre detecta, como el renderizado, la rotación de pantalla y los mensajes de error.
+La estrategia combina pruebas manuales y automatizadas. La exploración manual guiada y el diseño de escenarios E2E, basados en los casos de uso de Visitante y Coleccionista, aseguran la trazabilidad con los criterios de aceptación. La partición de equivalencia y los valores límite se aplican a los datos que presentan las vistas, como listas vacías, de un elemento o de muchos elementos y textos largos, y a los fallos de conectividad. La ejecución manual cubre aspectos que un script no siempre detecta, como el renderizado, la rotación de pantalla y los mensajes de error.
 
 Para mitigar problemas de compatibilidad entre versiones de Android, se propone una matriz de tres entornos:
 
@@ -214,9 +218,9 @@ Para los dispositivos Samsung se crea en Firebase Test Lab una prueba de tipo In
 
 ### 2.5. Distribución del esfuerzo
 
-El Sprint 1 tiene una duración de dos semanas. La distribución propuesta solapa algunas actividades: la primera semana se concentra en descubrimiento, diseño, preparación de datos y configuración de la automatización; la segunda se dedica principalmente a ejecutar pruebas manuales y automatizadas, corregir defectos y realizar regresión.
+El Sprint 1 tiene una duración de dos semanas. La distribución propuesta solapa algunas actividades. La primera semana se concentra en descubrimiento, diseño, preparación de datos y configuración de la automatización, y la segunda se dedica principalmente a ejecutar pruebas manuales y automatizadas, corregir defectos y realizar regresión.
 
-**Distribución por semanas**
+Distribución por semanas:
 
 <img width="851" height="202" alt="image" src="https://github.com/user-attachments/assets/fadc729f-4312-4509-a37c-cbbf1fd415a6" />
 
@@ -224,11 +228,11 @@ Detalle de la distribución de esfuerzo:
 
 | Semana | Actividad principal | Fase | TNT relacionado | Recursos asignados | Horas estimadas | Costo de recursos humanos (USD) | Costo de outsourcing (USD) | Costo total semanal (USD) |
 |---|---|---|---|---|---:|---:|---:|---:|
-| 1 | Exploración manual; diseño de escenarios E2E para catálogo, detalle, artistas y creación de álbum; preparación de datos y configuración del entorno de Espresso. | Planificación, diseño y preparación de datos | Exploración guiada, particiones de equivalencia y diseño E2E | 4 integrantes de QA | 48 | $2.640,00 | $0,00 | $2.640,00 |
+| 1 | Exploración manual, diseño de escenarios E2E para catálogo, detalle, artistas y creación de álbum, preparación de datos y configuración del entorno de Espresso. | Planificación, diseño y preparación de datos | Exploración guiada, particiones de equivalencia y diseño E2E | 4 integrantes de QA | 48 | $2.640,00 | $0,00 | $2.640,00 |
 | 2 | Ejecución de escenarios manuales en dispositivos y emuladores, codificación y ejecución de pruebas automatizadas, sesión exploratoria externa y regresión final. | Ejecución, regresión y cierre | E2E manual, E2E con Espresso y regresión | 4 integrantes de QA y un tester externo por un día | 48 | $2.640,00 | $440,00 | $3.080,00 |
 | **Total** |  |  |  |  | **96** | **$5.280,00** | **$440,00** | **$5.720,00** |
 
-**Nota:** La capacidad estimada del equipo interno se mantiene en 48 horas/hombre por semana. El costo semanal anterior incluye recursos humanos y outsourcing; no incluye los $242 USD de recursos computacionales. Por ello, el total de $5.720 USD de esta tabla no equivale al consolidado general de $5.962 USD.
+La capacidad estimada del equipo interno se mantiene en 48 horas/hombre por semana. El costo semanal anterior incluye recursos humanos y outsourcing, pero no los $242 USD de recursos computacionales. Por ello, el total de $5.720 USD de esta tabla no equivale al consolidado general de $5.962 USD.
 
 Distribución estimada del esfuerzo por fases:
 
@@ -245,144 +249,6 @@ Distribución estimada por modalidad:
 | Automatizadas | 60 % |
 | Manuales | 40 % |
 
-En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la calidad funcional mediante la combinación de pruebas E2E manuales y automatizadas con Espresso. Al concentrarse en las historias seleccionadas para el Sprint 1 —consulta del catálogo, detalle de álbum, consulta de artistas y creación de álbum— durante un periodo de dos semanas, la estrategia permite detectar inconsistencias visuales mediante validación manual y aporta repetibilidad para las pruebas de regresión. Los resultados y defectos deberán quedar documentados en el repositorio para facilitar el seguimiento de la calidad de la entrega.
+En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la calidad funcional mediante la combinación de pruebas E2E manuales y automatizadas con Espresso. Al concentrarse durante dos semanas en las historias seleccionadas para el Sprint 1, que son la consulta del catálogo, el detalle de álbum, la consulta de artistas y la creación de álbum, la estrategia permite detectar inconsistencias visuales mediante validación manual y aporta repetibilidad para las pruebas de regresión. Los resultados y defectos deberán quedar documentados en el repositorio para facilitar el seguimiento de la calidad de la entrega.
 
-## 3. Resultados de las pruebas · Sprint 1
-
-Resultados de la [versión 1.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v1.0.0) del 25 de octubre de 2026.
-
-### 3.1. Pruebas E2E automatizadas con Espresso
-
-Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/main/app/src/androidTest/java/com/equipo2/vinilos) del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
-
-| Historia | Qué cubren | Pruebas |
-|---|---|---:|
-| HU01 · Consultar catálogo de álbumes | Catálogo de la API, estados de carga, vacío y error con reintento, álbum nuevo con su distintivo, giro de pantalla, doble toque, portadas que no cargan y certificados en Android 5 a 7.0 | 17 |
-| HU02 · Consultar detalle de un álbum | Detalle desde el catálogo, Ver más, tracks y comentarios, volver al catálogo y error con reintento | 6 |
-| HU03 · Consultar listado de artistas | Músicos y bandas de la API, filtros, contador, estados de carga, vacío y error, y navegación al detalle | 12 |
-| HU07 · Crear un álbum | Selección y menú de rol, control de tema, formulario con sus validaciones, selector de fecha, vista previa de la portada, creación en la API y error al guardar | 19 |
-| Total | | 54 |
-
-### 3.2. Ejecución por versión de Android
-
-Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que crean y borran álbumes no se crucen. Cada registro lista las pruebas con ✅ o ❌ y el total.
-
-| Entorno | Android | Pantalla | Resultado | Evidencia |
-|---|---|---|---|---|
-| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api21.txt) |
-| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api24.txt) |
-| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api26.txt) |
-| Emulador | 9 (API 28) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api28.txt) |
-| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api30.txt) |
-| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api33.txt) |
-| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api37.txt) |
-| GitHub Actions, PR #89 a main | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087868) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087450) |
-| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-a10.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-a10.png) |
-| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-s24.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png) |
-
-Además, en cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint. El historial de todas sus ejecuciones está en [CI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/ci.yml) y en [E2E](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/e2e.yml).
-
-### 3.3. Pruebas unitarias
-
-Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales, como en el [log del PR #89](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707187/job/121344831365).
-
-### 3.4. Pruebas manuales e integración con la API
-
-En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 54 pruebas E2E.
-
-<details>
-<summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
-
-<img width="947" height="741" alt="Pruebas manuales en Android 5.0 (API 21) · Nexus 6 · 1440 × 2560" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api21.png" />
-
-</details>
-<details>
-<summary>Android 7.0 (API 24) · Nexus 5 · 1080 × 1920</summary>
-
-<img width="947" height="741" alt="Pruebas manuales en Android 7.0 (API 24) · Nexus 5 · 1080 × 1920" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api24.png" />
-
-</details>
-<details>
-<summary>Android 8.0 (API 26) · Nexus 4 · 768 × 1280</summary>
-
-<img width="947" height="701" alt="Pruebas manuales en Android 8.0 (API 26) · Nexus 4 · 768 × 1280" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api26.png" />
-
-</details>
-<details>
-<summary>Android 9 (API 28) · 1080 × 2340</summary>
-
-<img width="947" height="881" alt="Pruebas manuales en Android 9 (API 28) · 1080 × 2340" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api28.png" />
-
-</details>
-<details>
-<summary>Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %</summary>
-
-<img width="947" height="841" alt="Pruebas manuales en Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api30.png" />
-
-</details>
-<details>
-<summary>Android 13 (API 33) · Galaxy A · 720 × 1600</summary>
-
-<img width="947" height="901" alt="Pruebas manuales en Android 13 (API 33) · Galaxy A · 720 × 1600" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api33.png" />
-
-</details>
-<details>
-<summary>Android 17 (API 37) · Medium Phone · 1080 × 2400</summary>
-
-<img width="947" height="901" alt="Pruebas manuales en Android 17 (API 37) · Medium Phone · 1080 × 2400" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api37.png" />
-
-</details>
-<details>
-<summary>Android 15 (API 35) · tableta horizontal · 2560 × 1600</summary>
-
-<img width="947" height="704" alt="Pruebas manuales en Android 15 (API 35) · tableta horizontal · 2560 × 1600" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api35-tableta.png" />
-
-</details>
-
-<details>
-<summary>Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab</summary>
-
-Cuadros del video que grabó Test Lab mientras corrían las 54 pruebas E2E.
-
-<img width="947" height="861" alt="Pruebas E2E en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-a10.png" />
-
-Resumen de la ejecución en la consola de Test Lab.
-
-<img width="947" alt="Resumen de Test Lab en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-a10.png" />
-
-</details>
-
-<details>
-<summary>Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab</summary>
-
-Cuadros del video que grabó Test Lab mientras corrían las 54 pruebas E2E.
-
-<img width="947" height="881" alt="Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-s24.png" />
-
-Resumen de la ejecución en la consola de Test Lab.
-
-<img width="947" alt="Resumen de Test Lab en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png" />
-
-</details>
-
-### 3.5. Defectos registrados
-
-| Issue | Historia | Defecto | Estado |
-|---|---|---|---|
-| [#78](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/78) | HU07 | La X para cerrar el aviso no se ve en Android 5.0 | Corregido |
-| [#79](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/79) | HU07 | La X del aviso queda arriba cuando el texto ocupa varias líneas | Corregido |
-| [#80](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/80) | HU07 | El texto del aviso se corta con la fuente al máximo | Corregido |
-| [#81](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/81) | HU07 | En modo oscuro los bordes de los campos de Crear álbum casi no se ven | Corregido |
-| [#86](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/86) | HU01 | Algunas portadas no cargan en Android 5 a 7.0 por el certificado HTTPS | Corregido |
-
-Todos los defectos se volvieron a probar después de su corrección en la ejecución de regresión de la sección 3.2.
-
-### 3.6. Cumplimiento de los objetivos
-
-| Objetivo | Resultado |
-|---|---|
-| OBJ01 | Se verificaron los escenarios de las cuatro historias del Sprint 1, de forma automatizada y manual. |
-| OBJ02 | El 100 % de los casos de catálogo, detalle, artistas y creación de álbum dan el resultado esperado en todas las versiones, por encima de la meta del 95 %. |
-| OBJ03 | Los casos de integración con la API, incluido el manejo de errores de conexión y del servidor, dan el resultado esperado. |
-| OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección, en los registros de cada versión y en los logs de GitHub Actions. |
-| OBJ05 | Los defectos de la tabla 3.5 se registraron como issues con su descripción, pasos y evidencia. |
+Los resultados de la ejecución del Sprint 1, con sus evidencias, están en [Resultados de pruebas · Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1).
