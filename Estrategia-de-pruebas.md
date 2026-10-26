@@ -10,7 +10,7 @@ Vinilos móvil
 
 ### 1.3. Descripción
 
-Vinilos móvil es una aplicación para dispositivos Android que permite consultar información sobre álbumes musicales y artistas, así como explorar las colecciones de los usuarios registrados. La aplicación contempla dos roles: usuario visitante, orientado a la consulta del catálogo musical, y coleccionista, que dispone adicionalmente de funcionalidades para gestionar álbumes y su colección musical.
+Vinilos móvil es una aplicación para dispositivos Android que permite consultar información sobre álbumes musicales y artistas, así como explorar las colecciones de los usuarios registrados. La aplicación contempla dos roles: usuario visitante, orientado a la consulta del catálogo musical, y coleccionista, que además puede crear álbumes, asociarles tracks, agregar músicos a una banda, crear premios y asociar premios y álbumes a los artistas.
 
 ### 1.4. Funcionalidades core
 
@@ -26,27 +26,27 @@ A continuación, se presenta el resumen de las funcionalidades principales de la
 | HU06 · Consultar la información detallada de un coleccionista | Media | Permite conocer los gustos musicales y la información de un coleccionista. |
 | HU07 · Crear un álbum | Alta | Permite al coleccionista registrar nuevos álbumes en el catálogo. |
 | HU08 · Asociar tracks con un álbum | Media | Permite agregar canciones a un álbum para actualizar su información. |
-| HU09 · Comentar un álbum | Media | Permite a los coleccionistas compartir sus opiniones sobre los álbumes. |
-| HU10 · Agregar artistas favoritos | Media | Permite registrar las preferencias musicales del coleccionista. |
-| HU11 · Agregar álbum a coleccionista | Media | Permite incorporar álbumes a una colección para facilitar su venta o intercambio. |
 | HU12 · Agregar músicos a una banda | Media | Permite agregar músicos a una banda y actualizar su información. |
+| HU13 · Crear premios | Media | Permite registrar premios nuevos para luego asociarlos a los artistas. |
+| HU14 · Agregar un premio a un artista | Media | Permite registrar los premios que ha recibido un artista. |
+| HU15 · Agregar un álbum a un artista | Media | Permite asociar un álbum a un artista para completar su información. |
 
 ### 1.5. Diagrama de arquitectura
 
-La aplicación propone una arquitectura basada en el patrón **MVVM (Model–View–ViewModel)**, que separa la interfaz de usuario, la lógica de presentación y la representación de los datos. Esta separación facilita el mantenimiento de la aplicación Android y permite organizar las pruebas de interfaz y de integración.
+La aplicación sigue el patrón **MVVM (Model–View–ViewModel)** con Repository y Service Adapter, que separa la interfaz de usuario, la lógica de presentación y la representación de los datos. Esta separación facilita el mantenimiento de la aplicación Android y permite organizar las pruebas de interfaz y de integración.
 
 - **View:** presenta las pantallas y captura las acciones del usuario.
 - **ViewModel:** coordina las acciones de la interfaz y administra el estado que se presenta, como carga, resultados y errores.
 - **Model:** representa los datos que utiliza la aplicación, como álbumes, artistas y coleccionistas.
 - **Repository:** centraliza el acceso a los datos y desacopla el ViewModel de la fuente de información.
-- **API Service:** gestiona las solicitudes HTTP al backend REST.
+- **Service Adapter:** encapsula las solicitudes HTTP al backend REST y convierte las respuestas en modelos de la app.
 - **Backend y base de datos:** procesan las solicitudes, aplican las reglas de negocio y almacenan la información.
 
 <img width="720" height="900" alt="image" src="https://github.com/user-attachments/assets/d399f66a-953c-497a-af05-0cabfe5ef417" />
 
 
 ### 1.6. Diagrama de contexto
-En el diagrama de contexto se puede visualizar la aplicación como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos diferentes de usuarios: Visitantes y Coleccionistas).  
+En el diagrama de contexto se puede visualizar la aplicación como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos diferentes de usuarios, Visitantes y Coleccionistas.  
  
 Los coleccionistas pueden recibir la misma información que los visitantes, con la particularidad que además pueden realizar agregaciones entre álbumes, artistas y premios. 
 
@@ -164,7 +164,7 @@ Esta estimación incluye recursos tecnológicos necesarios para ejecutar las pru
 
 #### 2.3.3. Recursos económicos para la contratación de servicios o personal
 
-Se contempla como supuesto la contratación de un servicio externo de pruebas exploratorias para obtener una perspectiva independiente e identificar defectos que no hayan sido detectados durante la ejecución interna. El documento propone un tester externo de Tech Mahindra Colombia. La contratación y el precio deben confirmarse antes de tratarse como recursos comprometidos.
+Se contempla como supuesto la contratación de un servicio externo de pruebas exploratorias para obtener una perspectiva independiente e identificar defectos que no hayan sido detectados durante la ejecución interna. Se propone un tester externo de Tech Mahindra Colombia. La contratación y el precio deben confirmarse antes de tratarse como recursos comprometidos.
 
 | Recurso | Unidad | Costo por unidad (USD) | Uso estimado | Costo total (USD) |
 |---|---|---:|---|---:|
@@ -173,7 +173,7 @@ Se contempla como supuesto la contratación de un servicio externo de pruebas ex
 
 #### 2.3.4. Consolidado de costos
 
-El documento fuente indica una tasa de conversión (TRA) del 15/04/2026. Los valores en COP se mantienen como aparecen en el documento original.
+Los valores en COP usan la tasa representativa del mercado (TRM) del 15/04/2026, de 4.000 COP por dólar.
 
 | Tipo de recurso | Costo total (USD) | Costo total (COP) |
 |---|---:|---:|
@@ -203,10 +203,10 @@ La estrategia combina pruebas manuales y automatizadas. La exploración manual g
 Para mitigar problemas de compatibilidad entre versiones de Android, se propone una matriz de tres entornos:
 
 - Un emulador con Android 5.0 Lollipop (API 21), la versión mínima indicada para la aplicación.
-- Un emulador con una versión reciente de Android, que debe definirse y documentarse en la configuración de pruebas.
+- Emuladores con versiones recientes de Android, Android 14 (API 34) en GitHub Actions y Android 17 (API 37) en local.
 - Un dispositivo físico Samsung, para validar el comportamiento en hardware real.
 
-La automatización se realizará con Espresso. Cuando las solicitudes a la API se ejecuten en segundo plano, podrá utilizarse un `IdlingResource` para que las pruebas esperen a que finalicen las operaciones relevantes antes de comprobar los resultados. Esto evita depender de esperas fijas como `Thread.sleep` y reduce fallos causados por diferencias en la velocidad de la red o del dispositivo. La configuración concreta debe corresponder a la implementación real de la aplicación.
+La automatización se realiza con Espresso. Las pruebas registran un IdlingResource que observa las llamadas en curso a la API, así esperan a que terminen antes de comprobar la pantalla, sin esperas fijas como Thread.sleep y sin fallos por diferencias en la velocidad de la red o del dispositivo.
 
 ### 2.5. Distribución del esfuerzo
 
@@ -242,3 +242,68 @@ Distribución estimada por modalidad:
 | Manuales | 40 % |
 
 En conjunto, la estrategia de pruebas para Vinilos móvil busca garantizar la calidad funcional mediante la combinación de pruebas E2E manuales y automatizadas con Espresso. Al concentrarse en las historias seleccionadas para el Sprint 1 —consulta del catálogo, detalle de álbum, consulta de artistas y creación de álbum— durante un periodo de dos semanas, la estrategia permite detectar inconsistencias visuales mediante validación manual y aporta repetibilidad para las pruebas de regresión. Los resultados y defectos deberán quedar documentados en el repositorio para facilitar el seguimiento de la calidad de la entrega.
+
+## 3. Resultados de las pruebas · Sprint 1
+
+Resultados de la versión 1.0.0 del 25 de octubre de 2026, con la API de BackVynils publicada en Replit.
+
+### 3.1. Pruebas E2E automatizadas con Espresso
+
+Están en app/src/androidTest del repositorio, con una carpeta por historia de usuario. Usan la API real, y algunas reemplazan el repositorio por uno en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
+
+| Historia | Qué cubren | Pruebas |
+|---|---|---:|
+| HU01 · Consultar catálogo de álbumes | Catálogo de la API, estados de carga, vacío y error con reintento, álbum nuevo con su distintivo, giro de pantalla, doble toque, portadas que no cargan y certificados en Android 5 a 7.0 | 17 |
+| HU02 · Consultar detalle de un álbum | Detalle desde el catálogo, Ver más, tracks y comentarios, volver al catálogo y error con reintento | 6 |
+| HU03 · Consultar listado de artistas | Músicos y bandas de la API, filtros, contador, estados de carga, vacío y error, y navegación al detalle | 12 |
+| HU07 · Crear un álbum | Selección y menú de rol, control de tema, formulario con sus validaciones, selector de fecha, vista previa de la portada, creación en la API y error al guardar | 19 |
+| Total | | 54 |
+
+### 3.2. Ejecución por versión de Android
+
+Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que crean y borran álbumes no se crucen.
+
+| Entorno | Android | Pantalla | Resultado |
+|---|---|---|---|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 54 de 54 |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 54 de 54 |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 54 de 54 |
+| Emulador | 9 (API 28) | 1080 × 2340 | 54 de 54 |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 54 de 54 |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 54 de 54 |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 54 de 54 |
+| GitHub Actions | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno, en los PR #88 y #89 |
+
+La tableta con Android 15 (API 35) no se incluye porque el emulador se reiniciaba durante la ejecución. La prueba en dispositivo físico queda pendiente de registrar.
+
+### 3.3. Pruebas unitarias
+
+Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, repositorios contra un servidor local, traducción de errores y fechas), el formulario de Crear álbum, los ViewModel del catálogo, del detalle de álbum, de artistas, del rol y del tema, y el cliente de imágenes. Se ejecutan en cada pull request en el workflow de CI, que muestra en el log cada prueba y los totales.
+
+### 3.4. Pruebas manuales e integración con la API
+
+Se recorrieron a mano todas las pantallas en Android 5.0, en Android 11 con la fuente al 130 % y en Android 15 en una tableta horizontal, en tema claro y oscuro. Se revisó la selección de rol, el catálogo, el detalle de álbum, Crear álbum con sus errores, el listado de artistas con sus filtros, el menú de rol y el cambio de tema, y las pantallas se compararon con el prototipo.
+
+Contra la API publicada se comprobaron las rutas que usa la app. Los GET de álbumes, de un álbum, de músicos, de bandas y de coleccionistas responden 200, un álbum que no existe responde 404, y crear y borrar un álbum de prueba funciona como se espera.
+
+### 3.5. Defectos registrados
+
+| Issue | Historia | Defecto | Estado |
+|---|---|---|---|
+| [#78](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/78) | HU07 | La X para cerrar el aviso no se ve en Android 5.0 | Corregido |
+| [#79](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/79) | HU07 | La X del aviso queda arriba cuando el texto ocupa varias líneas | Corregido |
+| [#80](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/80) | HU07 | El texto del aviso se corta con la fuente al máximo | Corregido |
+| [#81](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/81) | HU07 | En modo oscuro los bordes de los campos de Crear álbum casi no se ven | Corregido |
+| [#86](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/86) | HU01 | Algunas portadas no cargan en Android 5 a 7.0 por el certificado HTTPS | Corregido |
+
+Todos los defectos se volvieron a probar después de su corrección en la ejecución de regresión de la sección 3.2.
+
+### 3.6. Cumplimiento de los objetivos
+
+| Objetivo | Resultado |
+|---|---|
+| OBJ01 | Se verificaron los escenarios de las cuatro historias del Sprint 1, de forma automatizada y manual. |
+| OBJ02 | El 100 % de los casos de catálogo, detalle, artistas y creación de álbum dan el resultado esperado, por encima de la meta del 95 %. |
+| OBJ03 | Los casos de integración con la API, incluido el manejo de errores de conexión y del servidor, dan el resultado esperado. |
+| OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección y en los logs de GitHub Actions. |
+| OBJ05 | Los defectos de la tabla 3.5 se registraron como issues con su descripción, pasos y evidencia. |
