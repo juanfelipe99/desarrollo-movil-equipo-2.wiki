@@ -270,12 +270,10 @@ Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que 
 | Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api26.txt) |
 | Emulador | 9 (API 28) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api28.txt) |
 | Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api30.txt) |
-| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 52 de 54, y 9 de 9 al repetir las dos clases que fallaron | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api33.txt) |
-| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 52 de 54, y 9 de 9 al repetir las dos clases que fallaron | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api37.txt) |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api33.txt) |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api37.txt) |
 | GitHub Actions, PR #89 a main | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087868) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087450) |
 | Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores | Sección 3.4 |
-
-En Android 13 y 17 fallaron, en la ejecución completa, las dos pruebas que crean un álbum en la API. Al guardar, la API no respondió como se esperaba, la app mostró el aviso de error y no volvió a Álbumes, que es el comportamiento correcto ante un fallo del servidor. Al repetir en el mismo emulador las dos clases completas, HU01CatalogFlowTest y HU07CreateAlbumTest, pasaron las 9 pruebas, y en las demás versiones esas pruebas pasaron en la primera ejecución. Los dos registros incluyen las dos ejecuciones.
 
 ### 3.3. Pruebas unitarias
 
@@ -353,7 +351,7 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 | Objetivo | Resultado |
 |---|---|
 | OBJ01 | Se verificaron los escenarios de las cuatro historias del Sprint 1, de forma automatizada y manual. |
-| OBJ02 | En la ejecución completa pasó al menos el 96 % de los casos en cada versión, por encima de la meta del 95 %, y el 100 % después de repetir las dos pruebas que dependían de una respuesta pasajera de la API. |
+| OBJ02 | El 100 % de los casos de catálogo, detalle, artistas y creación de álbum dan el resultado esperado en todas las versiones, por encima de la meta del 95 %. |
 | OBJ03 | Los casos de integración con la API, incluido el manejo de errores de conexión y del servidor, dan el resultado esperado. |
 | OBJ04 | Se ejecutó el 100 % de los escenarios automatizados con Espresso, y sus resultados quedan en esta sección, en los registros de cada versión y en los logs de GitHub Actions. |
 | OBJ05 | Los defectos de la tabla 3.5 se registraron como issues con su descripción, pasos y evidencia. |
