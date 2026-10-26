@@ -273,6 +273,8 @@ Cada emulador se ejecutó solo, uno después del otro, para que las pruebas que 
 | Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api33.txt) |
 | Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-api37.txt) |
 | GitHub Actions, PR #89 a main | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 54 de 54 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087868) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/40251707229/job/121348087450) |
+| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-a10.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-a10.png) |
+| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 54 de 54 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint1-E2E-samsung-s24.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png) |
 | Samsung Galaxy S24 Ultra (dispositivo físico) | 14 o superior | 6,8 pulgadas | Prueba manual de todas las funcionalidades, sin errores | Sección 3.4 |
 
 ### 3.3. Pruebas unitarias
@@ -281,7 +283,7 @@ Las 89 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API, 
 
 ### 3.4. Pruebas manuales e integración con la API
 
-En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En el Samsung Galaxy S24 Ultra se probaron todas las funcionalidades sin errores.
+En cada versión se instaló el APK y se recorrieron a mano las pantallas principales: selección de rol, catálogo, detalle de álbum con sus tracks y comentarios, las validaciones de Crear álbum, el listado de artistas, el menú de rol con el control de tema y el tema oscuro. Las pantallas se compararon con el prototipo. En el Samsung Galaxy S24 Ultra se probaron todas las funcionalidades sin errores, y en un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 54 pruebas E2E.
 
 <details>
 <summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
@@ -329,6 +331,32 @@ En cada versión se instaló el APK y se recorrieron a mano las pantallas princi
 <summary>Android 15 (API 35) · tableta horizontal · 2560 × 1600</summary>
 
 <img width="947" height="704" alt="Pruebas manuales en Android 15 (API 35) · tableta horizontal · 2560 × 1600" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-manuales-api35-tableta.png" />
+
+</details>
+
+<details>
+<summary>Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab</summary>
+
+Cuadros del video que grabó Test Lab mientras corrían las 54 pruebas E2E.
+
+<img width="947" height="861" alt="Pruebas E2E en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-a10.png" />
+
+Resumen de la ejecución en la consola de Test Lab.
+
+<img width="947" alt="Resumen de Test Lab en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-a10.png" />
+
+</details>
+
+<details>
+<summary>Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab</summary>
+
+Cuadros del video que grabó Test Lab mientras corrían las 54 pruebas E2E.
+
+<img width="947" height="881" alt="Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-s24.png" />
+
+Resumen de la ejecución en la consola de Test Lab.
+
+<img width="947" alt="Resumen de Test Lab en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png" />
 
 </details>
 
