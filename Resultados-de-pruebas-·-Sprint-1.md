@@ -106,6 +106,8 @@ Cuadros del video que grabó Test Lab mientras corrían las 54 pruebas E2E.
 
 <img width="947" height="881" alt="Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-pruebas-samsung-s24.png" />
 
+Resumen de la ejecución en la consola de Test Lab.
+
 <img width="947" alt="Resumen de Test Lab en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab" src="https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint1-resumen-samsung-s24.png" />
 
 </details>
