@@ -111,6 +111,8 @@ Los porcentajes anteriores son metas de la estrategia y no resultados ya obtenid
 
 La estrategia se organiza en etapas que se desarrollan a lo largo de las dos semanas del Sprint 2, del 2 al 15 de noviembre de 2026. Algunas actividades se solapan para aprovechar el tiempo disponible.
 
+Los días y las horas de esta sección son una planeación y no corresponden necesariamente a la ejecución real. Si una historia se termina antes, sus pruebas pueden adelantarse y las etapas pueden acortarse o solaparse más de lo indicado. Las fechas reales de cada ejecución quedan en los resultados de pruebas del sprint.
+
 #### 2.2.1. Descubrimiento y planeación
 
 Se revisan las historias del Sprint 2, sus criterios de aceptación y los riesgos funcionales, sobre todo los de las operaciones que modifican información, como asociar un track o cambiar a un músico de banda. También se identifican las pantallas con más riesgo de desempeño, como las listas con imágenes, los detalles que hacen varias peticiones y el arranque de la app.
@@ -299,6 +301,8 @@ Los resultados se presentan en [Perfilamiento · Sprint 2](https://github.com/ju
 La primera semana se concentra en descubrimiento, diseño, preparación de datos y entornos, las primeras ejecuciones de las historias terminadas y la línea base de desempeño. La segunda se dedica a las pruebas de las historias restantes, la regresión del Sprint 1, las pruebas de reconocimiento y la medición después de las optimizaciones.
 
 ![Distribución por semanas](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-distribucion-semanas.png)
+
+Como en la sección 2.2, la distribución es planeada y puede acelerarse según el avance real de las historias.
 
 | Semana | Actividad principal | Fase | TNT relacionado | Recursos asignados | Horas estimadas | Costo de recursos humanos (USD) | Costo de outsourcing (USD) | Costo total semanal (USD) |
 |---|---|---|---|---|---:|---:|---:|---:|
