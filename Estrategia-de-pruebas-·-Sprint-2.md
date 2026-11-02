@@ -90,7 +90,7 @@ Las pantallas de cada historia están en los [mockups](https://vinilos-pantallas
 
 ## 2. Contexto de la estrategia de pruebas
 
-En el Sprint 2 la estrategia tiene tres propósitos. El primero es verificar las funcionalidades nuevas, HU04, HU05, HU08 y HU12, con pruebas manuales end-to-end (E2E), pruebas automatizadas con Espresso y validaciones de integración con la API REST. El segundo es asegurar que no se inyectan daños colaterales en las historias del Sprint 1 volviendo a ejecutar sus pruebas como regresión. El tercero es perfilar el desempeño de la aplicación en tres dispositivos físicos diferentes, antes y después de las optimizaciones de memoria, de hilos y de micro-optimizaciones, para conocer su consumo de recursos.
+En el Sprint 2 la estrategia tiene tres propósitos. El primero es verificar las funcionalidades nuevas, HU04, HU05, HU08 y HU12, con pruebas manuales end-to-end (E2E), pruebas automatizadas con Espresso y validaciones de integración con la API REST. El segundo es asegurar que no se inyectan daños colaterales en las historias del Sprint 1 volviendo a ejecutar sus pruebas como regresión. El tercero es perfilar el desempeño de la aplicación en cinco dispositivos físicos diferentes, antes y después de las optimizaciones de memoria, de hilos y de micro-optimizaciones, para conocer su consumo de recursos.
 
 Los resultados se documentarán en la wiki de la iteración y los defectos identificados, incluidos los problemas de desempeño, se registrarán como issues.
 
@@ -102,7 +102,7 @@ Los resultados se documentarán en la wiki de la iteración y los defectos ident
 | OBJ02 | Comprobar antes de finalizar el Sprint 2 que al menos el 95 % de los casos ejecutados para consultar el detalle de un artista, consultar coleccionistas, asociar tracks y agregar músicos a una banda presenten los resultados esperados. |
 | OBJ03 | Ejecutar como regresión el 100 % de las pruebas E2E automatizadas de las historias del Sprint 1 y confirmar que siguen pasando después de integrar las historias y las optimizaciones del Sprint 2. |
 | OBJ04 | Validar que al menos el 95 % de los casos de integración con la API REST de las operaciones nuevas, asociar un track y asociar un músico, respondan de acuerdo con el resultado esperado, incluyendo el manejo de errores. |
-| OBJ05 | Perfilar antes del cierre del Sprint 2 el consumo de CPU, memoria, red y el tiempo de arranque y de dibujo de las historias de las iteraciones 1 y 2 en tres dispositivos físicos, comparar la versión anterior y la posterior a las optimizaciones y documentar el análisis. |
+| OBJ05 | Perfilar antes del cierre del Sprint 2 el consumo de CPU, memoria, red y el tiempo de arranque y de dibujo de las historias de las iteraciones 1 y 2 en al menos tres dispositivos físicos, comparar la versión anterior y la posterior a las optimizaciones y documentar el análisis. |
 | OBJ06 | Registrar durante el Sprint 2 el 100 % de los defectos identificados en las pruebas funcionales, de regresión y de desempeño como issues del repositorio, con su descripción, los pasos para reproducirlos y la evidencia disponible. |
 
 Los porcentajes anteriores son metas de la estrategia y no resultados ya obtenidos.
@@ -137,7 +137,7 @@ Se realiza entre los días 5 y 11, con un esfuerzo estimado de 30 horas/hombre.
 
 #### 2.2.5. Perfilamiento y análisis de desempeño
 
-Se mide el consumo de recursos de cada historia en los tres dispositivos físicos. Primero se toma una línea base con la versión anterior a las optimizaciones y después se repite la misma medición con la versión optimizada. Con las dos mediciones se analiza qué cambió, qué no y por qué. El método se describe en la sección 2.6.
+Se mide el consumo de recursos de cada historia en los cinco dispositivos físicos. Primero se toma una línea base con la versión anterior a las optimizaciones y después se repite la misma medición con la versión optimizada. Con las dos mediciones se analiza qué cambió, qué no y por qué. El método se describe en la sección 2.6.
 
 Se realiza entre los días 6 y 12, con un esfuerzo estimado de 18 horas/hombre.
 
@@ -185,7 +185,7 @@ En este sprint el cuarto rol combina las pruebas manuales con el perfilamiento e
 | Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 96 horas | $192,00 |
 | Firebase Test Lab, dispositivos físicos Samsung (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos por regresión y por medición | $0,00 |
-| Teléfono físico del equipo para el Profiler (POCO F8 Pro) | Dispositivo | $0,00 | Mediciones de antes y después | $0,00 |
+| Teléfonos físicos del equipo para el Profiler (POCO F8 Pro y dos más) | Dispositivo | $0,00 | 3 dispositivos, mediciones de antes y después | $0,00 |
 | Total |  |  |  | $242,00 |
 
 #### 2.3.3. Recursos económicos para la contratación de servicios o personal
@@ -208,6 +208,8 @@ Los valores en COP usan la misma tasa del Sprint 1, de 4.000 COP por dólar.
 | Outsourcing | $440,00 | $1.760.000 |
 | Total | $5.962,00 | $23.848.000 |
 
+![Distribución de gastos en porcentaje](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-distribucion-gastos.png)
+
 ### 2.4. TNT (técnicas, niveles y tipos de pruebas)
 
 | Fase de la estrategia | Nivel | Tipo | Técnica | Objetivo |
@@ -218,10 +220,10 @@ Los valores en COP usan la misma tasa del Sprint 1, de 4.000 COP por dólar.
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales y automatizadas con Espresso de las historias nuevas (sección 2.5), con aserciones sobre la interfaz y sobre lo que queda guardado en la API, por ejemplo que el track o el integrante agregado aparezca al volver a consultar. | OBJ01, OBJ02, OBJ04, OBJ06 |
 | Ejecución de pruebas | Sistema | Robustez | Pruebas de reconocimiento con Monkey por ADB, con eventos aleatorios y una semilla fija para poder repetir la secuencia, y con Robo de Firebase Test Lab en los dispositivos Samsung. Buscan cierres inesperados, excepciones y errores ANR. | OBJ02, OBJ06 |
 | Ejecución de pruebas | Código | Estático | Análisis con Lint de Android para encontrar problemas de desempeño, como sobredibujado, layouts anidados, recursos sin usar o trabajo repetido en listas, y aplicar las micro-optimizaciones correspondientes. | OBJ05 |
-| Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y energía) y con las métricas de rendimiento de Firebase Test Lab, en tres dispositivos físicos, antes y después de las optimizaciones (sección 2.6). | OBJ05, OBJ06 |
+| Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y energía) y con las métricas de rendimiento de Firebase Test Lab, en cinco dispositivos físicos, antes y después de las optimizaciones (sección 2.6). | OBJ05, OBJ06 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa, la del Sprint 1 y la nueva, en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones y de las optimizaciones, antes de integrar o liberar la versión. | OBJ03 |
 
-Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1. Para el perfilamiento se suma un teléfono físico del equipo conectado por USB. Las pruebas nuevas que crean información en la API, como tracks o integrantes, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
+Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1. Para el perfilamiento se suman tres teléfonos físicos del equipo conectados por USB. Las pruebas nuevas que crean información en la API, como tracks o integrantes, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
 
 ### 2.5. Pruebas E2E
 
@@ -243,13 +245,15 @@ El análisis de desempeño busca conocer cuántos recursos consume cada historia
 
 #### 2.6.1. Dispositivos
 
-Se usan tres dispositivos físicos de gamas y versiones de Android diferentes.
+Se usan cinco dispositivos físicos de gamas y versiones de Android diferentes, tres teléfonos del equipo conectados por USB al Profiler de Android Studio y dos Samsung de Firebase Test Lab. El curso pide al menos tres. Los datos de los dos teléfonos que faltan se completan cuando se conecten por primera vez.
 
 | Dispositivo | Gama | Android | Herramienta |
 |---|---|---|---|
 | Samsung Galaxy A10 | Baja | 10 (API 29) | Métricas de rendimiento de Firebase Test Lab |
 | Samsung Galaxy S24 | Alta | 14 (API 34) | Métricas de rendimiento de Firebase Test Lab |
 | POCO F8 Pro | Alta | 16 (API 36) | Profiler de Android Studio por USB |
+| Por definir | Por definir | Por definir | Profiler de Android Studio por USB |
+| Por definir | Por definir | Por definir | Profiler de Android Studio por USB |
 
 Los emuladores se usan solo como apoyo para repetir una medición rápida. Las conclusiones se sacan de los dispositivos físicos.
 
@@ -293,6 +297,8 @@ Los resultados se presentan en [Perfilamiento · Sprint 2](https://github.com/ju
 ### 2.7. Distribución del esfuerzo
 
 La primera semana se concentra en descubrimiento, diseño, preparación de datos y entornos, las primeras ejecuciones de las historias terminadas y la línea base de desempeño. La segunda se dedica a las pruebas de las historias restantes, la regresión del Sprint 1, las pruebas de reconocimiento y la medición después de las optimizaciones.
+
+![Distribución por semanas](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-distribucion-semanas.png)
 
 | Semana | Actividad principal | Fase | TNT relacionado | Recursos asignados | Horas estimadas | Costo de recursos humanos (USD) | Costo de outsourcing (USD) | Costo total semanal (USD) |
 |---|---|---|---|---|---:|---:|---:|---:|
