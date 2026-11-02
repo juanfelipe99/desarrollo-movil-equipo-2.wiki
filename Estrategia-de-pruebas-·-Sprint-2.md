@@ -1,4 +1,4 @@
-Esta estrategia cubre lo que se prueba en el Sprint 2. La descripción general de la app, sus diagramas, la matriz de emuladores, la configuración de Espresso y la integración continua se definieron en la [estrategia de pruebas del Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) y siguen vigentes.
+Esta estrategia cubre lo que se prueba en el Sprint 2. La matriz de emuladores, la configuración de Espresso y la integración continua se definieron en la [estrategia de pruebas del Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) y siguen vigentes.
 
 ## 1. Aplicación bajo pruebas
 
@@ -12,26 +12,81 @@ Vinilos móvil
 
 ### 1.3. Descripción
 
-La versión 2.0 agrega a Vinilos móvil el detalle de un artista, el listado de coleccionistas, la asociación de tracks a un álbum y la asociación de músicos a una banda. También incluye las optimizaciones de desempeño de las historias de las iteraciones 1 y 2.
+Vinilos móvil es una aplicación para dispositivos Android que permite consultar información sobre álbumes musicales y artistas, así como explorar las colecciones de los usuarios registrados. La aplicación contempla dos roles, usuario visitante, orientado a la consulta del catálogo musical, y coleccionista, que además puede crear álbumes, asociarles tracks, agregar músicos a una banda, crear premios y asociar premios y álbumes a los artistas.
 
-### 1.4. Funcionalidades nuevas
+La versión 2.0 agrega el detalle de un artista, el listado de coleccionistas, la asociación de tracks a un álbum y la asociación de músicos a una banda. También incluye las optimizaciones de desempeño de las historias de las iteraciones 1 y 2.
 
-| Funcionalidad | Prioridad | Impacto |
+### 1.4. Funcionalidades core
+
+A continuación, se presenta el resumen de las funcionalidades principales de la aplicación Vinilos móvil. La columna Sprint indica cuándo se implementa cada una. En este sprint se prueban las del Sprint 2 y las del Sprint 1 se vuelven a probar como regresión.
+
+| Funcionalidad | Sprint | Prioridad | Impacto |
+|---|---|---|---|
+| HU01 · Consultar catálogo de álbumes | 1 | Alta | Permite explorar los álbumes musicales disponibles en la aplicación. |
+| HU02 · Consultar información detallada de un álbum | 1 | Alta | Permite consultar la información específica de un álbum seleccionado. |
+| HU03 · Consultar el listado de artistas | 1 | Alta | Permite explorar los artistas registrados en la aplicación. |
+| HU07 · Crear un álbum | 1 | Alta | Permite al coleccionista registrar nuevos álbumes en el catálogo. |
+| HU04 · Consultar la información detallada de un artista | 2 | Media | Permite ampliar la información sobre un artista seleccionado. |
+| HU05 · Consultar listado de coleccionistas | 2 | Media | Permite consultar los coleccionistas registrados en la aplicación. |
+| HU08 · Asociar tracks con un álbum | 2 | Media | Permite agregar canciones a un álbum para actualizar su información. |
+| HU12 · Agregar músicos a una banda | 2 | Media | Permite agregar músicos a una banda y actualizar su información. |
+| HU06 · Consultar la información detallada de un coleccionista | 3 | Media | Permite conocer los gustos musicales y la información de un coleccionista. |
+| HU13 · Crear premios | 3 | Media | Permite registrar premios nuevos para luego asociarlos a los artistas. |
+| HU14 · Agregar un premio a un artista | 3 | Media | Permite registrar los premios que ha recibido un artista. |
+| HU15 · Agregar un álbum a un artista | 3 | Media | Permite asociar un álbum a un artista para completar su información. |
+
+### 1.5. Diagrama de arquitectura
+
+La aplicación mantiene el patrón MVVM (Model-View-ViewModel) con Repository y Service Adapter del Sprint 1, con las mismas capas y responsabilidades. La última columna dice qué cambia en cada capa con este sprint.
+
+| Capa | Responsabilidad | Qué cambia en el Sprint 2 |
 |---|---|---|
-| HU04 · Consultar la información detallada de un artista | Media | Permite ampliar la información sobre un artista seleccionado. |
-| HU05 · Consultar listado de coleccionistas | Media | Permite consultar los coleccionistas registrados en la aplicación. |
-| HU08 · Asociar tracks con un álbum | Media | Permite agregar canciones a un álbum para actualizar su información. |
-| HU12 · Agregar músicos a una banda | Media | Permite agregar músicos a una banda y actualizar su información. |
+| View | Presenta las pantallas y captura las acciones del usuario. | Pantallas nuevas del detalle de artista, el listado de coleccionistas, la hoja para agregar un track y la selección de un músico. |
+| ViewModel | Coordina las acciones de la interfaz y administra el estado que se presenta, como carga, resultados y errores. | Un ViewModel por cada pantalla nueva. Al recargar, piden al repositorio que olvide lo que tenía guardado. |
+| Model | Representa los datos que utiliza la aplicación, como álbumes, artistas y coleccionistas. | Se agregan los tracks, los integrantes de una banda, los premios de un artista y los datos de los coleccionistas. |
+| Repository | Centraliza el acceso a los datos y desacopla el ViewModel de la fuente de información. | Se agrega el repositorio de coleccionistas. Los repositorios guardan en memoria lo que ya se consultó y hacen el trabajo de red y de conversión de datos fuera del hilo principal con corrutinas. |
+| Service Adapter | Encapsula las solicitudes HTTP al backend REST y convierte las respuestas en modelos de la app. | Llamadas nuevas para consultar coleccionistas, crear un track y asociar un músico a una banda. Las portadas tienen caché en memoria y en disco según la memoria del teléfono. |
+| Backend y base de datos | Procesan las solicitudes, aplican las reglas de negocio y almacenan la información. | Sin cambios. |
 
-Las historias del Sprint 1, HU01, HU02, HU03 y HU07, se prueban en este sprint solo como regresión.
+![Diagrama de arquitectura](https://github.com/user-attachments/assets/d399f66a-953c-497a-af05-0cabfe5ef417)
 
-### 1.5. Cambios que afectan las pruebas
+El diagrama general sigue siendo válido. Los cambios de la capa de datos son los que más afectan las pruebas, porque también tocan las historias del Sprint 1, y por eso esas historias se vuelven a probar. El detalle de las clases, paquetes y componentes de esta iteración está en [Diseño arquitectónico · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Diseño-arquitectónico-·-Sprint-2).
 
-- Pantallas nuevas, el detalle de un artista (músico o banda), el listado de coleccionistas, la hoja para agregar un track y la selección de un músico para agregarlo a una banda.
-- Operaciones nuevas que modifican información en la API, asociar un track a un álbum y asociar un músico a una banda, que puede sacarlo de otra banda.
-- Optimizaciones en la capa de datos. Los repositorios guardan en memoria lo que ya se consultó, el trabajo de red y de conversión de datos corre fuera del hilo principal con corrutinas, y las portadas tienen caché en memoria y en disco según la memoria del teléfono. Estos cambios tocan las historias del Sprint 1, por eso se vuelven a probar.
+### 1.6. Diagrama de contexto
 
-El detalle de las clases, paquetes y componentes de esta iteración está en [Diseño arquitectónico · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Diseño-arquitectónico-·-Sprint-2).
+El diagrama de contexto se mantiene igual. La aplicación se ve como un solo sistema (aplicación móvil y backend juntos) que interactúa con dos tipos de usuarios, Visitantes y Coleccionistas. Los coleccionistas reciben la misma información que los visitantes y además pueden realizar agregaciones entre álbumes, artistas y premios.
+
+En este sprint se prueban por primera vez dos de esas agregaciones, asociar un track a un álbum y asociar un músico a una banda.
+
+![Diagrama de contexto](https://github.com/user-attachments/assets/93ff762f-b45a-45e5-a3e5-c69f7faf2df1)
+
+### 1.7. Modelo de datos
+
+El modelo de datos se mantiene igual, porque la API REST no cambia. Gira en torno a los artistas (performer), que pueden ser solistas (Musician) o bandas (Band). Un músico puede pertenecer a una banda a través de bandId. Los artistas y los álbumes tienen una relación de muchos a muchos, cada álbum tiene sus canciones (track) y los artistas reciben premios (prize y performer_prize). Los coleccionistas (collector) tienen álbumes en su colección, comentarios y artistas favoritos.
+
+Lo nuevo en este sprint son las partes del modelo que tocan las pruebas.
+
+| Historia | Partes del modelo que se prueban |
+|---|---|
+| HU04 | performer con sus álbumes, sus premios (performer_prize) y, según el tipo, su banda o sus integrantes |
+| HU05 | collector y la cantidad de álbumes de su colección (collector_album) |
+| HU08 | track, que se crea asociado a un álbum |
+| HU12 | bandId de un músico, que cambia al asociarlo a una banda y puede sacarlo de la anterior |
+
+![Modelo de datos](https://github.com/user-attachments/assets/97321d49-e95a-4742-93e0-d744e8f136b9)
+
+### 1.8. Modelo de GUI
+
+El mapa de navegación se mantiene igual, porque desde el inicio incluye las pantallas de todas las historias. En este sprint se implementan y se prueban estas rutas
+
+- Del listado de artistas al detalle de un artista, y entre un músico y su banda (HU04).
+- La sección Coleccionistas de la barra inferior (HU05). La ruta del listado a su detalle llega con HU06 en el Sprint 3.
+- La hoja Agregar track sobre el detalle de álbum (HU08).
+- Agregar integrante desde el detalle de una banda (HU12).
+
+![Mapa de navegación](https://github.com/user-attachments/assets/e74061e9-5ba8-4332-8fa5-6760b6c5c0e5)
+
+Las pantallas de cada historia están en los [mockups](https://vinilos-pantallas-orden-por-sprints.vercel.app?_vercel_share=mxNVzCzhtOZE1aNi0NUqRrZuiafjjVa1) y se pueden recorrer en el [prototipo navegable](https://vinilos-prototipo-navegable-versi-n.vercel.app?_vercel_share=1tji0A4sWH3YxNMTlM9zElhFWY79P4nO).
 
 ## 2. Contexto de la estrategia de pruebas
 
