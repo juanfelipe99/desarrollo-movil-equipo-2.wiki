@@ -42,6 +42,5 @@ La gráfica por tareas refleja mejor el avance que la de puntos, porque las tare
 
 Para el Sprint 2 el equipo se compromete a
 
-- Cerrar cada tarea cuando se integre su trabajo, con pull requests más pequeños, para que la gráfica muestre el avance real día a día.
 - Mantener un alcance parecido. El Sprint 2 suma 14 puntos (HU04 5, HU05 2, HU08 2 y HU12 5), un poco menos que la velocidad del Sprint 1, porque esta iteración agrega trabajo que no está en los puntos de las historias, como las optimizaciones de desempeño y el perfilamiento en dispositivos físicos.
 - Empezar las historias en paralelo desde el primer día, ahora que la base de la app ya existe y no hay que esperar a que esté lista.
