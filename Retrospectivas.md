@@ -24,9 +24,17 @@
 
 ### Estrella de mar
 
+<img width="1036" height="795" alt="image" src="https://github.com/user-attachments/assets/d64eeec0-ec7e-4093-8423-e2600ef9621a" />
+
 ### Compromisos
 
+<img width="502" height="762" alt="image" src="https://github.com/user-attachments/assets/560a2be2-25d9-412c-b704-be9bc998709d" />
+
+
 ### Acciones de mejora
+
+<img width="502" height="413" alt="image" src="https://github.com/user-attachments/assets/35288a8b-4c13-4a8c-8413-0539ad808f9f" />
+
 
 ## Sprint 2
 
