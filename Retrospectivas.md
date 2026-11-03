@@ -22,6 +22,8 @@
 
 [Link a Miro](https://miro.com/app/board/uXjVEb5OWKQ=/?share_link_id=707319471629)
 
+[[Reunión del 02/11/2026 (semana 5)|Reuniones#inception]]
+
 ### Estrella de mar
 
 <img width="1036" height="795" alt="image" src="https://github.com/user-attachments/assets/d64eeec0-ec7e-4093-8423-e2600ef9621a" />
