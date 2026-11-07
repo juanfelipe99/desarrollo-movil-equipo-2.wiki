@@ -1,4 +1,4 @@
-Esta estrategia cubre lo que se prueba en el Sprint 2. La matriz de emuladores, la configuración de Espresso y la integración continua se definieron en la [estrategia de pruebas del Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) y siguen vigentes.
+Esta estrategia cubre lo que se prueba en el Sprint 2. La matriz de emuladores, la configuración de Espresso y la integración continua se definieron en la [estrategia de pruebas del Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1) y siguen vigentes.
 
 ## 1. Aplicación bajo pruebas
 
