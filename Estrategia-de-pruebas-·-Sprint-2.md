@@ -262,7 +262,7 @@ Los emuladores se usan solo como apoyo para repetir una medición rápida. Las c
 | Métrica | Herramienta | Criterio de aceptación |
 |---|---|---|
 | Tiempo de arranque en frío y en caliente | Profiler y am start de ADB, 10 repeticiones | Arranque en frío menor a 5 s y en caliente menor a 2 s, los umbrales de Android vitals |
-| Uso de CPU y trabajo del hilo principal | Traza del sistema abierta en el Profiler | Ningún trabajo del hilo principal pasa de 50 ms, el límite de una tarea larga, y ninguno llega a 5 s, el tiempo con el que Android muestra un ANR |
+| Uso de CPU y trabajo del hilo principal | Traza del sistema abierta en el Profiler | Ningún trabajo del hilo principal pasa de 100 ms, el límite del modelo RAIL de Google para que una respuesta se sienta inmediata, y ninguno llega a 5 s, el tiempo con el que Android muestra un ANR |
 | Memoria (montón de Java y Kotlin, nativa y total) | dumpsys meminfo de ADB y volcado del montón abierto en el Profiler | El volcado al final del recorrido no muestra fugas, es decir actividades ni fragments retenidos |
 | Red (peticiones y datos descargados) | Registro de cada petición y de cada imagen en la versión de depuración | Volver a una pantalla ya consultada no repite la petición, salvo al recargar |
 | Fluidez al desplazar las listas | Traza del sistema y gfxinfo de ADB | Menos del 5 % de cuadros lentos (más de lo que dura un refresco de la pantalla, 8,3 ms a 120 Hz y 16,7 ms a 60 Hz) y ningún cuadro congelado (más de 700 ms) |
