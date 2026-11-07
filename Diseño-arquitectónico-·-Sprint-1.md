@@ -29,9 +29,9 @@ La app sigue el patrón MVVM con Repository y Service Adapter, en una sola activ
 
 ## Otros diagramas
 
-La [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas) incluye otros diagramas de la aplicación.
+La [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1) incluye otros diagramas de la aplicación.
 
-- [Diagrama de arquitectura](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#15-diagrama-de-arquitectura)
-- [Diagrama de contexto](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#16-diagrama-de-contexto)
-- [Modelo de datos](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#17-modelo-de-datos)
-- [Modelo de GUI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas#18-modelo-de-gui)
+- [Diagrama de arquitectura](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1#15-diagrama-de-arquitectura)
+- [Diagrama de contexto](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1#16-diagrama-de-contexto)
+- [Modelo de datos](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1#17-modelo-de-datos)
+- [Modelo de GUI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-1#18-modelo-de-gui)
