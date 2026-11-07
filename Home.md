@@ -20,7 +20,6 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 
 ## Sprint 1
 
-- [[Retrospectiva Inception|Retrospectivas#inception]]
 - [[Diseño arquitectónico Sprint 1|Diseño-arquitectónico-·-Sprint-1]]
 - [Estrategia de pruebas Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas)
 - [[Resultados de pruebas Sprint 1|Resultados-de-pruebas-·-Sprint-1]]
