@@ -65,7 +65,7 @@ Pendiente.
 | Criterio (sección 2.6.2) | POCO F8 Pro antes | POCO F8 Pro después | Dispositivo 2 | Dispositivo 3 |
 |---|---|---|---|---|
 | Arranque en frío menor a 5 s y en caliente menor a 2 s | Cumple | Pendiente | Pendiente | Pendiente |
-| Ningún trabajo del hilo principal pasa de 50 ms | No cumple en HU08, un cuadro de 52 ms | Pendiente | Pendiente | Pendiente |
+| Ningún trabajo del hilo principal pasa de 50 ms | No cumple en HU08 por un cuadro de 52 ms al abrir la hoja de Agregar track. Es un efecto de la primera vez, no del código de la historia, porque la GPU compila los shaders de las formas nuevas y Android los guarda para las siguientes veces | Pendiente | Pendiente | Pendiente |
 | Sin fugas en el volcado de memoria | No cumple en HU12 | Pendiente | Pendiente | Pendiente |
 | Volver a una pantalla no repite sus peticiones | No cumple en HU02 | Pendiente | Pendiente | Pendiente |
 | Menos del 5 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,4 % | Pendiente | Pendiente | Pendiente |
