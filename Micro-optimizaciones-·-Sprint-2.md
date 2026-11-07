@@ -1,6 +1,6 @@
 Detalle de las optimizaciones aplicadas en las historias de las iteraciones 1 y 2. La forma en que se midió su efecto está en la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-2) y los resultados en [Perfilamiento · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-2).
 
-Todas las optimizaciones están en la rama [feature/optimizaciones](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/feature/optimizaciones). Cada una responde a un hallazgo del perfilamiento de la versión anterior en el POCO F8 Pro.
+Todas las optimizaciones están en la rama [feature/optimizaciones](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/feature/optimizaciones). Cada una responde a un hallazgo del perfilamiento de la versión anterior.
 
 ## Análisis con Lint
 
@@ -24,15 +24,13 @@ Cachés en memoria en los repositorios, para que volver a una pantalla no repita
 
 Para que lo guardado no muestre datos viejos, deslizar para recargar siempre va a la API, crear un álbum o agregar un track actualizan lo guardado, agregar un integrante a una banda borra lo guardado de los artistas, y una respuesta con error nunca se guarda. Cada caché tiene pruebas unitarias.
 
-En el POCO F8 Pro, HU02 pasó de 4 a 2 peticiones y HU04 de 5 a 3 peticiones y de 33 a 7 KB.
-
 Además, el catálogo y el listado de artistas ocupan toda la pantalla y se marcaron con tamaño fijo (setHasFixedSize), así un cambio en sus datos no obliga a medir de nuevo toda la pantalla.
 
 ## Corrutinas para evitar ANR
 
 Todas las llamadas a la API y la conversión de sus respuestas corren en Dispatchers.IO, desde la función común de los repositorios, así ninguna pantalla puede hacer trabajo de red en el hilo principal aunque se olvide de cambiar de hilo. Las peticiones que una pantalla necesita a la vez, como el álbum y los autores de sus comentarios o los músicos y las bandas, se lanzan en paralelo con async. Las corrutinas de cada pantalla viven en el viewModelScope y se cancelan al cerrarla.
 
-En el perfilamiento ningún trabajo del hilo principal pasó de 52 ms antes ni de 44 ms después, lejos de los 5 s de un ANR.
+Ningún trabajo del hilo principal se acerca a los 5 s con los que Android muestra un ANR.
 
 ## Consumo de memoria
 
@@ -45,5 +43,5 @@ En el perfilamiento ningún trabajo del hilo principal pasó de 52 ms antes ni d
 - Se probó bajar la caché de portadas en memoria al 15 % y se revirtió. La memoria del catálogo no bajó, porque la mayor parte es memoria gráfica del sistema y no de la caché.
 - Los MB de imágenes descargadas dependen del tamaño de las imágenes en el servidor. La app ya las muestra al tamaño de cada celda y las guarda en disco.
 - HU12 sigue pidiendo los músicos y las bandas al abrir la pantalla de agregar integrante, porque necesita saber al momento a qué banda pertenece cada músico.
-- El cuadro de 52 ms de HU08 sale al abrir la hoja de agregar track por primera vez, cuando la GPU compila los shaders de sus formas. Android los guarda, así que solo pasa la primera vez después de instalar.
-- El arranque en frío ya tardaba 111 ms, muy lejos de los 5 s del criterio, así que no se tocó.
+- Algunos cuadros salen más lentos la primera vez que aparece una forma nueva, como al abrir la hoja de agregar track, porque la GPU compila sus shaders. Android los guarda, así que solo pasa la primera vez después de instalar.
+- El arranque ya estaba muy por debajo del criterio, así que no se tocó.
