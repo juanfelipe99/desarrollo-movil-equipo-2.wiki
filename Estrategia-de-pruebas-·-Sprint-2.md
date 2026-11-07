@@ -222,7 +222,7 @@ Los valores en COP usan la misma tasa del Sprint 1, de 4.000 COP por dólar.
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales y automatizadas con Espresso de las historias nuevas (sección 2.5), con aserciones sobre la interfaz y sobre lo que queda guardado en la API, por ejemplo que el track o el integrante agregado aparezca al volver a consultar. | OBJ01, OBJ02, OBJ04, OBJ06 |
 | Ejecución de pruebas | Sistema | Robustez | Pruebas de reconocimiento con Monkey por ADB, con eventos aleatorios y una semilla fija para poder repetir la secuencia, y con Robo de Firebase Test Lab en los dispositivos Samsung. Buscan cierres inesperados, excepciones y errores ANR. | OBJ02, OBJ06 |
 | Ejecución de pruebas | Código | Estático | Análisis con Lint de Android para encontrar problemas de desempeño, como sobredibujado, layouts anidados, recursos sin usar o trabajo repetido en listas, y aplicar las micro-optimizaciones correspondientes. | OBJ05 |
-| Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y energía) en tres dispositivos físicos conectados por USB, antes y después de las optimizaciones (sección 2.6). | OBJ05, OBJ06 |
+| Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y fluidez) en tres dispositivos físicos conectados por USB, antes y después de las optimizaciones (sección 2.6). | OBJ05, OBJ06 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa, la del Sprint 1 y la nueva, en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones y de las optimizaciones, antes de integrar o liberar la versión. | OBJ03 |
 
 Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1. Para el perfilamiento se suman tres teléfonos físicos del equipo conectados por USB. Las pruebas nuevas que crean información en la API, como tracks o integrantes, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
@@ -262,11 +262,10 @@ Los emuladores se usan solo como apoyo para repetir una medición rápida. Las c
 | Métrica | Herramienta | Criterio de aceptación |
 |---|---|---|
 | Tiempo de arranque en frío y en caliente | Profiler y am start de ADB, 10 repeticiones | Arranque en frío menor a 5 s y en caliente menor a 2 s, los umbrales de Android vitals |
-| Uso de CPU y trabajo del hilo principal | Profiler, vista de CPU y System Trace | Ninguna tarea bloquea el hilo principal durante las peticiones a la API, y ningún bloqueo llega a 5 s, el tiempo con el que Android muestra un ANR |
-| Memoria (montón de Java y Kotlin, nativa y total) | Profiler, vista de memoria, asignaciones y volcado del montón | La memoria vuelve a un nivel estable al salir de cada pantalla y el volcado no muestra actividades ni fragments retenidos después de navegar y girar |
-| Red (peticiones y datos descargados) | Profiler, inspector de red de App Inspection | Volver a una pantalla ya consultada no repite la petición, salvo al recargar |
-| Fluidez al desplazar las listas | Profiler y gfxinfo de ADB | Menos del 5 % de cuadros lentos (más de 16 ms) y ningún cuadro congelado (más de 700 ms) |
-| Energía | Profiler, vista de energía | Sin consumo de CPU ni de red mientras la app está en segundo plano |
+| Uso de CPU y trabajo del hilo principal | Traza del sistema abierta en el Profiler | Ningún trabajo del hilo principal pasa de 50 ms, el límite de una tarea larga, y ninguno llega a 5 s, el tiempo con el que Android muestra un ANR |
+| Memoria (montón de Java y Kotlin, nativa y total) | dumpsys meminfo de ADB y volcado del montón abierto en el Profiler | El volcado al final del recorrido no muestra fugas, es decir actividades ni fragments retenidos |
+| Red (peticiones y datos descargados) | Registro de cada petición y de cada imagen en la versión de depuración | Volver a una pantalla ya consultada no repite la petición, salvo al recargar |
+| Fluidez al desplazar las listas | Traza del sistema y gfxinfo de ADB | Menos del 5 % de cuadros lentos (más de lo que dura un refresco de la pantalla, 8,3 ms a 120 Hz y 16,7 ms a 60 Hz) y ningún cuadro congelado (más de 700 ms) |
 
 #### 2.6.3. Recorrido de cada historia
 
@@ -285,10 +284,11 @@ Se perfilan las historias de las iteraciones 1 y 2, porque las optimizaciones de
 
 #### 2.6.4. Método
 
-- Se mide la versión release de la app, con R8 activado como la que se entrega, marcada como perfilable para que el Profiler pueda conectarse sin modo de depuración.
-- Cada recorrido se mide con la misma versión de la API y los mismos datos, con la pantalla encendida y sin otras apps abiertas.
-- Primero se mide la versión anterior a las optimizaciones, que es la línea base, y después la optimizada, en el mismo dispositivo y con el mismo recorrido. Los arranques de las dos versiones se alternan para que el estado del teléfono no favorezca a ninguna.
-- De cada medición se guardan las capturas del Profiler, las trazas del sistema, los volcados de memoria y los registros de ADB.
+- Se mide la versión release de la app, con R8 activado como la que se entrega, marcada como perfilable para que el Profiler pueda conectarse sin modo de depuración. Las peticiones de red y el volcado de memoria se toman en un recorrido aparte con la versión de depuración, que es la que permite registrarlos.
+- Los recorridos se ejecutan automáticamente por ADB, con los mismos toques y desplazamientos en cada repetición, y cada repetición empieza con la app recién instalada, sin datos ni caché guardados. Cada historia se repite tres veces y se reporta la mediana.
+- Cada recorrido se mide con la misma versión de la API y los mismos datos (65 álbumes, 57 artistas y 57 coleccionistas), con la pantalla encendida y sin otras apps abiertas. Lo que crean HU07, HU08 y HU12 se borra después de cada repetición.
+- Primero se mide la versión anterior a las optimizaciones, que es la línea base, y después la optimizada, en el mismo dispositivo y con el mismo recorrido. Las dos versiones se instalan con identificadores distintos, así conviven en el teléfono.
+- De cada medición se guardan las capturas del Profiler, las trazas del sistema, los volcados de memoria, el video del recorrido y los registros de ADB.
 
 #### 2.6.5. Reporte
 
