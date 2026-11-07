@@ -6,17 +6,15 @@ Por ahora está medida la línea base (antes) del POCO F8 Pro. Faltan el despué
 
 | | POCO F8 Pro | Dispositivo 2 | Dispositivo 3 |
 |---|---|---|---|
-| Responsable | Juan Pablo Vargas | Por definir | Por definir |
 | Modelo | 2510DPC44G | Por definir | Por definir |
 | Gama | Alta | Por definir | Por definir |
 | Android | 16 (API 36) | Por definir | Por definir |
 | Pantalla | 1156 x 2510, 120 Hz | Por definir | Por definir |
 | Condiciones | Modo oscuro, conectado por USB, batería al 100 %, entre 38,9 y 39,5 °C | Por definir | Por definir |
-| Versión antes | Commit [43616f2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/commit/43616f2), 7 de noviembre | Pendiente | Pendiente |
-| Versión después | Pendiente | Pendiente | Pendiente |
 
 ## Cómo se midió
 
+- Los tres teléfonos miden las mismas dos versiones de la app. La versión antes es el commit [43616f2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/commit/43616f2) y la versión después es la que queda al terminar las optimizaciones.
 - Cada recorrido de la sección 2.6.3 se ejecuta automáticamente por ADB, siempre con los mismos toques y desplazamientos, y cada repetición empieza con la app recién instalada, sin datos ni caché guardados.
 - Cada historia se repite tres veces y se reporta la mediana. La primera repetición graba una traza del sistema que se abre en el Profiler de Android Studio.
 - Los cuadros, la memoria y la CPU se miden con la versión release perfilable. Las peticiones de red y el volcado de memoria se toman con la versión de depuración, en un recorrido aparte, porque necesitan acceso que la release no da.
