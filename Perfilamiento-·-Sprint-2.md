@@ -83,12 +83,11 @@ Los hallazgos 1 a 4 guían las optimizaciones del sprint, que se describen en [M
 
 ## Efecto de las optimizaciones
 
-1. Volver a abrir un álbum ya no repite peticiones. HU02 pasó de 4 a 2 peticiones y de 53 a 27 KB.
-2. El detalle de artista ya no descarga todas las bandas y los premios en cada apertura. HU04 pasó de 5 a 3 peticiones y de 33 a 7 KB.
-3. La fuga de HU12 desapareció y ninguna historia deja instancias retenidas.
-4. El hilo principal trabaja menos en las historias con detalle o formulario, entre 5 y 14 % menos CPU en HU02, HU04 y HU07, y el cuadro más largo bajó en HU02, HU04, HU07 y HU08.
-5. La memoria, el arranque y la fluidez quedaron igual, dentro de la variación entre repeticiones. Ya cumplían sus criterios. Se probó achicar la caché de portadas en memoria y se revirtió, porque no bajó la memoria del catálogo.
-6. Los MB de imágenes descargadas no cambian, porque dependen del tamaño de las imágenes en el servidor. HU12 mantiene sus 5 peticiones porque la pantalla de agregar integrante necesita las bandas y los músicos al día.
+1. Volver a una pantalla ya consultada no repite sus peticiones, y los detalles de álbum y de artista piden menos datos al abrirse.
+2. La fuga de HU12 desapareció y ninguna historia deja instancias retenidas.
+3. El hilo principal trabaja menos y sus cuadros más largos son más cortos en las pantallas de detalle y de formulario.
+4. La memoria, el arranque y la fluidez quedaron igual, dentro de la variación entre repeticiones, porque ya cumplían sus criterios. Se probó achicar la caché de portadas en memoria y se revirtió, porque no bajó la memoria.
+5. Los MB de imágenes descargadas no cambian, porque dependen del tamaño de las imágenes en el servidor. La pantalla de agregar integrante sigue pidiendo bandas y músicos al abrirse, porque necesita esos datos al día.
 
 ## Capturas del Profiler
 
@@ -142,4 +141,4 @@ Pendiente.
 
 ## Conclusiones
 
-En el POCO F8 Pro las optimizaciones corrigieron los dos criterios que no se cumplían, las peticiones repetidas de HU02 y la fuga de HU12, y redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. La app ya arrancaba rápido y se veía fluida en un teléfono de gama alta, así que ahí no se esperaba una mejora visible. Las conclusiones generales se completan con los otros dos dispositivos.
+Las optimizaciones corrigieron los dos criterios que no se cumplían, las peticiones repetidas y la fuga de memoria, y redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. El arranque, la fluidez y la memoria ya cumplían sus criterios desde antes y se mantuvieron. Estas conclusiones se completan con los resultados de los otros dos dispositivos.
