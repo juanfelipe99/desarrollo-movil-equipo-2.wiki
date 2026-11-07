@@ -73,7 +73,7 @@ Pendiente.
 ## Hallazgos de la línea base
 
 1. Las portadas y fotos son lo que más memoria usa. Al recorrer el catálogo la app pasa de 83 a 157 MB con 66 portadas descargadas, y el listado de artistas descarga 47 fotos que suman 8,1 MB.
-2. Hay peticiones repetidas. Cada vez que se abre un álbum se vuelve a pedir el álbum y la lista completa de coleccionistas (25 KB), y el catálogo pide la lista de álbumes dos veces al cargar.
+2. Hay peticiones repetidas. Cada vez que se abre un álbum se vuelve a pedir el álbum y la lista completa de coleccionistas (25 KB).
 3. El detalle de artista (HU04) y el de banda en HU12 descargan todas las bandas y todos los premios para mostrar un solo artista.
 4. HU12 deja una instancia retenida en el volcado de memoria después de agregar el integrante.
 5. La fluidez y el arranque ya cumplen con margen. Ninguna historia pasa del 1,4 % de cuadros lentos y el arranque en frío tarda 111 ms, lejos de los 5 s del criterio.
