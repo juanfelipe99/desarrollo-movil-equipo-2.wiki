@@ -8,7 +8,9 @@ Por ahora está medida la línea base (antes) del POCO F8 Pro. Faltan el despué
 |---|---|---|---|
 | Modelo | 2510DPC44G | Por definir | Por definir |
 | Gama | Alta | Por definir | Por definir |
-| Android | 16 (API 36) | Por definir | Por definir |
+| Procesador | Snapdragon 8 Elite (SM8750) | Por definir | Por definir |
+| RAM | 12 GB | Por definir | Por definir |
+| Android | 16 (API 36), HyperOS 3.0 | Por definir | Por definir |
 | Pantalla | 1156 x 2510, 120 Hz | Por definir | Por definir |
 | Condiciones | Modo oscuro, conectado por USB, batería al 100 %, entre 38,9 y 39,5 °C | Por definir | Por definir |
 
