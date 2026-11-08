@@ -100,17 +100,6 @@ Pendiente.
 
 </details>
 
-## Pruebas de reconocimiento con Monkey y Robo
-
-Monkey se ejecutó por ADB sobre toda la app con una semilla fija, para poder repetir la misma secuencia de eventos. Antes y después se compararon las bandas y los álbumes de la API, y ninguno cambió.
-
-| Entorno | Eventos | Semilla | Cierres inesperados | ANR | Evidencia |
-|---|---:|---:|---:|---:|---|
-| Emulador Nexus 6 · Android 5.0 (API 21) | 5000 | 2026 | 0 | 0 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-monkey-api21.txt) |
-| Emulador Medium Phone · Android 17 (API 37) | 5000 | 2026 | 0 | 0 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-monkey-api37.txt) |
-
-Robo de Firebase Test Lab se ejecuta en los dispositivos Samsung. Pendiente.
-
 ## Desempeño
 
 Las ocho historias de las iteraciones 1 y 2 se perfilaron antes y después de las optimizaciones en un POCO F8 Pro, un Samsung Galaxy S23 Ultra y un Redmi Note 9S. Después de las optimizaciones ya no se repiten peticiones al volver a una pantalla, no hay fugas de memoria y todas las historias cumplen los cinco criterios de desempeño en los teléfonos de gama alta. En el de gama media el detalle de álbum y Crear álbum siguen por encima del 10 % de cuadros lentos. El reporte completo está en [Perfilamiento · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-2), y las optimizaciones aplicadas en [Micro-optimizaciones · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-2).
