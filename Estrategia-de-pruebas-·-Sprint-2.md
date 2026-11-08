@@ -312,7 +312,7 @@ El costo semanal anterior incluye recursos humanos y outsourcing, pero no los $2
 
 | Tipo de esfuerzo | Horas | Porcentaje |
 |---|---:|---:|
-| Reconocimiento, diseño y preparación | 38 | 40 % |
+| Descubrimiento, diseño y preparación | 38 | 40 % |
 | Ejecución funcional | 30 | 31 % |
 | Perfilamiento y análisis de desempeño | 18 | 19 % |
 | Regresión y cierre | 10 | 10 % |
