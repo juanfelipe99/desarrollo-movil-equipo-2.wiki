@@ -1,6 +1,6 @@
 Detalle de las optimizaciones aplicadas en las historias de las iteraciones 1 y 2. La forma en que se midió su efecto está en la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-2) y los resultados en [Perfilamiento · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-2).
 
-Todas las optimizaciones están en la rama [feature/optimizaciones](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/feature/optimizaciones). Cada una responde a un hallazgo del perfilamiento de la versión anterior.
+Todas las optimizaciones llegaron a develop con el [PR #101](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/101) y se entregan en la [versión 2.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v2.0.0). Cada una responde a un hallazgo del perfilamiento de la versión anterior.
 
 ## Análisis con Lint
 
