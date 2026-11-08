@@ -27,14 +27,16 @@ Los emuladores se ejecutaron de dos en dos. Como cada prueba usa sus propios dat
 | Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 112 de 112 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-E2E-api33.txt) |
 | Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 112 de 112 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-E2E-api37.txt) |
 | GitHub Actions, PR #101 a develop | 5.0 (API 21) y 14 (API 34) | Emulador por defecto | 112 de 112 en cada uno | [Log API 21](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/42430252490/job/128577346122) · [Log API 34](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/runs/42430252490/job/128577346364) |
-| Samsung (dispositivo físico en Firebase Test Lab) | Pendiente | Pendiente | Pendiente | Pendiente |
-| Samsung (dispositivo físico en Firebase Test Lab) | Pendiente | Pendiente | Pendiente | Pendiente |
+| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 112 de 112 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-E2E-samsung-a10.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-resumen-samsung-a10.png) |
+| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 112 de 112 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-E2E-samsung-s24.txt) · [Resumen](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-resumen-samsung-s24.png) |
+
+En Firebase Test Lab los dos Samsung tienen el idioma en inglés (Estados Unidos). Las pruebas pasan igual, porque la app muestra sus textos y fechas en español en cualquier idioma del teléfono.
 
 Además, en cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint. El historial de sus ejecuciones está en [CI](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/ci.yml) y en [E2E](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/actions/workflows/e2e.yml).
 
 ## Regresión de las historias del Sprint 1
 
-Las 59 pruebas E2E de HU01, HU02, HU03 y HU07 se ejecutaron junto con las nuevas en los siete emuladores y en GitHub Actions, después de integrar las historias del sprint y las optimizaciones. Todas pasaron, así que ni las historias nuevas ni las optimizaciones cambiaron el comportamiento de las historias anteriores.
+Las 59 pruebas E2E de HU01, HU02, HU03 y HU07 se ejecutaron junto con las nuevas en los siete emuladores, en GitHub Actions y en los dos Samsung de Firebase Test Lab, después de integrar las historias del sprint y las optimizaciones. Todas pasaron, así que ni las historias nuevas ni las optimizaciones cambiaron el comportamiento de las historias anteriores.
 
 ## Pruebas unitarias
 
@@ -42,7 +44,7 @@ Las 206 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API,
 
 ## Pruebas manuales e integración con la API
 
-En cada versión se instaló el APK y se recorrieron las pantallas nuevas del sprint, primero como visitante y luego como coleccionista. Se revisaron el listado de coleccionistas, el detalle de una banda con sus integrantes, álbumes y premios, el detalle de un músico, las validaciones de Agregar track y el track agregado con su distintivo, el listado de Agregar integrante, la confirmación al cambiar a un músico de banda, y las mismas pantallas en tema oscuro. La tableta se probó en horizontal. Las pantallas se compararon con el prototipo. El track creado para la prueba se borró de la API al terminar y el cambio de banda se canceló, así que los datos quedaron como estaban.
+En cada versión se instaló el APK y se recorrieron las pantallas nuevas del sprint, primero como visitante y luego como coleccionista. Se revisaron el listado de coleccionistas, el detalle de una banda con sus integrantes, álbumes y premios, el detalle de un músico, las validaciones de Agregar track y el track agregado con su distintivo, el listado de Agregar integrante, la confirmación al cambiar a un músico de banda, y las mismas pantallas en tema oscuro. La tableta se probó en horizontal. Las pantallas se compararon con el prototipo. El track creado para la prueba se borró de la API al terminar y el cambio de banda se canceló, así que los datos quedaron como estaban. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 112 pruebas E2E, y los cuadros de sus videos muestran las pantallas nuevas en dispositivos reales.
 
 <details>
 <summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
@@ -94,9 +96,16 @@ En cada versión se instaló el APK y se recorrieron las pantallas nuevas del sp
 </details>
 
 <details>
-<summary>Samsung en Firebase Test Lab</summary>
+<summary>Android 10 (API 29) · Samsung Galaxy A10 · 720 × 1520 · Firebase Test Lab</summary>
 
-Pendiente.
+![Pruebas E2E en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-pruebas-samsung-a10.png)
+
+</details>
+
+<details>
+<summary>Android 14 (API 34) · Samsung Galaxy S24 · 1080 × 2340 · Firebase Test Lab</summary>
+
+![Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-pruebas-samsung-s24.png)
 
 </details>
 
@@ -121,9 +130,9 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 
 | Objetivo | Resultado |
 |---|---|
-| OBJ01 | Se verificaron los escenarios de HU04, HU05, HU08 y HU12, de forma automatizada en siete versiones de Android y de forma manual en ocho entornos. |
+| OBJ01 | Se verificaron los escenarios de HU04, HU05, HU08 y HU12, de forma automatizada en siete emuladores con versiones de Android de la 5.0 a la 17 y en dos Samsung físicos de Firebase Test Lab, y de forma manual en ocho entornos. |
 | OBJ02 | El 100 % de los casos de detalle de artista, coleccionistas, agregar track y agregar integrante dan el resultado esperado, por encima de la meta del 95 %. |
-| OBJ03 | Las 59 pruebas E2E de las historias del Sprint 1 pasaron como regresión después de integrar las historias y las optimizaciones. |
+| OBJ03 | Las 59 pruebas E2E de las historias del Sprint 1 pasaron como regresión en los emuladores, en GitHub Actions y en los dos Samsung de Firebase Test Lab, después de integrar las historias y las optimizaciones. |
 | OBJ04 | Los casos de integración de las operaciones nuevas, asociar un track y asociar un músico, dan el resultado esperado, incluidos los errores de conexión, del servidor y de datos que ya no existen. |
 | OBJ05 | Se perfilaron las ocho historias de las iteraciones 1 y 2 antes y después de las optimizaciones en tres teléfonos físicos de gama alta y media, y el análisis está en [Perfilamiento · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-2). Después de las optimizaciones las ocho historias cumplen los cinco criterios en el POCO F8 Pro y en el S23 Ultra, y seis de las ocho en el Redmi Note 9S, el más limitado de los tres, donde el detalle de álbum y Crear álbum quedan por encima del 10 % de cuadros lentos. |
 | OBJ06 | Los defectos de la tabla anterior se registraron como issues con su descripción, pasos y evidencia. |
