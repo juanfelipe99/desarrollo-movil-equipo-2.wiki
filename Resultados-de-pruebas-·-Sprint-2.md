@@ -1,4 +1,4 @@
-Resultados de la ejecución de las pruebas del Sprint 2, definidas en la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-2). Todas se ejecutaron sobre la versión del [PR #101](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/101), que integra las historias del sprint y las optimizaciones de desempeño.
+Resultados de la ejecución de las pruebas del Sprint 2, definidas en la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-2). Todas se ejecutaron sobre la versión del [PR #101](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/101), que integra las historias del sprint y las optimizaciones de desempeño y se entrega en la [versión 2.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v2.0.0).
 
 ## Pruebas E2E automatizadas con Espresso
 
