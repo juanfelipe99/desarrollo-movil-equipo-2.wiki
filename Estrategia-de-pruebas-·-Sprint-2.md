@@ -133,7 +133,7 @@ Se realiza entre los días 3 y 5, con un esfuerzo estimado de 8 horas/hombre.
 
 #### 2.2.4. Ejecución de pruebas funcionales
 
-Se ejecutan los escenarios manuales E2E y las pruebas automatizadas con Espresso de las historias nuevas, y las pruebas de reconocimiento con Monkey sobre toda la app. Los defectos encontrados se registran como issues con evidencia suficiente para reproducirlos.
+Se ejecutan los escenarios manuales E2E y las pruebas automatizadas con Espresso de las historias nuevas. Los defectos encontrados se registran como issues con evidencia suficiente para reproducirlos.
 
 Se realiza entre los días 5 y 11, con un esfuerzo estimado de 30 horas/hombre.
 
@@ -156,7 +156,7 @@ Se realiza entre los días 13 y 14, con un esfuerzo estimado de 10 horas/hombre.
 | Descubrimiento y planeación | Días 1 a 2 | 10 |
 | Diseño del plan y casos de prueba | Días 2 a 4 | 20 |
 | Preparación de datos y entornos | Días 3 a 5 | 8 |
-| Ejecución de pruebas funcionales (manuales, Espresso y Monkey) | Días 5 a 11 | 30 |
+| Ejecución de pruebas funcionales (manuales y Espresso) | Días 5 a 11 | 30 |
 | Perfilamiento y análisis de desempeño | Días 6 a 12 | 18 |
 | Regresión y cierre | Días 13 a 14 | 10 |
 | Total | 2 semanas (14 días) | 96 |
@@ -220,7 +220,6 @@ Los valores en COP usan la misma tasa del Sprint 1, de 4.000 COP por dólar.
 | Descubrimiento y planificación | Sistema | Desempeño | Exploración con el Profiler de Android Studio para ubicar las pantallas que más consumen CPU, memoria o red y elegir el recorrido que se va a medir en cada historia. | OBJ05 |
 | Diseño de pruebas | Sistema | Funcional | Partición de equivalencia y valores límite para bandas sin integrantes, artistas sin álbumes ni premios, listas vacías, campos vacíos, duraciones con formato inválido, músicos de otra banda, errores de la API y ausencia de conexión. | OBJ01, OBJ04 |
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales y automatizadas con Espresso de las historias nuevas (sección 2.5), con aserciones sobre la interfaz y sobre lo que queda guardado en la API, por ejemplo que el track o el integrante agregado aparezca al volver a consultar. | OBJ01, OBJ02, OBJ04, OBJ06 |
-| Ejecución de pruebas | Sistema | Robustez | Pruebas de reconocimiento con Monkey por ADB, con eventos aleatorios y una semilla fija para poder repetir la secuencia, y con Robo de Firebase Test Lab en los dispositivos Samsung. Buscan cierres inesperados, excepciones y errores ANR. | OBJ02, OBJ06 |
 | Ejecución de pruebas | Código | Estático | Análisis con Lint de Android para encontrar problemas de desempeño, como sobredibujado, layouts anidados, recursos sin usar o trabajo repetido en listas, y aplicar las micro-optimizaciones correspondientes. | OBJ05 |
 | Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y fluidez) en tres dispositivos físicos conectados por USB, antes y después de las optimizaciones (sección 2.6). | OBJ05, OBJ06 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa, la del Sprint 1 y la nueva, en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones y de las optimizaciones, antes de integrar o liberar la versión. | OBJ03 |
@@ -297,7 +296,7 @@ Los resultados se presentan en [Perfilamiento · Sprint 2](https://github.com/ju
 
 ### 2.7. Distribución del esfuerzo
 
-La primera semana se concentra en descubrimiento, diseño, preparación de datos y entornos, las primeras ejecuciones de las historias terminadas y la línea base de desempeño. La segunda se dedica a las pruebas de las historias restantes, la regresión del Sprint 1, las pruebas de reconocimiento y la medición después de las optimizaciones.
+La primera semana se concentra en descubrimiento, diseño, preparación de datos y entornos, las primeras ejecuciones de las historias terminadas y la línea base de desempeño. La segunda se dedica a las pruebas de las historias restantes, la regresión del Sprint 1 y la medición después de las optimizaciones.
 
 ![Distribución por semanas](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-distribucion-semanas.png)
 
@@ -306,7 +305,7 @@ Como en la sección 2.2, la distribución es planeada y puede acelerarse según 
 | Semana | Actividad principal | Fase | TNT relacionado | Recursos asignados | Horas estimadas | Costo de recursos humanos (USD) | Costo de outsourcing (USD) | Costo total semanal (USD) |
 |---|---|---|---|---|---:|---:|---:|---:|
 | 1 (2 al 8 de noviembre) | Exploración manual, diseño de escenarios E2E de HU04, HU05, HU08 y HU12, preparación de datos, configuración de los dispositivos físicos, primeras ejecuciones automatizadas y línea base de desempeño. | Planificación, diseño, preparación, ejecución y perfilamiento | Exploración guiada, particiones de equivalencia, Espresso y Profiler | 4 integrantes de QA | 48 | $2.640,00 | $0,00 | $2.640,00 |
-| 2 (9 al 15 de noviembre) | Ejecución manual y automatizada de las historias restantes, regresión del Sprint 1, pruebas con Monkey y Robo, medición después de las optimizaciones, sesión exploratoria externa y cierre. | Ejecución, perfilamiento, regresión y cierre | E2E manual, Espresso, reconocimiento, Profiler y regresión | 4 integrantes de QA y un tester externo por un día | 48 | $2.640,00 | $440,00 | $3.080,00 |
+| 2 (9 al 15 de noviembre) | Ejecución manual y automatizada de las historias restantes, regresión del Sprint 1, medición después de las optimizaciones, sesión exploratoria externa y cierre. | Ejecución, perfilamiento, regresión y cierre | E2E manual, Espresso, Profiler y regresión | 4 integrantes de QA y un tester externo por un día | 48 | $2.640,00 | $440,00 | $3.080,00 |
 | Total |  |  |  |  | 96 | $5.280,00 | $440,00 | $5.720,00 |
 
 El costo semanal anterior incluye recursos humanos y outsourcing, pero no los $242 USD de recursos computacionales. Por ello, el total de $5.720 USD de esta tabla no equivale al consolidado general de $5.962 USD.
