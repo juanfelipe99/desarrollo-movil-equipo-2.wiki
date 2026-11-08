@@ -187,7 +187,7 @@ En este sprint el cuarto rol combina las pruebas manuales con el perfilamiento e
 | Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 96 horas | $192,00 |
 | Firebase Test Lab, dispositivos físicos Samsung (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos por regresión | $0,00 |
-| Teléfonos físicos del equipo para el Profiler (POCO F8 Pro y dos más) | Dispositivo | $0,00 | 3 dispositivos, mediciones de antes y después | $0,00 |
+| Teléfonos físicos del equipo para el Profiler (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos, mediciones de antes y después | $0,00 |
 | Total |  |  |  | $242,00 |
 
 #### 2.3.3. Recursos económicos para la contratación de servicios o personal
@@ -247,11 +247,11 @@ El análisis de desempeño busca conocer cuántos recursos consume cada historia
 
 #### 2.6.1. Dispositivos
 
-Se usan tres teléfonos físicos del equipo, de gamas y versiones de Android diferentes, conectados por USB al Profiler de Android Studio. Los datos de los dos teléfonos que faltan se completan cuando se conecten por primera vez.
+Se usan tres teléfonos físicos del equipo, de gamas y versiones de Android diferentes, conectados por USB. Los recorridos se ejecutan por ADB, las trazas se graban con Perfetto y las trazas y los volcados de memoria se abren en el Profiler de Android Studio.
 
 | Dispositivo | Gama | Android | Herramienta |
 |---|---|---|---|
-| POCO F8 Pro | Alta | 16 (API 36) | Profiler de Android Studio por USB |
+| POCO F8 Pro | Alta | 16 (API 36) | ADB y Perfetto por USB, trazas abiertas en el Profiler de Android Studio |
 | Samsung Galaxy S23 Ultra | Alta | 16 (API 36) | ADB y Perfetto por USB, trazas abiertas en el Profiler de Android Studio |
 | Redmi Note 9S | Media | 11 (API 30) | ADB y Perfetto por USB, trazas abiertas en el Profiler de Android Studio |
 
@@ -288,6 +288,7 @@ Se perfilan las historias de las iteraciones 1 y 2, porque las optimizaciones de
 - Los recorridos se ejecutan automáticamente por ADB, con los mismos toques y desplazamientos en cada repetición, y cada repetición empieza con la app recién instalada, sin datos ni caché guardados. Cada historia se repite tres veces y se reporta la mediana.
 - Cada recorrido se mide con la misma versión de la API y los mismos datos (65 álbumes, 57 artistas y 57 coleccionistas), con la pantalla encendida y sin otras apps abiertas. Lo que crean HU07, HU08 y HU12 se borra después de cada repetición.
 - Primero se mide la versión anterior a las optimizaciones, que es la línea base, y después la optimizada, en el mismo dispositivo y con el mismo recorrido. Las dos versiones se instalan con identificadores distintos, así conviven en el teléfono.
+- Cada métrica se compara entre el antes y el después del mismo teléfono, no entre teléfonos. Deslizar hacia abajo con la lista arriba recarga los datos desde la API, y esas recargas no son parte de ningún recorrido ni se cuentan como peticiones.
 - De cada medición se guardan las capturas del Profiler, las trazas del sistema, los volcados de memoria, el video del recorrido y los registros de ADB.
 
 #### 2.6.5. Reporte
