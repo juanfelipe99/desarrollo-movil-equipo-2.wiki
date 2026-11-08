@@ -261,11 +261,11 @@ Los emuladores se usan solo como apoyo para repetir una medición rápida. Las c
 
 | Métrica | Herramienta | Criterio de aceptación |
 |---|---|---|
-| Tiempo de arranque en frío y en caliente | Profiler y am start de ADB, 10 repeticiones | Arranque en frío menor a 5 s y en caliente menor a 2 s, los umbrales de Android vitals |
-| Uso de CPU y trabajo del hilo principal | Traza del sistema abierta en el Profiler | Ningún trabajo del hilo principal llega a 700 ms, el tiempo con el que [Android vitals](https://developer.android.com/topic/performance/vitals/render) considera congelado un cuadro, ni a 5 s, el tiempo con el que Android muestra un ANR |
+| Tiempo de arranque en frío y en caliente | am start de ADB, 10 repeticiones | Arranque en frío menor a 5 s y en caliente menor a 1,5 s, los umbrales de [Android vitals](https://developer.android.com/topic/performance/vitals/launch-time). En caliente la app vuelve al frente con su proceso y su actividad todavía vivos |
+| Uso de CPU y trabajo del hilo principal | Traza del sistema abierta en el Profiler | Ninguna tarea del hilo principal llega a 5 s, el tiempo con el que Android muestra un ANR. Los cuadros que tardan mucho se revisan en el criterio de fluidez |
 | Memoria (montón de Java y Kotlin, nativa y total) | dumpsys meminfo de ADB y volcado del montón abierto en el Profiler | El volcado al final del recorrido no muestra fugas, es decir actividades ni fragments retenidos |
 | Red (peticiones y datos descargados) | Registro de cada petición y de cada imagen en la versión de depuración | Volver a una pantalla ya consultada no repite la petición, salvo al recargar |
-| Fluidez al desplazar las listas | Traza del sistema y gfxinfo de ADB | Menos del 25 % de cuadros lentos (más de lo que dura un refresco de la pantalla, 8,3 ms a 120 Hz y 16,7 ms a 60 Hz) y ningún cuadro congelado (más de 700 ms). Es la mitad del 50 % con el que [Google Play](https://support.google.com/googleplay/android-developer/answer/9844486) marca un exceso de cuadros lentos, y el mismo valor con el que marca una [sesión lenta](https://developer.android.com/games/optimize/vitals/slow-session) en los juegos |
+| Fluidez al desplazar las listas | gfxinfo de ADB, que cuenta los cuadros que no llegan a tiempo al refresco de la pantalla, incluido el trabajo de la GPU | Menos del 25 % de cuadros lentos (más de lo que dura un refresco de la pantalla, 8,3 ms a 120 Hz y 16,7 ms a 60 Hz) y ningún cuadro congelado (más de 700 ms). Es la mitad del 50 % con el que [Google Play](https://support.google.com/googleplay/android-developer/answer/9844486) marca un exceso de cuadros lentos, y el mismo valor con el que marca una [sesión lenta](https://developer.android.com/games/optimize/vitals/slow-session) en los juegos |
 
 #### 2.6.3. Recorrido de cada historia
 
