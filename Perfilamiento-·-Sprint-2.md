@@ -109,17 +109,17 @@ La pantalla va a 60 Hz, así que aquí un cuadro es lento si pasa de 16,7 ms.
 Lo que se ve en el Redmi Note 9S.
 
 - La única petición repetida es la de HU02, como en los otros teléfonos. Con las optimizaciones ya no se repite.
-- La fluidez es lo más justo en la gama media. Antes de las optimizaciones HU08 pasaba del 25 % de cuadros lentos (27,4 %), y HU07 (18,4 %) y el detalle de álbum (15,9 %) quedaban cerca.
+- La fluidez es el problema principal en la gama media. Antes de las optimizaciones cuatro historias pasaban del 10 % de cuadros lentos, HU08 con 27,4 %, HU07 con 18,4 %, HU02 con 15,9 % y HU12 con 14,8 %.
 - Antes de las optimizaciones el hilo principal tenía trabajos de 182 ms en HU07, al abrir Crear álbum, y de 110 ms en HU12, y trabajaba casi el doble que en el S23 Ultra, por ejemplo 1600 contra 780 ms en HU02.
-- Después de las optimizaciones el hilo principal trabaja entre 27 % y 43 % menos en todas las historias, y los cuadros lentos bajan en todas, por ejemplo HU08 de 27,4 % a 9,2 % y HU12 de 14,8 % a 5,6 %. Con eso todas las historias cumplen el criterio de fluidez.
-- HU02, HU07, HU08 y HU12 siguen siendo las de más cuadros lentos, entre 5,6 % y 13,7 %, y el hilo principal tiene trabajos de 130 ms en HU07, 119 ms en HU01 y 102 ms en HU02. Son cuadros de armar y dibujar las pantallas (inflate, layout, RecyclerView), que las optimizaciones no tocan. El de HU01 es un solo cuadro de la traza de la primera repetición.
+- Después de las optimizaciones el hilo principal trabaja entre 27 % y 43 % menos en todas las historias, y los cuadros lentos bajan en todas, por ejemplo HU08 de 27,4 % a 9,2 % y HU12 de 14,8 % a 5,6 %. Con eso HU08 y HU12 pasan a cumplir el criterio de fluidez.
+- HU02 (13,7 %) y HU07 (12,2 %) siguen por encima del 10 % de cuadros lentos, y el hilo principal tiene trabajos de 130 ms en HU07, 119 ms en HU01 y 102 ms en HU02. Son cuadros de armar y dibujar las pantallas (inflate, layout, RecyclerView), que las optimizaciones no tocan. El de HU01 es un solo cuadro de la traza de la primera repetición.
 - La memoria es menor que en los teléfonos de gama alta, 144 MB en el catálogo contra 189 MB en el S23 Ultra, porque Android le da menos espacio a la app y a la caché de imágenes en un teléfono con 4 GB de RAM.
 - El arranque es el más lento de los tres, 385 ms en frío y 97,5 ms en caliente, y aun así cumple con margen.
 - No hay fugas ni antes ni después. LeakCanary (shark-cli) no encontró actividades ni fragments retenidos en ninguna historia.
 
 ## Cumplimiento de los criterios
 
-Los criterios son los de la sección 2.6.2 de la estrategia, que siguen los umbrales de Android vitals. Cada celda muestra si se cumple y el valor más alto entre las ocho historias. Para el hilo principal el valor es su trabajo más largo durante el recorrido.
+Los criterios son los de la sección 2.6.2 de la estrategia. El arranque, el ANR y los cuadros congelados siguen los umbrales de Android vitals. El 10 % de cuadros lentos es un umbral del equipo, porque Android no define uno para las apps que no son juegos. Cada celda muestra si se cumple y el valor más alto entre las ocho historias. Para el hilo principal el valor es su trabajo más largo durante el recorrido.
 
 Antes de las optimizaciones
 
@@ -129,7 +129,7 @@ Antes de las optimizaciones
 | Ninguna tarea del hilo principal llega a 5 s | Cumple, máximo 52 ms en HU08 | Cumple, máximo 62 ms en HU08 | Cumple, máximo 182 ms en HU07 |
 | Sin fugas en el volcado de memoria | No cumple en HU12 | Cumple | Cumple |
 | Volver a una pantalla no repite sus peticiones | No cumple en HU02 | No cumple en HU02 | No cumple en HU02 |
-| Menos del 25 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,7 % en HU08 | Cumple, máximo 6,9 % en HU07 | No cumple en HU08 (27,4 %) |
+| Menos del 10 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,7 % en HU08 | Cumple, máximo 6,9 % en HU07 | No cumple en HU02 (15,9 %), HU07 (18,4 %), HU08 (27,4 %) y HU12 (14,8 %) |
 
 Después de las optimizaciones
 
@@ -139,7 +139,7 @@ Después de las optimizaciones
 | Ninguna tarea del hilo principal llega a 5 s | Cumple, máximo 44 ms en HU08 | Cumple, máximo 66 ms en HU07 | Cumple, máximo 130 ms en HU07 |
 | Sin fugas en el volcado de memoria | Cumple | Cumple | Cumple |
 | Volver a una pantalla no repite sus peticiones | Cumple | Cumple | Cumple |
-| Menos del 25 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,6 % en HU08 | Cumple, máximo 8,0 % en HU07 | Cumple, máximo 13,7 % en HU02 |
+| Menos del 10 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,6 % en HU08 | Cumple, máximo 8,0 % en HU07 | No cumple en HU02 (13,7 %) y HU07 (12,2 %) |
 
 Ningún teléfono tuvo cuadros congelados, de más de 700 ms.
 
@@ -149,7 +149,7 @@ Ningún teléfono tuvo cuadros congelados, de más de 700 ms.
 2. Hay peticiones repetidas. Cada vez que se abre un álbum se vuelve a pedir el álbum y la lista completa de coleccionistas, en los tres teléfonos.
 3. El detalle de artista (HU04) y el de banda en HU12 descargan todas las bandas y todos los premios para mostrar un solo artista.
 4. HU12 deja una instancia retenida en el volcado de memoria después de agregar el integrante.
-5. La fluidez es lo más justo en la gama media. En el Redmi Note 9S, Agregar track pasa del 25 % de cuadros lentos, Crear álbum y el detalle de álbum quedan cerca, y hay trabajos del hilo principal de más de 100 ms. En la gama alta todas las historias cumplen con margen.
+5. La fluidez no cumple en la gama media. En el Redmi Note 9S cuatro historias pasan del 10 % de cuadros lentos, con Agregar track y Crear álbum como las peores, y hay trabajos del hilo principal de más de 100 ms. En la gama alta todas las historias cumplen.
 6. La vista previa de la portada en Crear álbum intenta cargar la imagen con cada letra que se escribe en la URL.
 7. El arranque cumple con margen en los tres teléfonos, muy por debajo de los 5 s del criterio.
 
@@ -161,7 +161,7 @@ Los hallazgos 1 a 4 guían las optimizaciones del sprint, que se describen en [M
 2. La fuga de HU12 desapareció y ningún volcado muestra instancias retenidas.
 3. El hilo principal trabaja menos, sobre todo en la gama media, donde la red y la conversión de los datos ocupaban buena parte de su tiempo. Ahí los cuadros lentos bajan en todas las historias.
 4. En la gama alta la memoria, el arranque y la fluidez quedaron igual, dentro de la variación entre repeticiones, porque ya cumplían sus criterios. Se probó achicar la caché de portadas en memoria y se revirtió, porque no bajó la memoria.
-5. Todas las historias cumplen los cinco criterios en los tres teléfonos. Los formularios de Crear álbum y Agregar track siguen siendo las pantallas con más cuadros lentos, y en la gama media también el detalle de álbum y Agregar integrante, porque su costo está en armar y dibujar las pantallas, que estas optimizaciones no tocan.
+5. En la gama alta todas las historias cumplen los cinco criterios. En la gama media el detalle de álbum y Crear álbum siguen por encima del 10 % de cuadros lentos, porque su costo está en armar y dibujar las pantallas, que estas optimizaciones no tocan.
 6. Los MB de imágenes descargadas no cambian, porque dependen del tamaño de las imágenes en el servidor. La pantalla de agregar integrante sigue pidiendo bandas y músicos al abrirse, porque necesita esos datos al día.
 
 ## Capturas del Profiler
@@ -266,6 +266,6 @@ Por cada historia, el volcado de memoria al final del recorrido y la traza del s
 
 ## Conclusiones
 
-Después de las optimizaciones todas las historias cumplen los cinco criterios en los tres teléfonos. Se corrigieron las peticiones repetidas y la fuga de memoria, y se redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. Su efecto depende de la gama. En los teléfonos de gama alta la app ya arrancaba rápido y se veía fluida, así que la diferencia casi no se nota. En el de gama media es donde más se nota que la red y la conversión de los datos ya no corren en el hilo principal, porque los cuadros lentos bajan en todas las historias.
+Después de las optimizaciones todas las historias cumplen los cinco criterios en los teléfonos de gama alta, y en el de gama media solo el detalle de álbum y Crear álbum siguen por encima del 10 % de cuadros lentos. Se corrigieron las peticiones repetidas y la fuga de memoria, y se redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. Su efecto depende de la gama. En los teléfonos de gama alta la app ya arrancaba rápido y se veía fluida, así que la diferencia casi no se nota. En el de gama media es donde más se nota que la red y la conversión de los datos ya no corren en el hilo principal, porque los cuadros lentos bajan en todas las historias.
 
 Lo que más se puede mejorar es la fluidez de los formularios de Crear álbum y Agregar track, y en la gama media también la del detalle de álbum y Agregar integrante, donde el costo está en armar y dibujar las pantallas. También queda que la vista previa de la portada en Crear álbum pide la imagen con cada letra que se escribe. Son los puntos de partida para las optimizaciones del siguiente sprint.
