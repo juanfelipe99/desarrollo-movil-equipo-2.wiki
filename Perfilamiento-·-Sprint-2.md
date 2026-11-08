@@ -1,18 +1,18 @@
 Reporte del perfilamiento de las historias de las iteraciones 1 y 2 en tres teléfonos físicos, antes y después de las optimizaciones del sprint. El método completo, las métricas y el recorrido de cada historia están en la sección 2.6 de la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-2), y las optimizaciones en [Micro-optimizaciones · Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-2).
 
-Por ahora está medida la línea base (antes) del POCO F8 Pro. Faltan el después en ese teléfono y las dos mediciones de los otros dos dispositivos.
+El POCO F8 Pro está medido antes y después de las optimizaciones. El S23 Ultra y el Redmi Note 9S tienen medida la línea base (antes) y les falta el después.
 
 ## Dispositivos
 
-| | POCO F8 Pro | Dispositivo 2 | Dispositivo 3 |
+| | POCO F8 Pro | Samsung Galaxy S23 Ultra | Redmi Note 9S |
 |---|---|---|---|
-| Modelo | 2510DPC44G | Por definir | Por definir |
-| Gama | Alta | Por definir | Por definir |
-| Procesador | Snapdragon 8 Elite (SM8750) | Por definir | Por definir |
-| RAM | 12 GB | Por definir | Por definir |
-| Android | 16 (API 36), HyperOS 3.0 | Por definir | Por definir |
-| Pantalla | 1156 x 2510, 120 Hz | Por definir | Por definir |
-| Condiciones | Modo oscuro, conectado por USB, batería al 100 %, entre 38,9 y 39,5 °C | Por definir | Por definir |
+| Modelo | 2510DPC44G | SM-S918B | Redmi Note 9S (curtana) |
+| Gama | Alta | Alta | Media |
+| Procesador | Snapdragon 8 Elite (SM8750) | Snapdragon 8 Gen 2 (SM8550) | Snapdragon 720G (SM7125) |
+| RAM | 12 GB | 12 GB | 4 GB |
+| Android | 16 (API 36), HyperOS 3.0 | 16 (API 36), One UI 8.5 | 11 (API 30), MIUI 12.5 |
+| Pantalla | 1156 x 2510, 120 Hz | 1080 x 2316, 120 Hz | 1080 x 2400, 60 Hz |
+| Condiciones | Modo oscuro, conectado por USB, batería al 100 %, entre 38,9 y 39,5 °C | Modo oscuro, conectado por USB, batería entre 67 y 69 %, entre 32,1 y 35 °C | Modo oscuro, conectado por USB, batería entre 95 y 98 %, entre 30,1 y 30,5 °C |
 
 ## Cómo se midió
 
@@ -23,6 +23,8 @@ Por ahora está medida la línea base (antes) del POCO F8 Pro. Faltan el despué
 - La API tiene 65 álbumes, 57 artistas y 57 coleccionistas. Lo que crean HU07, HU08 y HU12 se borra al terminar cada repetición.
 - Un cuadro es lento si tarda más de lo que dura un refresco de la pantalla, 8,3 ms a 120 Hz y 16,7 ms a 60 Hz.
 - En HU01 se vuelve al inicio del catálogo con toques cortos que no alcanzan a activar el gesto de deslizar para recargar, que pediría el catálogo a la API y no es parte del recorrido.
+- En el S23 Ultra y el Redmi Note 9S los recorridos se ejecutan con un script de ADB con las animaciones del sistema en 1x. Los cuadros lentos salen de gfxinfo, la memoria de dumpsys meminfo y la CPU del hilo principal del tiempo que el sistema le cuenta a ese hilo durante el recorrido (/proc, en pasos de 10 ms). La traza de la primera repetición se graba con Perfetto. En la versión de depuración se agregó solo para esta medición un registro de cada petición en logcat, que no queda en el repositorio.
+- En el Redmi Note 9S la traza se grabó en un recorrido aparte, con la escritura directa al archivo, porque con el búfer en memoria Android 11 solo conservaba los últimos 8 segundos. Android 11 tampoco registra la línea de tiempo de cuadros, así que ahí el cuadro más largo es el doFrame más largo del hilo principal.
 
 ## Arranque
 
@@ -31,8 +33,8 @@ Mediana de 10 arranques con am start de ADB.
 | Dispositivo | En frío, antes / después | En caliente, antes / después |
 |---|---|---|
 | POCO F8 Pro | 111 ms / 112 ms | 26,5 ms / 32,5 ms |
-| Dispositivo 2 | Pendiente | Pendiente |
-| Dispositivo 3 | Pendiente | Pendiente |
+| Samsung Galaxy S23 Ultra | 190 ms / … | 40 ms / … |
+| Redmi Note 9S | 385 ms / … | 97,5 ms / … |
 
 ## Resultados por historia
 
@@ -53,23 +55,63 @@ Cada celda muestra el valor antes / después de las optimizaciones.
 
 La memoria es el PSS total de la app al terminar el recorrido. Todas las historias empiezan cerca de 83 MB, salvo HU03, HU04, HU08 y HU12, que parten de una pantalla ya cargada (entre 92 y 123 MB). La memoria de Java varía hasta unos 20 MB entre repeticiones según cuándo pasa el recolector de basura, por eso diferencias de memoria menores a eso no son significativas, como la de HU01. La CPU depende de la duración del recorrido, por eso HU01 y HU07, los más largos, tienen los valores más altos.
 
-### Dispositivo 2
+### Samsung Galaxy S23 Ultra
 
-Pendiente.
+| Historia | Memoria al final (MB) | CPU del hilo principal (ms) | Cuadros lentos | Cuadro más largo (ms) | Peticiones a la API | Imágenes descargadas | Fugas |
+|---|---|---|---|---|---|---|---|
+| HU01 · Catálogo de álbumes | 189 / … | 2900 / … | 0,6 % / … | 72 / … | 1 · 64 KB / … | 65 · 10,0 MB / … | 0 / … |
+| HU02 · Detalle de álbum | 129 / … | 780 / … | 3,6 % / … | 49 / … | 6 · 80 KB / … | 7 · 0,8 MB / … | 0 / … |
+| HU03 · Listado de artistas | 167 / … | 2280 / … | 1,1 % / … | 78 / … | 6 · 152 KB / … | 56 · 8,9 MB / … | 0 / … |
+| HU07 · Crear álbum | 132 / … | 1890 / … | 6,9 % / … | 53 / … | 2 · 64 KB / … | 7 · 0,5 MB / … | 0 / … |
+| HU04 · Detalle de artista | 162 / … | 810 / … | 1,7 % / … | 35 / … | 10 · 65 KB / … | 3 · 0,25 MB / … | 0 / … |
+| HU05 · Coleccionistas | 112 / … | 1810 / … | 0,8 % / … | 50 / … | 3 · 76 KB / … | 6 · 0,5 MB / … | 0 / … |
+| HU08 · Agregar track | 142 / … | 830 / … | 5,6 % / … | 64 / … | 3 · 27 KB / … | 1 · 0,3 MB / … | 0 / … |
+| HU12 · Agregar integrante | 158 / … | 730 / … | 3,7 % / … | 48 / … | 5 · 56 KB / … | 3 · 0,2 MB / … | 0 / … |
 
-### Dispositivo 3
+El cuadro más largo sale de la traza de la primera repetición. La CPU cuenta solo el recorrido, no la apertura de la app, y en la traza da lo mismo que la medida por /proc (por ejemplo 921 contra 930 ms en HU02). La tarea más larga del hilo principal fue de 62 ms en HU08, todas de dibujo de cuadros (Choreographer#doFrame).
 
-Pendiente.
+Lo que se ve en el S23 Ultra:
+
+- Las peticiones se repiten más que en el POCO. HU02 pide el álbum y los coleccionistas en cada apertura (3 veces cada uno), HU03 vuelve a pedir músicos y bandas en cada cambio de filtro, HU04 pide dos veces la banda, los premios, el músico y la lista de bandas, y HU05 pide la lista de coleccionistas 3 veces.
+- En HU07 la vista previa de la portada intenta cargar la imagen con cada letra que se escribe en la URL: 42 peticiones fallidas antes de terminar de escribirla.
+- HU07 (6,9 %) y HU08 (5,6 %) pasan del 5 % de cuadros lentos. Son las dos historias con formulario y teclado; las listas se mantienen entre 0,6 % y 1,7 %.
+- La memoria es más alta que en el POCO en todas las historias, por ejemplo 189 MB contra 136 MB en el catálogo, con una cantidad parecida de portadas descargadas.
+- No hay fugas. El análisis de los volcados con LeakCanary (shark-cli) no encontró actividades ni fragments retenidos en ninguna historia, tampoco en HU12, donde el POCO mostró una instancia retenida.
+
+### Redmi Note 9S
+
+| Historia | Memoria al final (MB) | CPU del hilo principal (ms) | Cuadros lentos | Cuadro más largo (ms) | Peticiones a la API | Imágenes descargadas | Fugas |
+|---|---|---|---|---|---|---|---|
+| HU01 · Catálogo de álbumes | 144 / … | 3530 / … | 6,4 % / … | 54 / … | 1 · 64 KB / … | 65 · 10,0 MB / … | 0 / … |
+| HU02 · Detalle de álbum | 116 / … | 1600 / … | 15,9 % / … | 55 / … | 6 · 144 KB / … | 7 · 0,8 MB / … | 0 / … |
+| HU03 · Listado de artistas | 112 / … | 2530 / … | 6,8 % / … | 83 / … | 4 · 101 KB / … | 56 · 8,9 MB / … | 0 / … |
+| HU07 · Crear álbum | 127 / … | 3010 / … | 18,4 % / … | 182 / … | 2 · 64 KB / … | 7 · 0,5 MB / … | 0 / … |
+| HU04 · Detalle de artista | 135 / … | 1490 / … | 3,2 % / … | 35 / … | 13 · 91 KB / … | 3 · 0,25 MB / … | 0 / … |
+| HU05 · Coleccionistas | 100 / … | 2110 / … | 8,6 % / … | 72 / … | 2 · 51 KB / … | 6 · 0,5 MB / … | 0 / … |
+| HU08 · Agregar track | 104 / … | 1570 / … | 27,4 % / … | 99 / … | 3 · 27 KB / … | 1 · 0,3 MB / … | 0 / … |
+| HU12 · Agregar integrante | 131 / … | 1490 / … | 14,8 % / … | 110 / … | 5 · 56 KB / … | 5 · 0,35 MB / … | 0 / … |
+
+El cuadro más largo es el doFrame más largo del hilo principal en la traza (ver Cómo se midió). Un cuadro es lento aquí si pasa de 16,7 ms, porque la pantalla va a 60 Hz.
+
+Lo que se ve en el Redmi Note 9S:
+
+- La fluidez es el problema principal en la gama media. Solo HU04 queda por debajo del 5 % de cuadros lentos; los formularios son los peores, HU08 con 27,4 % y HU07 con 18,4 %, y el detalle de álbum (HU02) llega a 15,9 %.
+- El hilo principal pasa de 100 ms en HU07 (182 ms, al abrir el formulario de Crear álbum) y en HU12 (110 ms), y HU08 queda justo en el límite con 99 ms.
+- El hilo principal trabaja casi el doble que en el S23 en las mismas historias, por ejemplo 1600 contra 780 ms en HU02 y 3010 contra 1890 ms en HU07.
+- Las peticiones repetidas son las mismas que en los otros teléfonos: HU04 llega a 13 peticiones (la banda, el músico, los premios y la lista de bandas, varias veces) y HU02 pide el álbum y los coleccionistas en cada apertura.
+- La memoria es menor que en los teléfonos de gama alta (144 MB en el catálogo contra 189 MB en el S23), porque Android le da menos espacio a la app y a la caché de imágenes en un teléfono con 4 GB de RAM.
+- El arranque cumple con margen aunque es el más lento de los tres: 385 ms en frío y 97,5 ms en caliente.
+- No hay fugas. LeakCanary (shark-cli) no encontró actividades ni fragments retenidos en ninguna historia.
 
 ## Cumplimiento de los criterios
 
-| Criterio (sección 2.6.2) | POCO F8 Pro antes | POCO F8 Pro después | Dispositivo 2 | Dispositivo 3 |
+| Criterio (sección 2.6.2) | POCO F8 Pro antes | POCO F8 Pro después | S23 Ultra antes | Redmi Note 9S antes |
 |---|---|---|---|---|
-| Arranque en frío menor a 5 s y en caliente menor a 2 s | Cumple | Cumple | Pendiente | Pendiente |
-| Ningún trabajo del hilo principal pasa de 100 ms | Cumple, máximo 52 ms en HU08 | Cumple, máximo 44 ms en HU08 | Pendiente | Pendiente |
-| Sin fugas en el volcado de memoria | No cumple en HU12 | Cumple | Pendiente | Pendiente |
-| Volver a una pantalla no repite sus peticiones | No cumple en HU02 | Cumple | Pendiente | Pendiente |
-| Menos del 5 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,4 % | Cumple, máximo 1,2 % | Pendiente | Pendiente |
+| Arranque en frío menor a 5 s y en caliente menor a 2 s | Cumple | Cumple | Cumple, 190 ms y 40 ms | Cumple, 385 ms y 97,5 ms |
+| Ningún trabajo del hilo principal pasa de 100 ms | Cumple, máximo 52 ms en HU08 | Cumple, máximo 44 ms en HU08 | Cumple, máximo 62 ms en HU08 | No cumple en HU07 (182 ms) y HU12 (110 ms) |
+| Sin fugas en el volcado de memoria | No cumple en HU12 | Cumple | Cumple, 0 fugas en las ocho historias | Cumple, 0 fugas en las ocho historias |
+| Volver a una pantalla no repite sus peticiones | No cumple en HU02 | Cumple | No cumple en HU02, HU03, HU04 y HU05 | No cumple en HU02, HU03, HU04 y HU05 |
+| Menos del 5 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,4 % | Cumple, máximo 1,2 % | No cumple en HU07 (6,9 %) y HU08 (5,6 %); ninguno congelado | No cumple en siete historias, máximo 27,4 % en HU08; solo HU04 cumple (3,2 %); ninguno congelado |
 
 ## Hallazgos de la línea base
 
@@ -126,14 +168,14 @@ Por cada historia, el volcado de memoria al final del recorrido y la traza del s
 </details>
 
 <details>
-<summary>Dispositivo 2</summary>
+<summary>Samsung Galaxy S23 Ultra, antes de las optimizaciones</summary>
 
 Pendiente.
 
 </details>
 
 <details>
-<summary>Dispositivo 3</summary>
+<summary>Redmi Note 9S, antes de las optimizaciones</summary>
 
 Pendiente.
 

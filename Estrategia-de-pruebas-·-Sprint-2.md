@@ -252,8 +252,8 @@ Se usan tres teléfonos físicos del equipo, de gamas y versiones de Android dif
 | Dispositivo | Gama | Android | Herramienta |
 |---|---|---|---|
 | POCO F8 Pro | Alta | 16 (API 36) | Profiler de Android Studio por USB |
-| Por definir | Por definir | Por definir | Profiler de Android Studio por USB |
-| Por definir | Por definir | Por definir | Profiler de Android Studio por USB |
+| Samsung Galaxy S23 Ultra | Alta | 16 (API 36) | ADB y Perfetto por USB, trazas abiertas en el Profiler de Android Studio |
+| Redmi Note 9S | Media | 11 (API 30) | ADB y Perfetto por USB, trazas abiertas en el Profiler de Android Studio |
 
 Los emuladores se usan solo como apoyo para repetir una medición rápida. Las conclusiones se sacan de los dispositivos físicos.
 
