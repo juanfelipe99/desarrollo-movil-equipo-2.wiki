@@ -36,7 +36,7 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Perfilamiento Sprint 2|Perfilamiento-·-Sprint-2]]
 - [[Micro-optimizaciones Sprint 2|Micro-optimizaciones-·-Sprint-2]]
 - [[Resultados de pruebas Sprint 2|Resultados-de-pruebas-·-Sprint-2]]
-- [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [APK listo para instalar Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v2.0.0)
 - [[Reuniones de equipo semana 5 y 6|Reuniones#sprint-2]]
 - [[Retrospectiva Sprint 2|Retrospectivas#sprint-2]]
 
