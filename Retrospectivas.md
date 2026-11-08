@@ -22,7 +22,7 @@
 
 [Link a Miro](https://miro.com/app/board/uXjVEb5OWKQ=/?share_link_id=707319471629)
 
-[[Reunión del 02/11/2026 (semana 5)|Reuniones#Sprint-2]]
+[[Reunión del 02/11/2026 (semana 5)|Reuniones#sprint-2]]
 
 ### Estrella de mar
 
