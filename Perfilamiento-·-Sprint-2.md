@@ -16,7 +16,7 @@ Los tres teléfonos están medidos antes y después de las optimizaciones.
 
 ## Cómo se midió
 
-- Los tres teléfonos miden las mismas dos versiones de la app. La versión antes es el commit [43616f2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/commit/43616f2) y la versión después es la última de la rama feature/optimizaciones (PR #101).
+- Los tres teléfonos miden las mismas dos versiones de la app. La versión antes es el commit [43616f2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/commit/43616f2) y la versión después es la del [PR #101](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/101), que se entrega en la [versión 2.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v2.0.0).
 - Cada recorrido de la sección 2.6.3 se ejecuta automáticamente por ADB, siempre con los mismos toques y desplazamientos, con las animaciones del sistema en 1x, y cada repetición empieza con la app recién instalada, sin datos ni caché guardados.
 - Cada historia se repite tres veces y se reporta la mediana. La primera repetición graba una traza del sistema con Perfetto, que se abre en el Profiler de Android Studio y de la que sale el cuadro más largo.
 - Los cuadros, la memoria y la CPU se miden con la versión release perfilable. Las peticiones de red y el volcado de memoria se toman con la versión de depuración, en un recorrido aparte, con un registro de cada petición que se agregó solo para medir y no queda en el repositorio.
