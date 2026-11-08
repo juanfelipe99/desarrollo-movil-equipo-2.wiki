@@ -149,7 +149,7 @@ Ningún teléfono tuvo cuadros congelados, de más de 700 ms.
 2. Hay peticiones repetidas. Cada vez que se abre un álbum se vuelve a pedir el álbum y la lista completa de coleccionistas, en los tres teléfonos.
 3. El detalle de artista (HU04) y el de banda en HU12 descargan todas las bandas y todos los premios para mostrar un solo artista.
 4. HU12 deja una instancia retenida en el volcado de memoria después de agregar el integrante.
-5. La fluidez no cumple en la gama media. En el Redmi Note 9S cuatro historias pasan del 10 % de cuadros lentos, con Agregar track y Crear álbum como las peores, y hay trabajos del hilo principal de más de 100 ms. En la gama alta todas las historias cumplen.
+5. La fluidez cumple con margen en los dos teléfonos de gama alta y no en el Redmi Note 9S, el teléfono más limitado de los tres (gama media, 4 GB de RAM y Android 11). Ahí cuatro historias pasan del 10 % de cuadros lentos, con Agregar track y Crear álbum como las peores, y hay trabajos del hilo principal de más de 100 ms.
 6. La vista previa de la portada en Crear álbum intenta cargar la imagen con cada letra que se escribe en la URL.
 7. El arranque cumple con margen en los tres teléfonos, muy por debajo de los 5 s del criterio.
 
@@ -159,9 +159,9 @@ Los hallazgos 1 a 4 guían las optimizaciones del sprint, que se describen en [M
 
 1. Volver a una pantalla ya consultada no repite sus peticiones en ningún teléfono, y el detalle de artista pide menos datos al abrirse.
 2. La fuga de HU12 desapareció y ningún volcado muestra instancias retenidas.
-3. El hilo principal trabaja menos, sobre todo en la gama media, donde la red y la conversión de los datos ocupaban buena parte de su tiempo. Ahí los cuadros lentos bajan en todas las historias.
+3. El hilo principal trabaja menos, sobre todo en el Redmi Note 9S, donde la red y la conversión de los datos ocupaban buena parte de su tiempo. Ahí los cuadros lentos bajan en todas las historias.
 4. En la gama alta la memoria, el arranque y la fluidez quedaron igual, dentro de la variación entre repeticiones, porque ya cumplían sus criterios. Se probó achicar la caché de portadas en memoria y se revirtió, porque no bajó la memoria.
-5. En la gama alta todas las historias cumplen los cinco criterios. En la gama media el detalle de álbum y Crear álbum siguen por encima del 10 % de cuadros lentos, porque su costo está en armar y dibujar las pantallas, que estas optimizaciones no tocan.
+5. En el POCO F8 Pro y el S23 Ultra todas las historias cumplen los cinco criterios, con un máximo de 8 % de cuadros lentos. En el Redmi Note 9S, el más limitado de los tres, el detalle de álbum (13,7 %) y Crear álbum (12,2 %) quedan por encima del 10 %, porque su costo está en armar y dibujar las pantallas, que estas optimizaciones no tocan. Las otras seis historias también cumplen ahí.
 6. Los MB de imágenes descargadas no cambian, porque dependen del tamaño de las imágenes en el servidor. La pantalla de agregar integrante sigue pidiendo bandas y músicos al abrirse, porque necesita esos datos al día.
 
 ## Capturas del Profiler
@@ -266,6 +266,6 @@ Por cada historia, el volcado de memoria al final del recorrido y la traza del s
 
 ## Conclusiones
 
-Después de las optimizaciones todas las historias cumplen los cinco criterios en los teléfonos de gama alta, y en el de gama media solo el detalle de álbum y Crear álbum siguen por encima del 10 % de cuadros lentos. Se corrigieron las peticiones repetidas y la fuga de memoria, y se redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. Su efecto depende de la gama. En los teléfonos de gama alta la app ya arrancaba rápido y se veía fluida, así que la diferencia casi no se nota. En el de gama media es donde más se nota que la red y la conversión de los datos ya no corren en el hilo principal, porque los cuadros lentos bajan en todas las historias.
+Después de las optimizaciones las ocho historias cumplen los cinco criterios en el POCO F8 Pro y en el S23 Ultra. En el Redmi Note 9S, el teléfono más limitado de los tres, cumplen seis de las ocho, y solo el detalle de álbum y Crear álbum quedan por encima del 10 % de cuadros lentos. Se corrigieron las peticiones repetidas y la fuga de memoria, y se redujeron las peticiones y el trabajo del hilo principal en las pantallas de detalle. Su efecto depende de la gama. En los teléfonos de gama alta la app ya arrancaba rápido y se veía fluida, así que la diferencia casi no se nota. En el de gama media es donde más se nota que la red y la conversión de los datos ya no corren en el hilo principal, porque los cuadros lentos bajan en todas las historias.
 
-Lo que más se puede mejorar es la fluidez de los formularios de Crear álbum y Agregar track, y en la gama media también la del detalle de álbum y Agregar integrante, donde el costo está en armar y dibujar las pantallas. También queda que la vista previa de la portada en Crear álbum pide la imagen con cada letra que se escribe. Son los puntos de partida para las optimizaciones del siguiente sprint.
+Lo que más se puede mejorar es la fluidez de los formularios de Crear álbum y Agregar track, que son las pantallas con más cuadros lentos en los tres teléfonos, y en el Redmi Note 9S también la del detalle de álbum y Agregar integrante, donde el costo está en armar y dibujar las pantallas. También queda que la vista previa de la portada en Crear álbum pide la imagen con cada letra que se escribe. Son los puntos de partida para las optimizaciones del siguiente sprint.
