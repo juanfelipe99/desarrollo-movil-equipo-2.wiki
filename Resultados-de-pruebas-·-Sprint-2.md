@@ -15,8 +15,6 @@ Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil
 
 ## Ejecución por versión de Android
 
-Los emuladores se ejecutaron de dos en dos. Como cada prueba usa sus propios datos, dos ejecuciones al mismo tiempo no se cruzan. Cada registro lista las pruebas con ✅ o ❌ y el total.
-
 | Entorno | Android | Pantalla | Resultado | Evidencia |
 |---|---|---|---|---|
 | Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 112 de 112 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint2-E2E-api21.txt) |
