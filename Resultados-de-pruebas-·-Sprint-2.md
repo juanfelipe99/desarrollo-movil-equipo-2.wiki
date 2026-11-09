@@ -40,7 +40,7 @@ Las 206 pruebas unitarias pasan. Cubren la capa de datos (conversión de la API,
 
 ## Pruebas manuales e integración con la API
 
-En cada versión se instaló el APK y se recorrieron las pantallas nuevas del sprint, primero como visitante y luego como coleccionista. Se revisaron el listado de coleccionistas, el detalle de una banda con sus integrantes, álbumes y premios, el detalle de un músico, las validaciones de Agregar track y el track agregado con su distintivo, el listado de Agregar integrante, la confirmación al cambiar a un músico de banda, y las mismas pantallas en tema oscuro. La tableta se probó en horizontal. Las pantallas se compararon con el prototipo. El track creado para la prueba se borró de la API al terminar y el cambio de banda se canceló, así que los datos quedaron como estaban. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 112 pruebas E2E, y los cuadros de sus videos muestran las pantallas nuevas en dispositivos reales.
+En cada versión se instaló el APK y se recorrieron las pantallas nuevas del sprint, primero como visitante y luego como coleccionista. Se revisaron el listado de coleccionistas, el detalle de una banda con sus integrantes, álbumes y premios, el detalle de un músico, las validaciones de Agregar track y el track agregado con su distintivo, el listado de Agregar integrante, la confirmación al cambiar a un músico de banda, y las mismas pantallas en tema oscuro. La tableta se probó en horizontal. Las pantallas se compararon con el prototipo. En un Galaxy A10 y un Galaxy S24 físicos de Firebase Test Lab corrieron las 112 pruebas E2E, y los cuadros de sus videos muestran las pantallas nuevas en dispositivos reales.
 
 <details>
 <summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
