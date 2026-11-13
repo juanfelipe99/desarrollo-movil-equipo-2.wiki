@@ -41,7 +41,15 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Retrospectiva Sprint 2|Retrospectivas#sprint-2]]
 
 ## Sprint 3
-- [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2)
+- [[Retrospectiva Sprint 2|Retrospectivas#sprint-2]]
+- [[Gráfica de velocidad y reflexión Sprint 2|Gráfica-de-velocidad-y-reflexión-·-Sprint-2]]
+- [[Diseño arquitectónico Sprint 3|Diseño-arquitectónico-·-Sprint-3]]
+- [[Estrategia de pruebas Sprint 3|Estrategia-de-pruebas-·-Sprint-3]]
+- [[Perfilamiento Sprint 3|Perfilamiento-·-Sprint-3]]
+- [[Micro-optimizaciones Sprint 3|Micro-optimizaciones-·-Sprint-3]]
+- [[Buenas prácticas de memoria, ANR y accesibilidad Sprint 3|Buenas-prácticas-·-Sprint-3]]
+- [[Análisis de accesibilidad Sprint 3|Análisis-de-accesibilidad-·-Sprint-3]]
+- [[Resultados de pruebas Sprint 3|Resultados-de-pruebas-·-Sprint-3]]
+- [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v3.0.0)
 - [[Reuniones de equipo semana 7 y 8|Reuniones#sprint-3]]
 - [[Retrospectiva Sprint 3|Retrospectivas#sprint-3]]
-
