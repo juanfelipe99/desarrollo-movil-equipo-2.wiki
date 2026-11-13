@@ -52,4 +52,3 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Resultados de pruebas Sprint 3|Resultados-de-pruebas-·-Sprint-3]]
 - [APK listo para instalar Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v3.0.0)
 - [[Reuniones de equipo semana 7 y 8|Reuniones#sprint-3]]
-- [[Retrospectiva Sprint 3|Retrospectivas#sprint-3]]
