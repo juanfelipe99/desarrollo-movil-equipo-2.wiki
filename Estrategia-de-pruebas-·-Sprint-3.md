@@ -307,9 +307,18 @@ Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elem
 | Google Pixel 11 | Teléfono con la versión más reciente | 17 (API 37) |
 | Lenovo Tab M11 | Tableta | 15 (API 35) |
 
-En cada dispositivo se hacen dos ejecuciones de 5 minutos, una por rol. Un guion de Robo grabado con Android Studio elige el rol al empezar, y desde ahí Robo explora solo. Así llega a las pantallas del coleccionista, como Crear álbum, Agregar premio o Agregar álbum, que con el rol de visitante no aparecen.
+En cada dispositivo se hacen dos ejecuciones de 5 minutos, una por rol, sin credenciales ni vínculos directos, porque la app no los tiene. El rol se elige con directivas de Robo, que le dicen qué hacer con un elemento de la pantalla. Así llega a las pantallas del coleccionista, como Crear álbum, Agregar premio o Agregar álbum, que con el rol de visitante no aparecen.
 
-El plan gratuito de Test Lab permite cinco pruebas al día en dispositivos físicos, así que las ejecuciones se reparten en dos días, el primero con el rol de coleccionista en los cinco dispositivos y el segundo con el de visitante. La regresión de Espresso en los dispositivos Samsung se hace en otro día.
+| Ejecución | Directiva | Elemento |
+|---|---|---|
+| Rol coleccionista | Hacer clic | collectorButton, el botón para entrar como coleccionista |
+| Rol coleccionista | Omitir | roleChip, el menú para cambiar de rol |
+| Rol visitante | Hacer clic | visitorButton, el botón para entrar como visitante |
+| Rol visitante | Omitir | roleChip, el menú para cambiar de rol |
+
+Cada ejecución empieza con la app recién instalada, así que la selección de rol siempre es la primera pantalla. Omitir el menú de rol evita que Robo cambie de rol en medio de la ejecución y mezcle las dos exploraciones. Ese menú lo cubre Monkey. Los campos de los formularios los llena Robo con sus propios valores.
+
+El plan gratuito de Test Lab permite cinco pruebas al día en dispositivos físicos, así que las ejecuciones se reparten en dos días, el primero con el rol de coleccionista en los cinco dispositivos y el segundo con el de visitante. La regresión de Espresso en los dispositivos Samsung se hace en otro día. Como Robo llena formularios y toca Guardar, después de cada día se compara la API con su estado anterior y se borra lo que haya creado.
 
 De cada ejecución se guardan el grafo de pantallas, el video, el registro del sistema y las pestañas de rendimiento y de accesibilidad que entrega Test Lab. Lo que encuentre la pestaña de accesibilidad se suma a la revisión de la sección 2.7.
 
