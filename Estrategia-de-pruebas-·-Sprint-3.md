@@ -303,7 +303,7 @@ Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elem
 |---|---|---|
 | Samsung Galaxy A10 | Teléfono de gama baja | 10 (API 29) |
 | Samsung Galaxy S24 | Teléfono de gama alta | 14 (API 34) |
-| Google Pixel 3 | Teléfono con Android sin capa del fabricante | 9 (API 28) |
+| Motorola moto e20 | Teléfono de gama baja de otro fabricante | 11 (API 30) |
 | Google Pixel 11 | Teléfono con la versión más reciente | 17 (API 37) |
 | Lenovo Tab M11 | Tableta | 15 (API 35) |
 
