@@ -147,7 +147,7 @@ Se realiza entre los días 6 y 12, con un esfuerzo estimado de 12 horas/hombre.
 
 #### 2.2.6. Pruebas de reconocimiento
 
-Se ejecuta primero Monkey en emuladores y en un teléfono físico, y después Robo en los dispositivos de Firebase Test Lab, cuando las historias nuevas ya están integradas en develop. El método se describe en la sección 2.6.
+Se ejecuta primero Monkey en los siete emuladores de las pruebas E2E, y después Robo en los dispositivos de Firebase Test Lab, cuando las historias nuevas ya están integradas en develop. El método se describe en la sección 2.6.
 
 Se realiza entre los días 8 y 12, con un esfuerzo estimado de 10 horas/hombre.
 
@@ -203,7 +203,7 @@ En este sprint el cuarto rol combina la revisión de accesibilidad, las pruebas 
 | Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 112 horas | $224,00 |
 | Firebase Test Lab, dispositivos físicos (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos Samsung para la regresión y 5 dispositivos para Robo | $0,00 |
-| Teléfonos físicos del equipo (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos para el perfilamiento, la accesibilidad y Monkey | $0,00 |
+| Teléfonos físicos del equipo (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos para el perfilamiento y la accesibilidad | $0,00 |
 | Accessibility Scanner y TalkBack | Licencia | $0,00 | Aplicaciones gratuitas de Google | $0,00 |
 | Total |  |  |  | $274,00 |
 
@@ -236,14 +236,14 @@ Los valores en COP usan la misma tasa de los sprints anteriores, de 4.000 COP po
 | Descubrimiento y planificación | Sistema | Funcional | Exploración manual guiada de las pantallas nuevas, detalle de coleccionista, Agregar premio, Crear premio y Agregar álbum. | OBJ01 |
 | Diseño de pruebas | Sistema | Funcional | Partición de equivalencia y valores límite para coleccionistas sin favoritos, álbumes ni comentarios, artistas sin premios ni álbumes, premios ya recibidos, campos vacíos o muy largos, fechas límite, bandas con álbumes de otros intérpretes, errores de la API y ausencia de conexión. | OBJ01, OBJ04 |
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales y automatizadas con Espresso de las historias nuevas (sección 2.5), con aserciones sobre la interfaz y sobre lo que queda guardado en la API, por ejemplo que el premio o el álbum agregado aparezca al volver a consultar el artista. | OBJ01, OBJ02, OBJ04, OBJ08 |
-| Ejecución de pruebas | Sistema | Reconocimiento aleatorio | Monkey por ADB con semilla fija sobre la app instalada, en emuladores y en un teléfono físico (sección 2.6). | OBJ05, OBJ08 |
+| Ejecución de pruebas | Sistema | Reconocimiento aleatorio | Monkey por ADB con semilla fija sobre la app instalada, en los siete emuladores de las pruebas E2E (sección 2.6). | OBJ05, OBJ08 |
 | Ejecución de pruebas | Sistema | Reconocimiento sistemático | Robo de Firebase Test Lab en cinco dispositivos físicos, una vez por rol (sección 2.6). | OBJ05, OBJ08 |
 | Ejecución de pruebas | Sistema | Accesibilidad | Accessibility Scanner en cada pantalla, recorridos con TalkBack, texto al 200 % y modo oscuro (sección 2.7). | OBJ06, OBJ08 |
 | Ejecución de pruebas | Código | Estático | Lint de Android con las reglas de accesibilidad, como imágenes sin descripción, campos sin etiqueta y vistas táctiles sin acción accesible, además de las de desempeño. | OBJ06, OBJ07 |
 | Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y fluidez) en tres dispositivos físicos conectados por USB (sección 2.8). | OBJ07, OBJ08 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa de las 12 historias en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones, antes de integrar o liberar la versión. | OBJ03 |
 
-Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa además otros tres dispositivos físicos de Test Lab. Para el perfilamiento, la accesibilidad y Monkey se suman tres teléfonos físicos del equipo conectados por USB. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
+Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa además otros tres dispositivos físicos de Test Lab. Para el perfilamiento y la accesibilidad se suman tres teléfonos físicos del equipo conectados por USB. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
 
 ### 2.5. Pruebas E2E
 
@@ -277,18 +277,21 @@ Además de las pruebas automatizadas, cada escenario nuevo se recorre a mano en 
 
 ### 2.6. Pruebas de reconocimiento
 
-Las pruebas de reconocimiento buscan cierres inesperados, ANR y pantallas que se rompen en caminos que nadie planeó. Se hacen de dos formas, aleatorias con Monkey y de exploración sistemática con Robo. Monkey se ejecuta primero, en los dispositivos del equipo, y los fallos que encuentre se corrigen antes de usar las ejecuciones de Robo, que son limitadas.
+Las pruebas de reconocimiento buscan cierres inesperados, ANR y pantallas que se rompen en caminos que nadie planeó. Se hacen de dos formas, aleatorias con Monkey y de exploración sistemática con Robo. Monkey se ejecuta primero, en los emuladores, y los fallos que encuentre se corrigen antes de usar las ejecuciones de Robo, que son limitadas.
 
 #### 2.6.1. Aleatorias con Monkey
 
-Monkey se ejecuta por ADB sobre la app instalada en modo release, limitado al paquete de la app, con los porcentajes de eventos por defecto, 5.000 eventos y 150 ms entre eventos para que la app alcance a responder. Cada ejecución usa una semilla fija, así un fallo se puede repetir con la misma secuencia de eventos.
+Monkey se ejecuta por ADB sobre la app instalada en modo release, limitado al paquete de la app, con los porcentajes de eventos por defecto, 5.000 eventos y 150 ms entre eventos para que la app alcance a responder. Cada ejecución usa una semilla fija, así un fallo se puede repetir con la misma secuencia de eventos. Se usan los mismos siete emuladores de las pruebas E2E, desde Android 5.0 hasta Android 17, con pantallas de distintos tamaños y uno con la fuente al 130 %.
 
-| Dispositivo | Android | Semillas | Eventos por semilla |
-|---|---|---|---:|
-| Emulador Vinilos_API_21 | 5.0 (API 21) | 2026 y 3001 | 5.000 |
-| Emulador Vinilos_API_28 | 9 (API 28) | 2026 y 3001 | 5.000 |
-| Emulador Medium_Phone_API_37.0 | 17 (API 37) | 2026 y 3001 | 5.000 |
-| POCO F8 Pro | 16 (API 36) | 2026 y 3001 | 5.000 |
+| Emulador | Android | Pantalla | Semillas | Eventos por semilla |
+|---|---|---|---|---:|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 2026 y 3001 | 5.000 |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 2026 y 3001 | 5.000 |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 2026 y 3001 | 5.000 |
+| Emulador | 9 (API 28) | 1080 × 2340 | 2026 y 3001 | 5.000 |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 2026 y 3001 | 5.000 |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 2026 y 3001 | 5.000 |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 2026 y 3001 | 5.000 |
 
 Monkey empieza en la selección de rol, así que puede terminar en cualquiera de los dos. Monkey se detiene si la app se cierra o deja de responder, y en ese caso se guarda la semilla, el número del evento y el registro del sistema para reproducirlo. Al terminar se revisa el registro buscando FATAL EXCEPTION y ANR, y se compara la API antes y después, porque Monkey puede crear álbumes, tracks o premios al tocar los botones de guardar. Lo que haya creado se borra.
 
