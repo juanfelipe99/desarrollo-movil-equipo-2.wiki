@@ -297,15 +297,15 @@ Monkey empieza en la selección de rol, así que puede terminar en cualquiera de
 
 #### 2.6.2. Exploración sistemática con Robo
 
-Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elemento que encuentra, llena los campos y arma un grafo con las pantallas y las acciones que exploró. Se ejecuta en cinco dispositivos físicos de Test Lab, entre ellos los dos Samsung de los sprints anteriores.
+Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elemento que encuentra, llena los campos y arma un grafo con las pantallas y las acciones que exploró. Se ejecuta en cinco dispositivos físicos de Test Lab, los dos Samsung de los sprints anteriores y tres más elegidos para cubrir otras versiones de Android, otros fabricantes y una pantalla grande.
 
-| Dispositivo | Android |
-|---|---|
-| Samsung Galaxy A10 | 10 (API 29) |
-| Samsung Galaxy S24 | 14 (API 34) |
-| Por definir | Por definir |
-| Por definir | Por definir |
-| Por definir | Por definir |
+| Dispositivo | Tipo | Android |
+|---|---|---|
+| Samsung Galaxy A10 | Teléfono de gama baja | 10 (API 29) |
+| Samsung Galaxy S24 | Teléfono de gama alta | 14 (API 34) |
+| Google Pixel 3 | Teléfono con Android sin capa del fabricante | 9 (API 28) |
+| Google Pixel 11 | Teléfono con la versión más reciente | 17 (API 37) |
+| Lenovo Tab M11 | Tableta | 15 (API 35) |
 
 En cada dispositivo se hacen dos ejecuciones de 5 minutos, una por rol. Un guion de Robo grabado con Android Studio elige el rol al empezar, y desde ahí Robo explora solo. Así llega a las pantallas del coleccionista, como Crear álbum, Agregar premio o Agregar álbum, que con el rol de visitante no aparecen.
 
