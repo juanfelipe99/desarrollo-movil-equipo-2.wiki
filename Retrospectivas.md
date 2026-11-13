@@ -47,13 +47,3 @@
 ### Compromisos
 
 ### Acciones de mejora
-
-## Sprint 3
-
-[Link a Miro](https://miro.com/app/board/uXjVEb5NndQ=/?share_link_id=543101063753)
-
-### Estrella de mar
-
-### Compromisos
-
-### Acciones de mejora
