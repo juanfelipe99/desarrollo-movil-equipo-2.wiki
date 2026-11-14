@@ -129,7 +129,7 @@ Se realiza entre los días 2 y 4, con un esfuerzo estimado de 18 horas/hombre.
 
 #### 2.2.3. Preparación de datos y entornos
 
-Se preparan los datos de los escenarios nuevos, como coleccionistas con y sin favoritos, álbumes o comentarios, artistas sin premios ni álbumes, premios ya recibidos por un artista y álbumes con y sin intérpretes. Se instalan Accessibility Scanner y TalkBack en los teléfonos físicos, se prepara el proyecto de Firebase Test Lab para Robo y se configuran los dispositivos para el perfilamiento.
+Se preparan los datos de los escenarios nuevos, como coleccionistas con y sin favoritos, álbumes o comentarios, artistas sin premios ni álbumes, premios ya recibidos por un artista y álbumes con y sin intérpretes. Se instalan Accessibility Scanner y TalkBack en el emulador Medium Phone y en el POCO F8 Pro, se prepara el proyecto de Firebase Test Lab para Robo y se configuran los dispositivos para el perfilamiento.
 
 Se realiza entre los días 3 y 5, con un esfuerzo estimado de 8 horas/hombre.
 
@@ -203,7 +203,7 @@ En este sprint el cuarto rol combina la revisión de accesibilidad, las pruebas 
 | Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 112 horas | $224,00 |
 | Firebase Test Lab, dispositivos físicos (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos Samsung para la regresión y 5 dispositivos para Robo | $0,00 |
-| Teléfonos físicos del equipo (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos para el perfilamiento y la accesibilidad | $0,00 |
+| Teléfonos físicos del equipo (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos para el perfilamiento, y el POCO F8 Pro también para la accesibilidad | $0,00 |
 | Accessibility Scanner y TalkBack | Licencia | $0,00 | Aplicaciones gratuitas de Google | $0,00 |
 | Total |  |  |  | $274,00 |
 
@@ -243,7 +243,7 @@ Los valores en COP usan la misma tasa de los sprints anteriores, de 4.000 COP po
 | Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y fluidez) en tres dispositivos físicos conectados por USB (sección 2.8). | OBJ07, OBJ08 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa de las 12 historias en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones, antes de integrar o liberar la versión. | OBJ03 |
 
-Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa además otros tres dispositivos físicos de Test Lab. Para el perfilamiento y la accesibilidad se suman tres teléfonos físicos del equipo conectados por USB. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
+Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa además otros tres dispositivos físicos de Test Lab. Para el perfilamiento se suman tres teléfonos físicos del equipo conectados por USB, y uno de ellos, el POCO F8 Pro, también se usa en la revisión de accesibilidad. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
 
 ### 2.5. Pruebas E2E
 
@@ -330,8 +330,8 @@ La revisión busca que cualquier persona pueda usar la app, también quien no ve
 
 | Herramienta | Qué se revisa | Dónde |
 |---|---|---|
-| Accessibility Scanner | Cada pantalla de las 12 historias en sus estados de datos, vacío y error, en los dos roles y en modo claro y oscuro. Los formularios se revisan grabando el flujo completo | POCO F8 Pro y Redmi Note 9S |
-| TalkBack | El flujo principal de cada historia, de principio a fin, solo con gestos de TalkBack | POCO F8 Pro |
+| Accessibility Scanner | Cada pantalla de las 12 historias en sus estados de datos, vacío y error, en los dos roles y en modo claro y oscuro. Los formularios se revisan grabando el flujo completo | Emulador Medium_Phone_API_37.0 y POCO F8 Pro |
+| TalkBack | El flujo principal de cada historia, de principio a fin, solo con gestos de TalkBack | Emulador Medium_Phone_API_37.0 y POCO F8 Pro |
 | Lint de Android | Las reglas de accesibilidad sobre los layouts y el código | Android Studio y GitHub Actions |
 | Ajustes del sistema | Fuente al 200 %, tamaño de pantalla al máximo y modo oscuro | Emulador Medium_Phone_API_37.0 y emulador de 360 dp |
 | Robo de Firebase Test Lab | Pestaña de accesibilidad de cada ejecución (sección 2.6.2) | Los cinco dispositivos de Robo |
