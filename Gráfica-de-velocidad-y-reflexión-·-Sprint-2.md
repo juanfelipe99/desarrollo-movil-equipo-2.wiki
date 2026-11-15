@@ -10,8 +10,6 @@ El Sprint 2 fue del 2 al 15 de noviembre de 2026. Se planearon cuatro historias,
 
 Las gráficas se construyeron igual que las del Sprint 1, con la fecha en que se cerró cada issue en GitHub, en hora de Colombia. El valor de cada día es lo que quedaba pendiente al terminar ese día. La línea ideal baja de forma pareja desde el inicio hasta el último día del sprint.
 
-Las tareas T5 y T7 de HU12 ([#62](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/62) y [#64](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/64)) quedaron por error con el milestone del Sprint 1, pero se hicieron en este sprint y se cuentan aquí.
-
 ## Gráfica de velocidad por puntos
 
 ![Burndown del Sprint 2 por puntos](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint2-burndown-puntos.png)
@@ -43,6 +41,4 @@ El compromiso del Sprint 1 de mantener un alcance parecido se cumplió, porque s
 Para el Sprint 3 el equipo se compromete a
 
 - Reducir un poco el alcance. El Sprint 3 suma 11 puntos (HU06 3, HU13 2, HU14 3 y HU15 3), porque además de las historias incluye la revisión de accesibilidad, las pruebas de reconocimiento con Monkey y Robo y el perfilamiento de las 12 historias.
-- Cerrar cada tarea cuando se termina y no al integrar la historia completa, para que la gráfica muestre el avance real.
 - Integrar las historias durante la primera semana, para dejar la segunda a las correcciones de accesibilidad, la regresión y el perfilamiento.
-- Revisar el milestone de cada issue al crearlo, para que no se repita lo de #62 y #64.
