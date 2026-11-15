@@ -38,9 +38,7 @@ Lo planeado se cumplió completo y otra vez antes de tiempo. Las cuatro historia
 
 Los puntos no muestran todo el trabajo del sprint. Como se anticipó al cerrar el Sprint 1, esta iteración tenía trabajo que no está en las historias, y ocupó la segunda semana. El 7 y el 8 de noviembre se integraron la revisión general del código ([#100](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/100)) y las optimizaciones de desempeño ([#101](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/101)), y el 8 se publicó la [versión 2.0.0](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/releases/tag/v2.0.0). Entre el 8 y el 9 se perfilaron las 8 historias en tres teléfonos físicos, antes y después de las optimizaciones, y se documentaron el [perfilamiento](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-2), las [micro-optimizaciones](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-2) y los [resultados de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-2). Bajar el alcance de 16 a 14 puntos dejó ese espacio, así que la decisión fue acertada.
 
-De los dos compromisos del Sprint 1, el primero se cumplió, porque el alcance fue parecido y se terminó completo. El segundo se cumplió solo en parte. HU08 se adelantó desde el final del Sprint 1 y se cerró el segundo día, pero las otras tres historias se integraron casi juntas el 6 y el 7 de noviembre. Por eso la gráfica vuelve a tener una meseta y después una caída fuerte, y no sigue la línea ideal.
-
-Igual que en el Sprint 1, los issues se cerraron al integrar cada pull request y no a medida que se terminaba cada tarea. La gráfica muestra el momento de la integración más que el avance diario, y eso hace que las tareas de una misma historia caigan el mismo día.
+El compromiso del Sprint 1 de mantener un alcance parecido se cumplió, porque se terminó completo.
 
 Para el Sprint 3 el equipo se compromete a
 
