@@ -41,4 +41,4 @@ El compromiso del Sprint 1 de mantener un alcance parecido se cumplió, porque s
 Para el Sprint 3 el equipo se compromete a
 
 - Reducir un poco el alcance. El Sprint 3 suma 11 puntos (HU06 3, HU13 2, HU14 3 y HU15 3), porque además de las historias incluye la revisión de accesibilidad, las pruebas de reconocimiento con Monkey y Robo y el perfilamiento de las 12 historias.
-- Integrar las historias durante la primera semana, para dejar la segunda a las correcciones de accesibilidad, la regresión y el perfilamiento.
+- Integrar cada historia en cuanto esté lista y empezar las correcciones de accesibilidad, la regresión y el perfilamiento lo antes posible, sin dejarlas para el final del sprint.
