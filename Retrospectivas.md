@@ -44,7 +44,7 @@
 
 ### Estrella de mar
 
-<img width="1252" height="926" alt="image" src="https://github.com/user-attachments/assets/fcf45122-c3fb-4351-80ae-8cc4635593ec" />
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/fcf45122-c3fb-4351-80ae-8cc4635593ec" />
 
 
 ### Compromisos
