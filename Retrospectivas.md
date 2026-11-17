@@ -44,6 +44,17 @@
 
 ### Estrella de mar
 
+<img width="1252" height="926" alt="image" src="https://github.com/user-attachments/assets/fcf45122-c3fb-4351-80ae-8cc4635593ec" />
+
+
 ### Compromisos
 
+<img width="613" height="862" alt="image" src="https://github.com/user-attachments/assets/be9475b2-a9e4-424e-ba23-e030993f6224" />
+
+
 ### Acciones de mejora
+
+<img width="646" height="568" alt="image" src="https://github.com/user-attachments/assets/4ba1404b-810e-4e21-8fa0-98efb549e2fd" />
+
+
+
