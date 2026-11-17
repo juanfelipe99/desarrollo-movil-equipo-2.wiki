@@ -23,5 +23,5 @@
 
 | Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
-| 7 | | Slack | |
+| 7 | 16/11/2026 | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAoc5Wr3f-ES7rnit4SRu4MAVFcijozluq_4DjH2QqDxzA?e=48NBvX) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0CJCM6SDKK) |
 | 8 | | Slack | |
