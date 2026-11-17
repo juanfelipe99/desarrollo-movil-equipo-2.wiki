@@ -42,6 +42,8 @@
 
 [Link a Miro](https://miro.com/app/board/uXjVEb5Awek=/?share_link_id=913670206221)
 
+[[Reunión del 16/11/2026 (semana 7)|Reuniones#sprint-3]]
+
 ### Estrella de mar
 
 <img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/fcf45122-c3fb-4351-80ae-8cc4635593ec" />
