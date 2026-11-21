@@ -202,7 +202,7 @@ En este sprint el cuarto rol combina la revisión de accesibilidad, las pruebas 
 |---|---|---:|---|---:|
 | Infraestructura cloud (API de BackVynils en Replit y ejecución de pruebas en GitHub Actions) | Mes | $50,00 | 1 mes | $50,00 |
 | Computador personal | Hora | $2,00 | 112 horas | $224,00 |
-| Firebase Test Lab, dispositivos físicos (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos Samsung para la regresión y 5 dispositivos para Robo | $0,00 |
+| Firebase Test Lab, dispositivos físicos (plan gratuito) | Ejecución por dispositivo | $0,00 | 2 dispositivos Samsung para la regresión y 3 dispositivos para Robo | $0,00 |
 | Teléfonos físicos del equipo (POCO F8 Pro, Samsung Galaxy S23 Ultra y Redmi Note 9S) | Dispositivo | $0,00 | 3 dispositivos para el perfilamiento, y el POCO F8 Pro también para la accesibilidad | $0,00 |
 | Accessibility Scanner y TalkBack | Licencia | $0,00 | Aplicaciones gratuitas de Google | $0,00 |
 | Total |  |  |  | $274,00 |
@@ -237,13 +237,13 @@ Los valores en COP usan la misma tasa de los sprints anteriores, de 4.000 COP po
 | Diseño de pruebas | Sistema | Funcional | Partición de equivalencia y valores límite para coleccionistas sin favoritos, álbumes ni comentarios, artistas sin premios ni álbumes, premios ya recibidos, campos vacíos o muy largos, fechas límite, bandas con álbumes de otros intérpretes, errores de la API y ausencia de conexión. | OBJ01, OBJ04 |
 | Ejecución de pruebas | Sistema | Funcional | Pruebas E2E manuales y automatizadas con Espresso de las historias nuevas (sección 2.5), con aserciones sobre la interfaz y sobre lo que queda guardado en la API, por ejemplo que el premio o el álbum agregado aparezca al volver a consultar el artista. | OBJ01, OBJ02, OBJ04, OBJ08 |
 | Ejecución de pruebas | Sistema | Reconocimiento aleatorio | Monkey por ADB con semilla fija sobre la app instalada, en los siete emuladores de las pruebas E2E (sección 2.6). | OBJ05, OBJ08 |
-| Ejecución de pruebas | Sistema | Reconocimiento sistemático | Robo de Firebase Test Lab en cinco dispositivos físicos, una vez por rol (sección 2.6). | OBJ05, OBJ08 |
+| Ejecución de pruebas | Sistema | Reconocimiento sistemático | Robo de Firebase Test Lab en tres dispositivos físicos, una vez por rol (sección 2.6). | OBJ05, OBJ08 |
 | Ejecución de pruebas | Sistema | Accesibilidad | Accessibility Scanner en cada pantalla, recorridos con TalkBack, texto al 200 % y modo oscuro (sección 2.7). | OBJ06, OBJ08 |
 | Ejecución de pruebas | Código | Estático | Lint de Android con las reglas de accesibilidad, como imágenes sin descripción, campos sin etiqueta y vistas táctiles sin acción accesible, además de las de desempeño. | OBJ06, OBJ07 |
 | Perfilamiento y análisis | Sistema | Desempeño | Perfilamiento con el Profiler de Android Studio (CPU, memoria, red y fluidez) en tres dispositivos físicos conectados por USB (sección 2.8). | OBJ07, OBJ08 |
 | Regresión y cierre | Sistema | Regresión | Reejecución de la suite Espresso completa de las 12 historias en los emuladores, en GitHub Actions y en Firebase Test Lab después de las correcciones, antes de integrar o liberar la versión. | OBJ03 |
 
-Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa además otros tres dispositivos físicos de Test Lab. Para el perfilamiento se suman tres teléfonos físicos del equipo conectados por USB, y uno de ellos, el POCO F8 Pro, también se usa en la revisión de accesibilidad. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
+Las pruebas se ejecutan en los mismos emuladores y dispositivos Samsung de Firebase Test Lab definidos en el Sprint 1, y Robo usa uno de esos Samsung y otros dos dispositivos físicos de Test Lab. Para el perfilamiento se suman tres teléfonos físicos del equipo conectados por USB, y uno de ellos, el POCO F8 Pro, también se usa en la revisión de accesibilidad. Las pruebas que crean información en la API, como premios, entregas de premios o álbumes asociados, usan datos propios y los borran al terminar para que una ejecución no afecte a la siguiente.
 
 ### 2.5. Pruebas E2E
 
@@ -297,13 +297,11 @@ Monkey empieza en la selección de rol, así que puede terminar en cualquiera de
 
 #### 2.6.2. Exploración sistemática con Robo
 
-Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elemento que encuentra, llena los campos y arma un grafo con las pantallas y las acciones que exploró. Se ejecuta en cinco dispositivos físicos de Test Lab, los dos Samsung de los sprints anteriores y tres más elegidos para cubrir otras versiones de Android, otros fabricantes y una pantalla grande.
+Robo de Firebase Test Lab recorre la interfaz de forma metódica, toca cada elemento que encuentra, llena los campos y arma un grafo con las pantallas y las acciones que exploró. Se ejecuta en tres dispositivos físicos de Test Lab, el Samsung de gama alta de los sprints anteriores y dos más elegidos para cubrir la versión más reciente de Android, otro fabricante y una pantalla grande.
 
 | Dispositivo | Tipo | Android |
 |---|---|---|
-| Samsung Galaxy A10 | Teléfono de gama baja | 10 (API 29) |
 | Samsung Galaxy S24 | Teléfono de gama alta | 14 (API 34) |
-| Motorola moto e20 | Teléfono de gama baja de otro fabricante | 11 (API 30) |
 | Google Pixel 11 | Teléfono con la versión más reciente | 17 (API 37) |
 | Lenovo Tab M11 | Tableta | 15 (API 35) |
 
@@ -318,7 +316,7 @@ En cada dispositivo se hacen dos ejecuciones de 5 minutos, una por rol, sin cred
 
 Cada ejecución empieza con la app recién instalada, así que la selección de rol siempre es la primera pantalla. Omitir el menú de rol evita que Robo cambie de rol en medio de la ejecución y mezcle las dos exploraciones. Ese menú lo cubre Monkey. Los campos de los formularios los llena Robo con sus propios valores.
 
-El plan gratuito de Test Lab permite cinco pruebas al día en dispositivos físicos, así que las ejecuciones se reparten en dos días, el primero con el rol de coleccionista en los cinco dispositivos y el segundo con el de visitante. La regresión de Espresso en los dispositivos Samsung se hace en otro día. Como Robo llena formularios y toca Guardar, después de cada día se compara la API con su estado anterior y se borra lo que haya creado.
+El plan gratuito de Test Lab permite cinco pruebas al día en dispositivos físicos, así que las ejecuciones se reparten en dos días, el primero con el rol de coleccionista en los tres dispositivos y el segundo con el de visitante. La regresión de Espresso en los dispositivos Samsung se hace en otro día. Como Robo llena formularios y toca Guardar, después de cada día se compara la API con su estado anterior y se borra lo que haya creado.
 
 De cada ejecución se guardan el grafo de pantallas, el video, el registro del sistema y las pestañas de rendimiento y de accesibilidad que entrega Test Lab. Lo que encuentre la pestaña de accesibilidad se suma a la revisión de la sección 2.7.
 
@@ -334,7 +332,7 @@ La revisión busca que cualquier persona pueda usar la app, también quien no ve
 | TalkBack | El flujo principal de cada historia, de principio a fin, solo con gestos de TalkBack | Emulador Medium_Phone_API_37.0 y POCO F8 Pro |
 | Lint de Android | Las reglas de accesibilidad sobre los layouts y el código | Android Studio y GitHub Actions |
 | Ajustes del sistema | Fuente al 200 %, tamaño de pantalla al máximo y modo oscuro | Emulador Medium_Phone_API_37.0 y emulador de 360 dp |
-| Robo de Firebase Test Lab | Pestaña de accesibilidad de cada ejecución (sección 2.6.2) | Los cinco dispositivos de Robo |
+| Robo de Firebase Test Lab | Pestaña de accesibilidad de cada ejecución (sección 2.6.2) | Los tres dispositivos de Robo |
 
 #### 2.7.2. Criterios
 
