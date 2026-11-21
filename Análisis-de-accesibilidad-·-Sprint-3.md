@@ -8,7 +8,7 @@ Resultados de la revisión de accesibilidad del Sprint 3, definida en la secció
 | Accessibility Scanner 2.5.1 | Las 14 pantallas principales, con instantáneas | POCO F8 Pro, Android 17 |
 | TalkBack 17.1 | Las 14 pantallas recorridas elemento por elemento con gestos, y la activación con doble toque | POCO F8 Pro |
 | Registro de anuncios | Lo que TalkBack leería sin mover el foco al guardar, al guardar con campos vacíos, al buscar y al fallar la carga | Emulador Medium Phone API 37 |
-| Letra al 200 % y tamaño de pantalla al máximo | Las mismas 43 pantallas y estados, con una captura de cada una | Emulador Medium Phone API 37 a 320 dp de ancho, y emulador Galaxy A de 360 dp |
+| Letra al 200 % y tamaño de pantalla al máximo | Las mismas 43 pantallas y estados, con una captura de cada una | Emulador Medium Phone API 37 y emulador Galaxy A de API 33, los dos a 320 dp de ancho con la pantalla al máximo |
 | Pestaña de accesibilidad de Robo | Las seis ejecuciones de Robo, 1 493 sugerencias | Galaxy S24, Pixel 11 y Lenovo Tab M11 en Firebase Test Lab |
 | Lint de Android | Las reglas de accesibilidad como errores que detienen la compilación | Android Studio y GitHub Actions |
 
