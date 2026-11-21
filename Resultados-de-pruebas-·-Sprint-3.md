@@ -1,0 +1,112 @@
+Resultados de la ejecución de las pruebas del Sprint 3, definidas en la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-3). Las pruebas se ejecutaron sobre la rama del [PR #135](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/135), que integra en develop las correcciones de la revisión, del reconocimiento y de accesibilidad y las optimizaciones de desempeño.
+
+## Pruebas E2E automatizadas con Espresso
+
+Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/tree/develop/app/src/androidTest/java/com/equipo2/vinilos), con una carpeta por historia. Usan la API real y crean sus propios datos con un nombre único por ejecución, así solo revisan y borran lo que crean. Algunas reemplazan los repositorios por unos en memoria para provocar estados que la API no permite, como la carga, la lista vacía o el error de conexión.
+
+| Historia | Qué cubren | Pruebas |
+|---|---|---:|
+| HU06 · Detalle de coleccionista | Iniciales, nombre y cantidad de álbumes, teléfono y correo, favoritos, colección con precio, portada y estado, comentarios con su calificación, paso al álbum comentado, mensajes sin favoritos, álbumes o comentarios, carga, error con reintento, giro de pantalla y regreso con la flecha y con la barra inferior | 14 |
+| HU13 · Crear premios | Crear premio nuevo desde Agregar premio, errores de los campos vacíos o con solo espacios, progreso sin envíos duplicados, premio creado primero, elegido y marcado como nuevo y guardado en la API, entrega al artista, error al crear conservando lo escrito, Cancelar, la X y Atrás | 13 |
+| HU14 · Agregar un premio a un artista | Botón solo para el coleccionista, premios con su organización y sus fechas ya recibidas, errores sin premio ni fecha, selector de fecha, premio agregado primero y marcado como nuevo con su aviso y en la API, a un músico y a una banda, Cancelar y Atrás, giro de pantalla, descripción que sigue expandida, carga, vacío, errores al cargar y al guardar, y artista o premio que ya no existe | 23 |
+| HU15 · Agregar un álbum a un artista | Botón solo para el coleccionista, álbumes con portada, año, género e intérpretes, los que ya tiene al final deshabilitados, buscador con su conteo y sin coincidencias, aviso y confirmación de reemplazo en una banda, Elige un álbum, progreso sin envíos duplicados, álbum agregado primero con su aviso y en la API, vacío, errores con reintento y Cancelar | 28 |
+| HU01 a HU05, HU07, HU08 y HU12 (regresión de los sprints 1 y 2) | Las pruebas de las historias anteriores, descritas en los resultados del [Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1) y del [Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-2), con las que se agregaron en este sprint para HU13 y para lo que encontró Monkey | 113 |
+| Total | | 191 |
+
+Además hay dos pruebas de auditoría de accesibilidad que solo corren con un argumento, así no cambian la suite.
+
+## Ejecución por versión de Android
+
+Versión final de la rama, con todas las correcciones y optimizaciones.
+
+| Entorno | Android | Pantalla | Resultado |
+|---|---|---|---|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 191 de 191 |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 191 de 191 |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 191 de 191 |
+| Emulador | 9 (API 28) | 1080 × 2340 | 191 de 191 |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 191 de 191 |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 191 de 191 |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 191 de 191 |
+
+En los emuladores de Android 5.0, 7.0 y 9 algunas pruebas de las últimas clases, HU13, HU14 y HU15, fallaron después de más de una hora de ejecución porque la ventana de la app se quedó sin foco o porque el sistema del emulador se trabó. Se repitieron esas clases en un emulador recién iniciado y pasaron todas. En las corridas anteriores pasó lo mismo, siempre en el emulador y nunca por la app, como mostraron los registros del sistema.
+
+La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos.
+
+En cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint.
+
+## Regresión de las historias de los sprints 1 y 2
+
+Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron junto con las nuevas en los siete emuladores después de integrar las historias, las correcciones y las optimizaciones. Todas pasaron.
+
+## Pruebas unitarias
+
+Las 372 pruebas unitarias pasan. Cubren la capa de datos, los repositorios contra un servidor local, las cachés en memoria, incluidas las nuevas del catálogo de álbumes y de premios, los formularios y los ViewModel de todas las pantallas.
+
+## Revisión antes de las pruebas de reconocimiento
+
+Antes de lanzar Monkey y Robo se revisó el código de las historias del sprint y se compararon las pantallas con el prototipo, midiendo colores, tamaños y espacios sobre capturas. Se corrigieron la portada de la colección del coleccionista, la línea entre álbumes y el espacio de los títulos de HU06, el espacio y el tamaño del conteo, la lista y «Sin resultados» de HU15 y HU12, y el texto del coleccionista en la selección de rol. HU13 no tenía pruebas E2E contra la API real y se agregaron.
+
+## Pruebas de reconocimiento
+
+### Aleatorias con Monkey
+
+La app release, con R8, se recorrió con Monkey en los siete emuladores, con las semillas 2026 y 3001, 5000 eventos cada una y 150 ms entre eventos. La app se fijó en pantalla para que Monkey no saliera de ella.
+
+La primera ronda encontró dos errores, que se corrigieron antes de seguir.
+
+- En Android 8 la app se cerraba al salir de un formulario con el teclado abierto. La limpieza de memoria que suelta el texto de los campos chocaba con el teclado, que quitaba sus marcas del mismo texto al mismo tiempo.
+- En Android 5 la versión release se congelaba al abrir. Una optimización nueva de R8 en las corrutinas de Kotlin las deja girando sin fin en esa versión de Android. Se agregó una regla de R8 que la evita.
+
+En la segunda ronda, con las correcciones, los 70 000 eventos pasaron sin cierres ni ANR de la app. Monkey llegó a guardar premios, integrantes y álbumes de artistas, y todo lo que creó en la API se deshizo al terminar.
+
+### Exploración sistemática con Robo
+
+Robo de Firebase Test Lab recorrió la app 5 minutos por rol en un Samsung Galaxy S24 (Android 14), un Google Pixel 11 (Android 17) y una Lenovo Tab M11 (Android 15), en español y en vertical. Entró con el rol de cada día gracias a sus directivas y no lo cambió.
+
+| Dispositivo | Coleccionista | Visitante |
+|---|---|---|
+| Galaxy S24 | Passed, 110 acciones, 47 pantallas | Passed, 108 acciones, 42 pantallas |
+| Pixel 11 | Passed, 127 acciones, 49 pantallas | Passed, 130 acciones, 57 pantallas |
+| Lenovo Tab M11 | Passed, 76 acciones, 33 pantallas | Passed, 76 acciones, 28 pantallas |
+
+No hubo cierres ni ANR, y la API quedó igual. La pestaña de accesibilidad de Robo encontró el enlace del álbum comentado de 19 dp de ancho, que se corrigió.
+
+## Accesibilidad
+
+La revisión con las revisiones de Accessibility Scanner, Accessibility Scanner, TalkBack, la letra al 200 % y el registro de anuncios encontró 15 errores, todos corregidos dentro del sprint. El detalle por herramienta y por pantalla está en [Análisis de accesibilidad · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Análisis-de-accesibilidad-·-Sprint-3), y las prácticas que quedaron en el código en [Buenas prácticas · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Buenas-prácticas-·-Sprint-3).
+
+## Desempeño
+
+Las 12 historias se perfilaron antes y después de las optimizaciones en el POCO F8 Pro. Cumplen los cinco criterios después de las optimizaciones, con arranque en frío de 106 ms, ningún trabajo del hilo principal de más de 50 ms, ninguna fuga y menos del 2 % de cuadros lentos. Agregar álbum y Agregar premio dejaron de repetir peticiones. El reporte está en [Perfilamiento · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-3) y las optimizaciones en [Micro-optimizaciones · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-3).
+
+## Defectos registrados
+
+Los issues de cada grupo están dentro de un issue padre, así el tablero del proyecto muestra un solo elemento por grupo.
+
+| Issue | Historia | Defecto | Estado |
+|---|---|---|---|
+| [#129](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/129) | Revisión | Grupo de los errores de la revisión y la comparación con el prototipo | |
+| [#123](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/123) | HU06 | La colección muestra siempre el disco y no la portada del álbum | Corregido |
+| [#124](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/124) | HU06 | La colección no tiene la línea entre álbumes ni el espacio del prototipo en los títulos | Corregido |
+| [#125](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/125) | HU15 y HU12 | El conteo, la lista y «Sin resultados» no tienen el espacio ni el tamaño del prototipo | Corregido |
+| [#126](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/126) | HU07 | La selección de rol dice que el coleccionista solo crea álbumes y les agrega tracks | Corregido |
+| [#128](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/128) | Monkey | Grupo de los errores encontrados con Monkey | |
+| [#121](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/121) | Formularios | La app se cierra al salir de un formulario con el teclado abierto en Android 8 | Corregido |
+| [#122](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/122) | General | La versión release se congela al abrir en Android 5 | Corregido |
+| [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127) | Accesibilidad | Grupo de los 15 errores de accesibilidad, detallados en el análisis de accesibilidad | Corregidos |
+
+Todos los defectos se volvieron a probar después de su corrección en la ejecución de regresión.
+
+## Cumplimiento de los objetivos
+
+| Objetivo | Resultado |
+|---|---|
+| OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
+| OBJ02 | El 100 % de los casos de detalle de coleccionista, crear premios, agregar un premio y agregar un álbum a un artista dan el resultado esperado, por encima de la meta del 95 %. |
+| OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores después de integrar las historias, las correcciones y las optimizaciones. |
+| OBJ04 | Los casos de integración de las operaciones nuevas, crear un premio, asociar un premio y asociar un álbum a un artista, dan el resultado esperado, incluidos los errores de conexión, del servidor, de fecha rechazada y de datos que ya no existen. |
+| OBJ05 | Monkey recorrió 70 000 eventos y Robo seis ejecuciones en tres dispositivos físicos. Los dos errores que encontró Monkey se corrigieron y el sprint termina sin cierres ni ANR. |
+| OBJ06 | Se revisaron las pantallas de las 12 historias en los dos roles con las revisiones de Accessibility Scanner, Accessibility Scanner, TalkBack, la letra al 200 % y Lint, y se corrigieron los 15 errores encontrados. |
+| OBJ07 | Se perfilaron las 12 historias antes y después de las optimizaciones en el POCO F8 Pro, y cumplen los criterios. Falta medir el S23 Ultra y el Redmi Note 9S. |
+| OBJ08 | Los defectos de la revisión, del reconocimiento y de accesibilidad se registraron como issues con su descripción, pasos y evidencia. |
