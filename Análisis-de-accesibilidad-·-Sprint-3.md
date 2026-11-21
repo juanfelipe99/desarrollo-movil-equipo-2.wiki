@@ -69,7 +69,7 @@ De las 1 493 sugerencias, 1 022 son de ajuste de texto en contenedores de alto f
 
 ## Hallazgos y correcciones
 
-Cada hallazgo es un issue con su descripción, los pasos, la evidencia antes y después y el commit que lo corrige, agrupados en el issue [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127). Todos se clasificaron como medios o altos y se corrigieron dentro del sprint.
+Cada hallazgo es un issue con su descripción, los pasos, la evidencia antes y después y el commit que lo corrige, agrupados en el issue [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127). Cada uno tiene su nivel, de bajo a alto, según cuánto impide usar la app, y todos se corrigieron dentro del sprint.
 
 | Issue | Historia | Hallazgo | Encontrado con | Nivel |
 |---|---|---|---|---|
@@ -237,7 +237,7 @@ Cada hallazgo con la captura antes de corregir y después. Las de TalkBack muest
 | Contraste de imagen bajo | Portadas y fotos | Son fotos de la API, no íconos |
 | Contraste de las iniciales en tema oscuro | Artistas, integrantes | Las iniciales quedan detrás de la foto y no se leen con el lector |
 | Texto hablado repetido «Álbumes», «Artistas» y «Coleccionistas» | Barra inferior | La otra aparición es el título de la pantalla, que no es un botón, y TalkBack dice «pestaña» en la barra |
-| Ajuste de texto en contenedores de alto fijo | Barra superior, selector de rol, iniciales, número del track | Con la letra al 200 % no se corta nada
+| Ajuste de texto en contenedores de alto fijo | Barra superior, selector de rol, iniciales, número del track | Con la letra al 200 % no se corta nada |
 
 ## Cumplimiento de los criterios
 
