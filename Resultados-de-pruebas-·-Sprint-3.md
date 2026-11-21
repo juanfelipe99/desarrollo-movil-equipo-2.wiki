@@ -13,37 +13,37 @@ Están en [app/src/androidTest](https://github.com/juanfelipe99/desarrollo-movil
 | HU01 a HU05, HU07, HU08 y HU12 (regresión de los sprints 1 y 2) | Las pruebas de las historias anteriores, descritas en los resultados del [Sprint 1](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-1) y del [Sprint 2](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Resultados-de-pruebas-·-Sprint-2), con las que se agregaron en este sprint para HU13 y para lo que encontró Monkey | 113 |
 | Total | | 191 |
 
-Además hay dos pruebas de auditoría de accesibilidad que solo corren con un argumento, así no cambian la suite.
+Además hay dos clases de auditoría de accesibilidad, con 22 pruebas, que solo corren con un argumento, así no cambian la suite.
 
 ## Ejecución por versión de Android
 
-Versión final de la rama, con todas las correcciones y optimizaciones.
+La regresión completa se corrió en los siete emuladores con la rama en 3f99e4c, con todas las correcciones de las pruebas, y en los dos Samsung físicos con 8ceeec2, que agrega el anuncio de los mensajes de error. Los cambios que llegaron después se probaron como se explica debajo de la tabla.
 
-| Entorno | Android | Pantalla | Resultado | Evidencia |
-|---|---|---|---|---|
-| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21-repeticion.txt) |
-| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24-repeticion.txt) |
-| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api26.txt) |
-| Emulador | 9 (API 28) | 1080 × 2340 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28-repeticion.txt) |
-| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api30.txt) |
-| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api33.txt) |
-| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api37.txt) |
-| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-a10.txt) |
-| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-s24.txt) |
+| Entorno | Android | Pantalla | Versión | Resultado | Evidencia |
+|---|---|---|---|---|---|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21-repeticion.txt) |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24-repeticion.txt) |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api26.txt) |
+| Emulador | 9 (API 28) | 1080 × 2340 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28-repeticion.txt) |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api30.txt) |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api33.txt) |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 3f99e4c | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api37.txt) |
+| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 8ceeec2 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-a10.txt) |
+| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 8ceeec2 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-s24.txt) |
 
 En los emuladores de Android 5.0, 7.0 y 9 algunas pruebas de las últimas clases, HU13, HU14 y HU15, fallaron después de más de una hora de ejecución porque la ventana de la app se quedó sin foco o porque el sistema del emulador se trabó. Se repitieron esas clases en un emulador recién iniciado y pasaron todas. En las corridas anteriores pasó lo mismo, siempre en el emulador y nunca por la app, como mostraron los registros del sistema.
 
-La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos. Con esa misma versión final corrió la suite completa en los dos Samsung físicos de Firebase Test Lab, sin ninguna falla. Las 22 pruebas omitidas en cada uno son las dos auditorías de accesibilidad. Por último, las optimizaciones de imágenes y peticiones del final de la rama se probaron otra vez con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos, en Android 5.0 después de repetir las clases que fallaron por el foco del emulador.
+La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos. Con esa misma versión corrió la suite completa en los dos Samsung físicos de Firebase Test Lab, sin ninguna falla. Las 22 pruebas omitidas en cada uno son las de las dos clases de auditoría de accesibilidad. Por último, las optimizaciones de imágenes y peticiones del final de la rama, hasta bd14f39, se probaron otra vez con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos, en Android 5.0 después de repetir las clases que fallaron por el foco del emulador.
 
 En cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint.
 
 ## Regresión de las historias de los sprints 1 y 2
 
-Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron junto con las nuevas en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias, las correcciones y las optimizaciones. Todas pasaron.
+Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron junto con las nuevas en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias y las correcciones, y otra vez en Android 5.0 y 17 con las últimas optimizaciones. Todas pasaron.
 
 ## Pruebas unitarias
 
-Las 372 pruebas unitarias pasan. Cubren la capa de datos, los repositorios contra un servidor local, las cachés en memoria, incluidas las nuevas del catálogo de álbumes y de premios, los formularios y los ViewModel de todas las pantallas.
+Las 384 pruebas unitarias pasan. Cubren la capa de datos, los repositorios contra un servidor local, las cachés en memoria, incluidas las nuevas del catálogo de álbumes y de premios, los formularios y los ViewModel de todas las pantallas.
 
 ## Revisión antes de las pruebas de reconocimiento
 
@@ -76,7 +76,7 @@ No hubo cierres ni ANR, y la API quedó igual. La pestaña de accesibilidad de R
 
 ## Accesibilidad
 
-La revisión con las revisiones de Accessibility Scanner, Accessibility Scanner, TalkBack, la letra al 200 % y el registro de anuncios encontró 15 errores, todos corregidos dentro del sprint. El detalle por herramienta y por pantalla está en [Análisis de accesibilidad · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Análisis-de-accesibilidad-·-Sprint-3), y las prácticas que quedaron en el código en [Buenas prácticas · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Buenas-prácticas-·-Sprint-3).
+La revisión con la auditoría automática de Accessibility Test Framework, que hace las mismas revisiones de Accessibility Scanner, con Accessibility Scanner en el teléfono, TalkBack, la letra al 200 %, el registro de anuncios y la pestaña de accesibilidad de Robo encontró 15 errores, todos corregidos dentro del sprint. El detalle por herramienta y por pantalla está en [Análisis de accesibilidad · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Análisis-de-accesibilidad-·-Sprint-3), y las prácticas que quedaron en el código en [Buenas prácticas · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Buenas-prácticas-·-Sprint-3).
 
 ## Desempeño
 
@@ -88,15 +88,16 @@ Los issues de cada grupo están dentro de un issue padre, así el tablero del pr
 
 | Issue | Historia | Defecto | Estado |
 |---|---|---|---|
-| [#129](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/129) | Revisión | Grupo de los errores de la revisión y la comparación con el prototipo | |
+| [#129](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/129) | Revisión | Grupo de los errores de la revisión y la comparación con el prototipo | Corregidos |
 | [#123](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/123) | HU06 | La colección muestra siempre el disco y no la portada del álbum | Corregido |
 | [#124](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/124) | HU06 | La colección no tiene la línea entre álbumes ni el espacio del prototipo en los títulos | Corregido |
 | [#125](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/125) | HU15 y HU12 | El conteo, la lista y «Sin resultados» no tienen el espacio ni el tamaño del prototipo | Corregido |
 | [#126](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/126) | HU07 | La selección de rol dice que el coleccionista solo crea álbumes y les agrega tracks | Corregido |
-| [#128](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/128) | Monkey | Grupo de los errores encontrados con Monkey | |
+| [#128](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/128) | Monkey | Grupo de los errores encontrados con Monkey | Corregidos |
 | [#121](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/121) | Formularios | La app se cierra al salir de un formulario con el teclado abierto en Android 8 | Corregido |
 | [#122](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/122) | General | La versión release se congela al abrir en Android 5 | Corregido |
 | [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127) | Accesibilidad | Grupo de los 15 errores de accesibilidad, detallados en el análisis de accesibilidad | Corregidos |
+| [#108](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/108) | HU14 | La descripción expandida del artista se colapsa al volver de agregar un premio, encontrado durante el desarrollo de la historia | Corregido |
 
 Todos los defectos se volvieron a probar después de su corrección en la ejecución de regresión.
 
@@ -106,9 +107,9 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 |---|---|
 | OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17 y en dos Samsung físicos, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
 | OBJ02 | El 100 % de los casos de detalle de coleccionista, crear premios, agregar un premio y agregar un álbum a un artista dan el resultado esperado, por encima de la meta del 95 %. |
-| OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias, las correcciones y las optimizaciones. |
+| OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias y las correcciones, y en Android 5.0 y 17 con las últimas optimizaciones. |
 | OBJ04 | Los casos de integración de las operaciones nuevas, crear un premio, asociar un premio y asociar un álbum a un artista, dan el resultado esperado, incluidos los errores de conexión, del servidor, de fecha rechazada y de datos que ya no existen. |
 | OBJ05 | Monkey recorrió 70 000 eventos y Robo seis ejecuciones en tres dispositivos físicos. Los dos errores que encontró Monkey se corrigieron y el sprint termina sin cierres ni ANR. |
-| OBJ06 | Se revisaron las pantallas de las 12 historias en los dos roles con las revisiones de Accessibility Scanner, Accessibility Scanner, TalkBack, la letra al 200 % y Lint, y se corrigieron los 15 errores encontrados. |
+| OBJ06 | Se revisaron las pantallas de las 12 historias en los dos roles con la auditoría automática de Accessibility Test Framework, Accessibility Scanner, TalkBack, la letra al 200 %, el registro de anuncios y Lint, y se corrigieron los 15 errores encontrados. |
 | OBJ07 | Se perfilaron las 12 historias antes y después de las optimizaciones en el POCO F8 Pro, y cumplen los criterios. Falta medir el S23 Ultra y el Redmi Note 9S. |
 | OBJ08 | Los defectos de la revisión, del reconocimiento y de accesibilidad se registraron como issues con su descripción, pasos y evidencia. |
