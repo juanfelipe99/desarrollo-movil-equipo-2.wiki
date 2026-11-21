@@ -1,4 +1,23 @@
-Prácticas de accesibilidad que se aplicaron en el código de Vinilos durante el Sprint 3, a partir de la revisión descrita en [Análisis de accesibilidad · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Análisis-de-accesibilidad-·-Sprint-3) y de los criterios de la sección 2.7 de la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-3). Todas funcionan desde Android 5.0, la versión mínima de la app, y llegan a develop con el [PR #135](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/135).
+Prácticas de memoria, de ANR y de accesibilidad que se aplicaron en el código de Vinilos durante el Sprint 3. Las de accesibilidad salen a partir de la revisión descrita en [Análisis de accesibilidad · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Análisis-de-accesibilidad-·-Sprint-3) y de los criterios de la sección 2.7 de la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-3). Las de memoria y ANR salen del perfilamiento, y su efecto medido está en [Micro-optimizaciones · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-3) y [Perfilamiento · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-3). Todas funcionan desde Android 5.0, la versión mínima de la app, y llegan a develop con el [PR #135](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/pull/135).
+
+## Memoria
+
+| Práctica | Dónde | Cómo |
+|---|---|---|
+| Las imágenes se descargan y se decodifican del tamaño en que se muestran | Portadas y fotos de las listas y los detalles | Coil carga cada imagen al tamaño de su vista, y un interceptor pide a Wikimedia la miniatura de ese ancho. La memoria al final del listado de artistas bajó de 121 a 109 MB |
+| Los datos que ya se descargaron no se piden ni se guardan dos veces | Catálogo de álbumes, catálogo de premios y detalle del artista | Un solo catálogo en memoria por tipo de dato, compartido entre las pantallas que lo usan |
+| Lo guardado se suelta cuando Android pide memoria | Cachés de los repositorios | onTrimMemory de la aplicación vacía las cachés, como en el Sprint 2 |
+| Las vistas no quedan retenidas después de cerrar una pantalla | Todos los fragments | El binding es una variable local de onViewCreated y no un campo del fragment. Los 24 volcados de memoria del perfilamiento no tienen ninguna actividad ni fragment retenido |
+| Los campos de texto sueltan su texto al cerrar el formulario sin chocar con el teclado | Todos los formularios | Se quitan los spans uno por uno sobre una copia, corrección del cierre que encontró Monkey en Android 8 |
+
+## ANR
+
+| Práctica | Dónde | Cómo |
+|---|---|---|
+| Ninguna petición ni conversión de datos corre en el hilo principal | Todos los repositorios | Las peticiones y la conversión de sus respuestas corren en Dispatchers.IO desde la función común de los repositorios, y las que una pantalla necesita a la vez van en paralelo |
+| Las imágenes que Wikimedia rechaza por exceso de peticiones esperan en el hilo de la descarga | Catálogo de álbumes | El reintento después del 429 duerme el hilo de Coil, nunca el principal |
+| Las corrutinas no se congelan en la versión release de Android 5 | Toda la app | Regla de R8 que conserva los AtomicFieldUpdater de las corrutinas, corrección del congelamiento que encontró Monkey |
+| Cualquier acceso a disco o red en el hilo principal se detecta durante el desarrollo | Versión debug | StrictMode lo escribe en el registro. En la regresión de los siete emuladores no marcó ningún acceso de la app, y en el perfilamiento ninguna tarea del hilo principal pasó de 50 ms |
 
 ## Lector de pantalla
 
