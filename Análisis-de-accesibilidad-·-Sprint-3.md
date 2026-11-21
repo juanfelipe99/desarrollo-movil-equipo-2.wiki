@@ -237,10 +237,7 @@ Cada hallazgo con la captura antes de corregir y después. Las de TalkBack muest
 | Contraste de imagen bajo | Portadas y fotos | Son fotos de la API, no íconos |
 | Contraste de las iniciales en tema oscuro | Artistas, integrantes | Las iniciales quedan detrás de la foto y no se leen con el lector |
 | Texto hablado repetido «Álbumes», «Artistas» y «Coleccionistas» | Barra inferior | La otra aparición es el título de la pantalla, que no es un botón, y TalkBack dice «pestaña» en la barra |
-| Texto hablado repetido «Crear premio» | HU13 | Es el título de la pantalla y el botón que guarda, como en el prototipo |
-| Reintentar detrás de la barra inferior con la letra al 200 % | Errores de las pestañas | Es la posición antes de desplazar. Al desplazar hasta el final se ve completo por encima de la barra |
-| Ajuste de texto en contenedores de alto fijo | Barra superior, selector de rol, iniciales, número del track | Con la letra al 200 % no se corta nada salvo el título de la barra, que comparte el espacio con el selector de rol. TalkBack lo lee completo y la barra inferior marca la pestaña |
-| La barra inferior se lee antes de la lista y el botón de tema al final | Pantallas principales y selección de rol | Siguen el orden del diseño |
+| Ajuste de texto en contenedores de alto fijo | Barra superior, selector de rol, iniciales, número del track | Con la letra al 200 % no se corta nada
 
 ## Cumplimiento de los criterios
 
