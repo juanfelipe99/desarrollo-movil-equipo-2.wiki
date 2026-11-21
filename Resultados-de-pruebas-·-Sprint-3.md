@@ -33,7 +33,7 @@ Versión final de la rama, con todas las correcciones y optimizaciones.
 
 En los emuladores de Android 5.0, 7.0 y 9 algunas pruebas de las últimas clases, HU13, HU14 y HU15, fallaron después de más de una hora de ejecución porque la ventana de la app se quedó sin foco o porque el sistema del emulador se trabó. Se repitieron esas clases en un emulador recién iniciado y pasaron todas. En las corridas anteriores pasó lo mismo, siempre en el emulador y nunca por la app, como mostraron los registros del sistema.
 
-La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos. Con esa misma versión final corrió la suite completa en los dos Samsung físicos de Firebase Test Lab, sin ninguna falla. Las 22 pruebas omitidas en cada uno son las dos auditorías de accesibilidad.
+La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos. Con esa misma versión final corrió la suite completa en los dos Samsung físicos de Firebase Test Lab, sin ninguna falla. Las 22 pruebas omitidas en cada uno son las dos auditorías de accesibilidad. Por último, las optimizaciones de imágenes y peticiones del final de la rama se probaron otra vez con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos, en Android 5.0 después de repetir las clases que fallaron por el foco del emulador.
 
 En cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint.
 
@@ -80,7 +80,7 @@ La revisión con las revisiones de Accessibility Scanner, Accessibility Scanner,
 
 ## Desempeño
 
-Las 12 historias se perfilaron antes y después de las optimizaciones en el POCO F8 Pro. Cumplen los cinco criterios después de las optimizaciones, con arranque en frío de 106 ms, ningún trabajo del hilo principal de más de 50 ms, ninguna fuga y menos del 2 % de cuadros lentos. Agregar álbum y Agregar premio dejaron de repetir peticiones. El reporte está en [Perfilamiento · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-3) y las optimizaciones en [Micro-optimizaciones · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-3).
+Las 12 historias se perfilaron antes y después de las optimizaciones en el POCO F8 Pro. Cumplen los cinco criterios después de las optimizaciones, con arranque en frío de 98,5 ms, ningún trabajo del hilo principal de más de 50 ms, ninguna fuga y menos del 2 % de cuadros lentos. Agregar álbum, Agregar premio y el detalle de coleccionista dejaron de repetir peticiones, y las imágenes de Wikimedia se piden del tamaño en que se muestran, así el listado de artistas descarga 1,0 MB en lugar de 8,1 MB. El reporte está en [Perfilamiento · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Perfilamiento-·-Sprint-3) y las optimizaciones en [Micro-optimizaciones · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-3).
 
 ## Defectos registrados
 
