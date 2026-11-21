@@ -97,9 +97,12 @@ Los issues de cada grupo están dentro de un issue padre, así el tablero del pr
 | [#121](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/121) | Formularios | La app se cierra al salir de un formulario con el teclado abierto en Android 8 | Corregido |
 | [#122](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/122) | General | La versión release se congela al abrir en Android 5 | Corregido |
 | [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127) | Accesibilidad | Grupo de los 15 errores de accesibilidad, detallados en el análisis de accesibilidad | Corregidos |
+| [#136](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/136) | Perfilamiento | Grupo de los errores encontrados en el perfilamiento | Uno corregido y uno abierto |
+| [#137](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/137) | HU14 y HU15 | Agregar premio y Agregar álbum vuelven a pedir datos que la app ya tiene | Corregido |
+| [#138](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/138) | HU01 | Las portadas que Wikimedia rechaza con 429 quedan sin imagen | Corregido en parte, The Dark Side of the Moon sigue sin portada |
 | [#108](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/108) | HU14 | La descripción expandida del artista se colapsa al volver de agregar un premio, encontrado durante el desarrollo de la historia | Corregido |
 
-Todos los defectos se volvieron a probar después de su corrección en la ejecución de regresión.
+Todos los defectos corregidos se volvieron a probar en la ejecución de regresión, y los del perfilamiento con la medición después.
 
 ## Cumplimiento de los objetivos
 
@@ -112,4 +115,4 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 | OBJ05 | Monkey recorrió 70 000 eventos y Robo seis ejecuciones en tres dispositivos físicos. Los dos errores que encontró Monkey se corrigieron y el sprint termina sin cierres ni ANR. |
 | OBJ06 | Se revisaron las pantallas de las 12 historias en los dos roles con la auditoría automática de Accessibility Test Framework, Accessibility Scanner, TalkBack, la letra al 200 %, el registro de anuncios y Lint, y se corrigieron los 15 errores encontrados. |
 | OBJ07 | Se perfilaron las 12 historias antes y después de las optimizaciones en el POCO F8 Pro, y cumplen los criterios. Falta medir el S23 Ultra y el Redmi Note 9S. |
-| OBJ08 | Los defectos de la revisión, del reconocimiento y de accesibilidad se registraron como issues con su descripción, pasos y evidencia. |
+| OBJ08 | Los defectos de la revisión, del reconocimiento, de accesibilidad y del perfilamiento se registraron como issues con su descripción, pasos y evidencia. |
