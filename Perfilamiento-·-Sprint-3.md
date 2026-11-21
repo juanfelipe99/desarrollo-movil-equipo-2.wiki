@@ -64,8 +64,8 @@ Lo que se ve en el POCO F8 Pro.
 - El detalle de coleccionista (HU06) pasa de 3 peticiones y 66 KB a 2 y 1,6 KB, porque el álbum de cada comentario sale del catálogo en memoria. Agregar premio (HU14) pasa de 5 peticiones a 3.
 - En el antes, 13 portadas del catálogo quedaban sin imagen porque Wikimedia responde 429 a las ráfagas de peticiones. Ahora se espera lo que pide y se intenta otra vez, y todas cargan.
 - La CPU de la app baja en las historias con menos imágenes que decodificar, HU03 5 % y HU15 14 %. En HU01 sube 13 %, de 12,4 a 14,0 s en todos los hilos durante el minuto de recorrido, dentro de la variación de esa historia, y el hilo principal sigue sin trabajos de más de 50 ms.
-- Las demás historias quedan iguales dentro de la variación entre corridas, unos 2 MB de memoria y hasta 12 % de CPU del hilo principal.
-- Todas las historias cumplen el criterio de fluidez antes y después, con un máximo de 1,8 % de cuadros lentos. Los cuadros más largos, de unos 43 ms, salen al abrir la hoja de Agregar track o el selector de fecha, cuando la GPU compila los shaders de esas formas.
+- En las demás historias la memoria queda igual, con 1 MB de diferencia o menos, salvo Crear premio (HU13), que baja de 119 a 111 MB. La CPU del hilo principal cambia entre corridas sin que haya cambiado el código de esas pantallas, de 13 % menos en HU12 a 29 % más en HU02, que pasa de 445 a 575 ms. En HU02 la portada ahora pesa 7,2 KB en lugar de 308 KB, así que esa subida no viene de las optimizaciones.
+- Todas las historias cumplen el criterio de fluidez antes y después, con un máximo de 1,8 % de cuadros lentos. Los cuadros más largos, de 37 a 44 ms, salen al abrir la hoja de Agregar track o el selector de fecha, cuando la GPU compila los shaders de esas formas.
 - Ningún trabajo del hilo principal pasa de 50 ms en ninguna historia.
 - Ningún volcado de memoria tiene actividades ni fragments retenidos, ni antes ni después.
 
