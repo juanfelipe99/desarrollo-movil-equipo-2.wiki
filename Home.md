@@ -29,8 +29,6 @@ Usted ha sido contratado por la empresa The Software Design Company (TSDC) para 
 - [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
 
 ## Sprint 2
-- [[Retrospectiva Sprint 1|Retrospectivas#sprint-1]]
-- [[Gráfica de velocidad y reflexión Sprint 1|Gráfica-de-velocidad-y-reflexión-·-Sprint-1]]
 - [[Diseño arquitectónico Sprint 2|Diseño-arquitectónico-·-Sprint-2]]
 - [[Estrategia de pruebas Sprint 2|Estrategia-de-pruebas-·-Sprint-2]]
 - [[Perfilamiento Sprint 2|Perfilamiento-·-Sprint-2]]
