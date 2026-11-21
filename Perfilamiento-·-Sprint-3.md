@@ -1,18 +1,18 @@
 Reporte del perfilamiento de las 12 historias de la app en el Sprint 3, antes y después de las optimizaciones del sprint. El método completo, las métricas y el recorrido de cada historia están en la sección 2.8 de la [estrategia de pruebas](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Estrategia-de-pruebas-·-Sprint-3), y las optimizaciones en [Micro-optimizaciones · Sprint 3](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/wiki/Micro-optimizaciones-·-Sprint-3).
 
-En este reporte está medido el POCO F8 Pro. El Samsung Galaxy S23 Ultra y el Redmi Note 9S se agregan cuando se midan con las mismas dos versiones.
+Los tres teléfonos se miden con las mismas dos versiones de la app. El POCO F8 Pro ya está medido, y el Samsung Galaxy S23 Ultra y el Redmi Note 9S están pendientes.
 
-## Dispositivo
+## Dispositivos
 
-| | POCO F8 Pro |
-|---|---|
-| Modelo | 2510DPC44G |
-| Gama | Alta |
-| Procesador | Snapdragon 8 Elite (SM8750) |
-| RAM | 12 GB |
-| Android | 17 (API 37), HyperOS |
-| Pantalla | 1156 x 2510, 120 Hz |
-| Condiciones | Modo oscuro, conectado por USB, batería entre 82 y 91 %, entre 37,2 y 38,9 °C |
+| | POCO F8 Pro | Samsung Galaxy S23 Ultra | Redmi Note 9S |
+|---|---|---|---|
+| Modelo | 2510DPC44G | SM-S918B | Redmi Note 9S (curtana) |
+| Gama | Alta | Alta | Media |
+| Procesador | Snapdragon 8 Elite (SM8750) | Snapdragon 8 Gen 2 (SM8550) | Snapdragon 720G (SM7125) |
+| RAM | 12 GB | 12 GB | 4 GB |
+| Android | 17 (API 37), HyperOS | Pendiente | Pendiente |
+| Pantalla | 1156 x 2510, 120 Hz | 1080 x 2316, 120 Hz | 1080 x 2400, 60 Hz |
+| Condiciones | Modo oscuro, conectado por USB, batería entre 82 y 91 %, entre 37,2 y 38,9 °C | Pendiente | Pendiente |
 
 ## Cómo se midió
 
@@ -30,10 +30,14 @@ Mediana de 10 arranques con am start de ADB.
 | Dispositivo | En frío, antes / después | En caliente, antes / después |
 |---|---|---|
 | POCO F8 Pro | 106,0 ms / 105,5 ms | 22,0 ms / 24,0 ms |
+| Samsung Galaxy S23 Ultra | Pendiente | Pendiente |
+| Redmi Note 9S | Pendiente | Pendiente |
 
 ## Resultados por historia
 
 Cada celda muestra el valor antes / después de las optimizaciones.
+
+### POCO F8 Pro
 
 | Historia | Memoria al final (MB) | CPU del hilo principal (ms) | Cuadros lentos | Cuadro más largo (ms) | Peticiones a la API | Imágenes descargadas | Fugas |
 |---|---|---|---|---|---|---|---|
@@ -61,7 +65,7 @@ Lo que se ve en el POCO F8 Pro.
 - Ningún trabajo del hilo principal pasa de 50 ms en ninguna historia.
 - Ningún volcado de memoria tiene actividades ni fragments retenidos, ni antes ni después.
 
-### Comparación con el Sprint 2
+#### Comparación con el Sprint 2
 
 Las historias de los sprints 1 y 2 se comparan con la versión optimizada del Sprint 2 medida en el mismo teléfono, que entonces tenía Android 16. Cada celda muestra Sprint 2 / Sprint 3 después.
 
@@ -78,20 +82,82 @@ Las historias de los sprints 1 y 2 se comparan con la versión optimizada del Sp
 
 Las historias nuevas y los cambios de accesibilidad no empeoraron las historias anteriores. La memoria del catálogo bajó de 155 a 140 MB, las peticiones son las mismas y los cuadros lentos siguen por debajo del 2 %.
 
+### Samsung Galaxy S23 Ultra
+
+Pendiente. La pantalla va a 120 Hz, así que un cuadro es lento si pasa de 8,3 ms.
+
+| Historia | Memoria al final (MB) | CPU del hilo principal (ms) | Cuadros lentos | Cuadro más largo (ms) | Peticiones a la API | Imágenes descargadas | Fugas |
+|---|---|---|---|---|---|---|---|
+| HU01 · Catálogo de álbumes | | | | | | | |
+| HU02 · Detalle de álbum | | | | | | | |
+| HU03 · Listado de artistas | | | | | | | |
+| HU07 · Crear álbum | | | | | | | |
+| HU04 · Detalle de artista | | | | | | | |
+| HU05 · Coleccionistas | | | | | | | |
+| HU08 · Agregar track | | | | | | | |
+| HU12 · Agregar integrante | | | | | | | |
+| HU06 · Detalle de coleccionista | | | | | | | |
+| HU13 · Crear premio | | | | | | | |
+| HU14 · Agregar premio | | | | | | | |
+| HU15 · Agregar álbum a un artista | | | | | | | |
+
+Lo que se ve en el Samsung Galaxy S23 Ultra.
+
+- Pendiente.
+
+#### Comparación con el Sprint 2
+
+Pendiente. Las historias de los sprints 1 y 2 se comparan con la versión optimizada del Sprint 2 en este mismo teléfono.
+
+### Redmi Note 9S
+
+Pendiente. La pantalla va a 60 Hz, así que un cuadro es lento si pasa de 16,7 ms.
+
+| Historia | Memoria al final (MB) | CPU del hilo principal (ms) | Cuadros lentos | Cuadro más largo (ms) | Peticiones a la API | Imágenes descargadas | Fugas |
+|---|---|---|---|---|---|---|---|
+| HU01 · Catálogo de álbumes | | | | | | | |
+| HU02 · Detalle de álbum | | | | | | | |
+| HU03 · Listado de artistas | | | | | | | |
+| HU07 · Crear álbum | | | | | | | |
+| HU04 · Detalle de artista | | | | | | | |
+| HU05 · Coleccionistas | | | | | | | |
+| HU08 · Agregar track | | | | | | | |
+| HU12 · Agregar integrante | | | | | | | |
+| HU06 · Detalle de coleccionista | | | | | | | |
+| HU13 · Crear premio | | | | | | | |
+| HU14 · Agregar premio | | | | | | | |
+| HU15 · Agregar álbum a un artista | | | | | | | |
+
+Lo que se ve en el Redmi Note 9S.
+
+- Pendiente.
+
+#### Comparación con el Sprint 2
+
+Pendiente. Las historias de los sprints 1 y 2 se comparan con la versión optimizada del Sprint 2 en este mismo teléfono.
+
 ## Cumplimiento de los criterios
 
 Los criterios son los de la sección 2.8.2 de la estrategia. Cada celda muestra si se cumple y el valor más alto entre las 12 historias.
 
-| Criterio | Antes | Después |
-|---|---|---|
-| Arranque en frío menor a 5 s y en caliente menor a 1,5 s | Cumple, 106,0 y 22,0 ms | Cumple, 105,5 y 24,0 ms |
-| Ninguna tarea del hilo principal llega a 5 s | Cumple, ninguna pasa de 50 ms | Cumple, ninguna pasa de 50 ms |
-| Sin fugas en el volcado de memoria | Cumple | Cumple |
-| Volver a una pantalla no repite sus peticiones | No cumple en HU14, que repite los premios, y HU15, que repite el catálogo | Cumple |
-| Menos del 10 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,7 % en HU04 | Cumple, máximo 1,9 % en HU02 |
+Antes de las optimizaciones
 
-Ninguna historia tuvo cuadros congelados, de más de 700 ms.
+| Criterio | POCO F8 Pro | S23 Ultra | Redmi Note 9S |
+|---|---|---|---|
+| Arranque en frío menor a 5 s y en caliente menor a 1,5 s | Cumple, 106,0 y 22,0 ms | Pendiente | Pendiente |
+| Ninguna tarea del hilo principal llega a 5 s | Cumple, ninguna pasa de 50 ms | Pendiente | Pendiente |
+| Sin fugas en el volcado de memoria | Cumple | Pendiente | Pendiente |
+| Volver a una pantalla no repite sus peticiones | No cumple en HU14, que repite los premios, y HU15, que repite el catálogo | Pendiente | Pendiente |
+| Menos del 10 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,7 % en HU04 | Pendiente | Pendiente |
 
-## Samsung Galaxy S23 Ultra y Redmi Note 9S
+Después de las optimizaciones
 
-Pendiente. Se miden con las mismas dos versiones y el mismo método cuando los teléfonos estén conectados.
+| Criterio | POCO F8 Pro | S23 Ultra | Redmi Note 9S |
+|---|---|---|---|
+| Arranque en frío menor a 5 s y en caliente menor a 1,5 s | Cumple, 105,5 y 24,0 ms | Pendiente | Pendiente |
+| Ninguna tarea del hilo principal llega a 5 s | Cumple, ninguna pasa de 50 ms | Pendiente | Pendiente |
+| Sin fugas en el volcado de memoria | Cumple | Pendiente | Pendiente |
+| Volver a una pantalla no repite sus peticiones | Cumple | Pendiente | Pendiente |
+| Menos del 10 % de cuadros lentos y ninguno congelado | Cumple, máximo 1,9 % en HU02 | Pendiente | Pendiente |
+
+En el POCO F8 Pro ninguna historia tuvo cuadros congelados, de más de 700 ms.
