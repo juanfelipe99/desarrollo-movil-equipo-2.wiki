@@ -97,9 +97,8 @@ Los issues de cada grupo están dentro de un issue padre, así el tablero del pr
 | [#121](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/121) | Formularios | La app se cierra al salir de un formulario con el teclado abierto en Android 8 | Corregido |
 | [#122](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/122) | General | La versión release se congela al abrir en Android 5 | Corregido |
 | [#127](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/127) | Accesibilidad | Grupo de los 15 errores de accesibilidad, detallados en el análisis de accesibilidad | Corregidos |
-| [#136](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/136) | Perfilamiento | Grupo de los errores encontrados en el perfilamiento | Uno corregido y uno abierto |
+| [#136](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/136) | Perfilamiento | Grupo de los errores encontrados en el perfilamiento | Corregido |
 | [#137](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/137) | HU14 y HU15 | Agregar premio y Agregar álbum vuelven a pedir datos que la app ya tiene | Corregido |
-| [#138](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/138) | HU01 | Las portadas que Wikimedia rechaza con 429 quedan sin imagen | Corregido en parte, The Dark Side of the Moon sigue sin portada |
 | [#108](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/issues/108) | HU14 | La descripción expandida del artista se colapsa al volver de agregar un premio, encontrado durante el desarrollo de la historia | Corregido |
 
 Todos los defectos corregidos se volvieron a probar en la ejecución de regresión, y los del perfilamiento con la medición después.
