@@ -19,25 +19,27 @@ Además hay dos pruebas de auditoría de accesibilidad que solo corren con un ar
 
 Versión final de la rama, con todas las correcciones y optimizaciones.
 
-| Entorno | Android | Pantalla | Resultado |
-|---|---|---|---|
-| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 191 de 191 |
-| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 191 de 191 |
-| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 191 de 191 |
-| Emulador | 9 (API 28) | 1080 × 2340 | 191 de 191 |
-| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 191 de 191 |
-| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 191 de 191 |
-| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 191 de 191 |
+| Entorno | Android | Pantalla | Resultado | Evidencia |
+|---|---|---|---|---|
+| Emulador Nexus 6 | 5.0 (API 21) | 1440 × 2560 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api21-repeticion.txt) |
+| Emulador Nexus 5 | 7.0 (API 24) | 1080 × 1920 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api24-repeticion.txt) |
+| Emulador Nexus 4 | 8.0 (API 26) | 768 × 1280 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api26.txt) |
+| Emulador | 9 (API 28) | 1080 × 2340 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28.txt) · [Repetición](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api28-repeticion.txt) |
+| Emulador Pixel 3a con fuente al 130 % | 11 (API 30) | 1080 × 2220 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api30.txt) |
+| Emulador Galaxy A | 13 (API 33) | 720 × 1600 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api33.txt) |
+| Emulador Medium Phone | 17 (API 37) | 1080 × 2400 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-api37.txt) |
+| Samsung Galaxy A10 (dispositivo físico en Firebase Test Lab) | 10 (API 29) | 720 × 1520 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-a10.txt) |
+| Samsung Galaxy S24 (dispositivo físico en Firebase Test Lab) | 14 (API 34) | 1080 × 2340 | 191 de 191 | [Registro](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/evidencias/Sprint3-E2E-samsung-s24.txt) |
 
 En los emuladores de Android 5.0, 7.0 y 9 algunas pruebas de las últimas clases, HU13, HU14 y HU15, fallaron después de más de una hora de ejecución porque la ventana de la app se quedó sin foco o porque el sistema del emulador se trabó. Se repitieron esas clases en un emulador recién iniciado y pasaron todas. En las corridas anteriores pasó lo mismo, siempre en el emulador y nunca por la app, como mostraron los registros del sistema.
 
-La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos.
+La última corrección, el anuncio del mensaje de error con TalkBack, se probó con la suite completa en Android 5.0 y en Android 17, y pasaron 191 de 191 en los dos. Con esa misma versión final corrió la suite completa en los dos Samsung físicos de Firebase Test Lab, sin ninguna falla. Las 22 pruebas omitidas en cada uno son las dos auditorías de accesibilidad.
 
 En cada pull request los workflows de GitHub Actions corren las pruebas E2E en Android 5.0 (API 21) y 14 (API 34), y las pruebas unitarias con Lint.
 
 ## Regresión de las historias de los sprints 1 y 2
 
-Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron junto con las nuevas en los siete emuladores después de integrar las historias, las correcciones y las optimizaciones. Todas pasaron.
+Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron junto con las nuevas en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias, las correcciones y las optimizaciones. Todas pasaron.
 
 ## Pruebas unitarias
 
@@ -102,9 +104,9 @@ Todos los defectos se volvieron a probar después de su corrección en la ejecuc
 
 | Objetivo | Resultado |
 |---|---|
-| OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
+| OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17 y en dos Samsung físicos, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
 | OBJ02 | El 100 % de los casos de detalle de coleccionista, crear premios, agregar un premio y agregar un álbum a un artista dan el resultado esperado, por encima de la meta del 95 %. |
-| OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores después de integrar las historias, las correcciones y las optimizaciones. |
+| OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias, las correcciones y las optimizaciones. |
 | OBJ04 | Los casos de integración de las operaciones nuevas, crear un premio, asociar un premio y asociar un álbum a un artista, dan el resultado esperado, incluidos los errores de conexión, del servidor, de fecha rechazada y de datos que ya no existen. |
 | OBJ05 | Monkey recorrió 70 000 eventos y Robo seis ejecuciones en tres dispositivos físicos. Los dos errores que encontró Monkey se corrigieron y el sprint termina sin cierres ni ANR. |
 | OBJ06 | Se revisaron las pantallas de las 12 historias en los dos roles con las revisiones de Accessibility Scanner, Accessibility Scanner, TalkBack, la letra al 200 % y Lint, y se corrigieron los 15 errores encontrados. |
