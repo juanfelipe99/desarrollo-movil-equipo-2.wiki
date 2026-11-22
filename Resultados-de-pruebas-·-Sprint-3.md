@@ -45,6 +45,80 @@ Las pruebas E2E de HU01, HU02, HU03, HU04, HU05, HU07, HU08 y HU12 se ejecutaron
 
 Las 384 pruebas unitarias pasan. Cubren la capa de datos, los repositorios contra un servidor local, las cachés en memoria, incluidas las nuevas del catálogo de álbumes y de premios, los formularios y los ViewModel de todas las pantallas.
 
+## Pruebas manuales e integración con la API
+
+En cada versión se instaló el APK de la versión final, [bd14f39](https://github.com/juanfelipe99/desarrollo-movil-equipo-2/commit/bd14f39), y se recorrieron las pantallas nuevas del sprint, primero como visitante y luego como coleccionista. Se revisaron el detalle de un coleccionista con sus artistas favoritos, su colección con precio y estado y sus comentarios, el paso al álbum comentado, las validaciones de Agregar premio y de Crear premio, el premio creado que vuelve primero, elegido y marcado como nuevo, el listado y el buscador de Agregar álbum, la confirmación al reemplazar los intérpretes de un álbum en una banda, y el detalle del coleccionista en tema oscuro. La tableta se probó en horizontal y el emulador de Android 11 con la letra al 130 %. El premio creado se borró de la API al terminar, y no se entregó ningún premio ni se agregó ningún álbum. En los Samsung Galaxy A10 y Galaxy S24 físicos de Firebase Test Lab corrieron las 191 pruebas E2E, y los cuadros de sus videos muestran las pantallas nuevas en dispositivos reales, incluidos el premio y el álbum agregados.
+
+<details>
+<summary>Android 5.0 (API 21) · Nexus 6 · 1440 × 2560</summary>
+
+![Pruebas manuales en Android 5.0 (API 21) · Nexus 6 · 1440 × 2560](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api21.png)
+
+</details>
+
+<details>
+<summary>Android 7.0 (API 24) · Nexus 5 · 1080 × 1920</summary>
+
+![Pruebas manuales en Android 7.0 (API 24) · Nexus 5 · 1080 × 1920](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api24.png)
+
+</details>
+
+<details>
+<summary>Android 8.0 (API 26) · Nexus 4 · 768 × 1280</summary>
+
+![Pruebas manuales en Android 8.0 (API 26) · Nexus 4 · 768 × 1280](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api26.png)
+
+</details>
+
+<details>
+<summary>Android 9 (API 28) · 1080 × 2340</summary>
+
+![Pruebas manuales en Android 9 (API 28) · 1080 × 2340](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api28.png)
+
+</details>
+
+<details>
+<summary>Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %</summary>
+
+![Pruebas manuales en Android 11 (API 30) · Pixel 3a · 1080 × 2220 · fuente al 130 %](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api30.png)
+
+</details>
+
+<details>
+<summary>Android 13 (API 33) · Galaxy A · 720 × 1600</summary>
+
+![Pruebas manuales en Android 13 (API 33) · Galaxy A · 720 × 1600](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api33.png)
+
+</details>
+
+<details>
+<summary>Android 17 (API 37) · Medium Phone · 1080 × 2400</summary>
+
+![Pruebas manuales en Android 17 (API 37) · Medium Phone · 1080 × 2400](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api37.png)
+
+</details>
+
+<details>
+<summary>Android 15 (API 35) · tableta horizontal · 2560 × 1600</summary>
+
+![Pruebas manuales en Android 15 (API 35) · tableta horizontal · 2560 × 1600](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-manuales-api35-tableta.png)
+
+</details>
+
+<details>
+<summary>Android 10 (API 29) · Samsung Galaxy A10 · 720 × 1520 · Firebase Test Lab</summary>
+
+![Pruebas E2E en Samsung Galaxy A10 · Android 10 (API 29) · Firebase Test Lab](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-samsung-a10.png)
+
+</details>
+
+<details>
+<summary>Android 14 (API 34) · Samsung Galaxy S24 · 1080 × 2340 · Firebase Test Lab</summary>
+
+![Pruebas E2E en Samsung Galaxy S24 · Android 14 (API 34) · Firebase Test Lab](https://raw.githubusercontent.com/wiki/juanfelipe99/desarrollo-movil-equipo-2/imagenes/Sprint3-pruebas-samsung-s24.png)
+
+</details>
+
 ## Revisión antes de las pruebas de reconocimiento
 
 Antes de lanzar Monkey y Robo se revisó el código de las historias del sprint y se compararon las pantallas con el prototipo, midiendo colores, tamaños y espacios sobre capturas. Se corrigieron la portada de la colección del coleccionista, la línea entre álbumes y el espacio de los títulos de HU06, el espacio y el tamaño del conteo, la lista y «Sin resultados» de HU15 y HU12, y el texto del coleccionista en la selección de rol. HU13 no tenía pruebas E2E contra la API real y se agregaron.
@@ -107,7 +181,7 @@ Todos los defectos corregidos se volvieron a probar en la ejecución de regresi�
 
 | Objetivo | Resultado |
 |---|---|
-| OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17 y en dos Samsung físicos, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
+| OBJ01 | Se verificaron los escenarios de HU06, HU13, HU14 y HU15 con 78 pruebas E2E en siete emuladores con versiones de Android de la 5.0 a la 17 y en dos Samsung físicos, de forma manual en ocho entornos, con Robo en tres dispositivos físicos y con los recorridos de perfilamiento y de TalkBack en el POCO F8 Pro. |
 | OBJ02 | El 100 % de los casos de detalle de coleccionista, crear premios, agregar un premio y agregar un álbum a un artista dan el resultado esperado, por encima de la meta del 95 %. |
 | OBJ03 | Las 113 pruebas E2E de las historias de los sprints 1 y 2 pasaron como regresión en los siete emuladores y en los dos Samsung de Firebase Test Lab después de integrar las historias y las correcciones, y en Android 5.0 y 17 con las últimas optimizaciones. |
 | OBJ04 | Los casos de integración de las operaciones nuevas, crear un premio, asociar un premio y asociar un álbum a un artista, dan el resultado esperado, incluidos los errores de conexión, del servidor, de fecha rechazada y de datos que ya no existen. |
