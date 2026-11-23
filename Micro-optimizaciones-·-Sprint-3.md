@@ -48,7 +48,7 @@ En la regresión de los siete emuladores StrictMode no encontró ningún acceso 
 ## Consumo de memoria
 
 - Los fragments usan el binding como variable local, así no retienen las vistas después de destruirlas.
-- Los 24 volcados de memoria del perfilamiento, uno por historia antes y después de las optimizaciones, no tienen ninguna actividad ni fragment retenido.
+- Los 72 volcados de memoria del perfilamiento, uno por historia antes y después de las optimizaciones en cada uno de los tres teléfonos, no tienen ninguna actividad ni fragment retenido.
 - Lo único que StrictMode marcó de la app fue que había más de una MainActivity en memoria mientras las pruebas E2E abrían y cerraban la app muchas veces seguidas. Con los volcados del uso real se confirmó que no es una fuga.
 - Los datos guardados de la API, ahora también el catálogo de premios, se sueltan cuando Android pide memoria.
 - Con las miniaturas, la memoria al final del listado de artistas baja de 121 a 109 MB, porque se decodifican imágenes mucho más pequeñas.

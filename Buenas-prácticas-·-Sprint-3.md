@@ -7,7 +7,7 @@ Prácticas de memoria, de ANR y de accesibilidad que se aplicaron en el código 
 | Las imágenes se descargan y se decodifican del tamaño en que se muestran | Portadas y fotos de las listas y los detalles | Coil carga cada imagen al tamaño de su vista, y un interceptor pide a Wikimedia la miniatura de ese ancho. La memoria al final del listado de artistas bajó de 121 a 109 MB |
 | Los datos que ya se descargaron no se piden ni se guardan dos veces | Catálogo de álbumes, catálogo de premios y detalle del artista | Un solo catálogo en memoria por tipo de dato, compartido entre las pantallas que lo usan |
 | Lo guardado se suelta cuando Android pide memoria | Cachés de los repositorios | onTrimMemory de la aplicación vacía las cachés, como en el Sprint 2 |
-| Las vistas no quedan retenidas después de cerrar una pantalla | Todos los fragments | El binding es una variable local de onViewCreated y no un campo del fragment. Los 24 volcados de memoria del perfilamiento no tienen ninguna actividad ni fragment retenido |
+| Las vistas no quedan retenidas después de cerrar una pantalla | Todos los fragments | El binding es una variable local de onViewCreated y no un campo del fragment. Los 72 volcados de memoria del perfilamiento, de los tres teléfonos, no tienen ninguna actividad ni fragment retenido |
 | Los campos de texto sueltan su texto al cerrar el formulario sin chocar con el teclado | Todos los formularios | Se quitan los spans uno por uno sobre una copia, corrección del cierre que encontró Monkey en Android 8 |
 
 ## ANR
