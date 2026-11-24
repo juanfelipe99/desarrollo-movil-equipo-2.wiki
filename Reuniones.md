@@ -24,4 +24,4 @@
 | Semana | Fecha | Medio | Notas de la reunión (evidencia) |
 |---|---|---|---|
 | 7 | 16/11/2026 | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAoc5Wr3f-ES7rnit4SRu4MAVFcijozluq_4DjH2QqDxzA?e=48NBvX) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0CJCM6SDKK) |
-| 8 | 23/11/2026 | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAx6pIXXSlTSJS79wJcMRXJAZIkUiOMO8GMOC7S9B-Pytk?e=kJaMrc) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0CJCM6SDKK) |
+| 8 | 23/11/2026 | Slack | [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/jf_quinonez_uniandes_edu_co/IQAx6pIXXSlTSJS79wJcMRXJAZIkUiOMO8GMOC7S9B-Pytk?e=kJaMrc) · [Canvas de Slack](https://uniandes-miso.slack.com/docs/T016SMWPSQ5/F0CLH53A7BN) |
